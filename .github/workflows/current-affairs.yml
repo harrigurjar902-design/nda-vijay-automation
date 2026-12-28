@@ -1,0 +1,21 @@
+name: Daily Current Affairs
+
+# IST 08:00 = UTC 02:30
+on:
+  schedule:
+    - cron: "30 2 * * *"    # 08:00 IST Daily Current Affairs
+  workflow_dispatch: {}     # manual test ke liye
+
+jobs:
+  currentaffairs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Daily Current Affairs job
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+        run: python3 current_affairs_auto.py
