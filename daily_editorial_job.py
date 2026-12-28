@@ -1,0 +1,122 @@
+#!/usr/bin/env python3
+"""
+Daily Editorial job (subah 11:00 IST wala slot):
+1) Barracks Buddy se aaj ka PDF download (download_editorial.py)
+2) Text + bold 40 words extract (extract_editorial.py)
+3) Har word pehli baar {word} se wrap, title filename se
+4) Glosses auto-fill (gloss_fill.py: Wiktionary + MyMemory)
+5) Dono PDFs banao (make_editorial_pdfs.py) aur channel par post karo
+GitHub Actions cron: 05:30 UTC = 11:00 IST
+
+⚠️ Dhyaan: daily cron ek baar chalti hai. Agar manually dobara chalaya to
+usi din duplicate post ho jayega — dobara chalane se pehle socho.
+"""
+import os, re, sys, json, subprocess
+from datetime import datetime
+from zoneinfo import ZoneInfo
+
+BASE = os.path.dirname(os.path.abspath(__file__))
+IST = ZoneInfo("Asia/Kolkata")
+
+
+def run(*args):
+    print("+", " ".join(args), flush=True)
+    r = subprocess.run([sys.executable, *args], cwd=BASE)
+    if r.returncode != 0:
+        raise SystemExit(f"Step fail: {args[0]} (exit {r.returncode})")
+    return r
+
+
+def _paren(s, start):
+    depth = 0
+    for i in range(start, len(s)):
+        if s[i] == "(": depth += 1
+        elif s[i] == ")":
+            depth -= 1
+            if depth == 0:
+                return s[start+1:i], i+1
+    return None, None
+
+def wrap_words(data):
+    paras = data["paras"]
+    # page-break par toote paragraphs jodo (continuation Devanagari/lowercase se shuru hota hai)
+    merged = []
+    for p in paras:
+        if merged and p and (p[0].islower() or re.match(r"[\u0900-\u097F]", p)):
+            merged[-1] = merged[-1] + " " + p
+        else:
+            merged.append(p)
+    paras = merged
+    kept = []
+    for v in data["vocab"]:
+        w = v["word"]
+        pat = re.compile(r"\b" + r"\s+".join(re.escape(p) for p in w.split()) + r"\b", re.I)
+        entry = None
+        for i, p in enumerate(paras):
+            for m in pat.finditer(p):
+                j = m.end()
+                while j < len(p) and p[j] == " ": j += 1
+                if j < len(p) and p[j] == "(":
+                    content, end = _paren(p, j)
+                    if content is not None:
+                        # source gloss hatao, hamara formatter apna gloss lagayega
+                        paras[i] = p[:m.start()] + "{" + w + "}" + p[end:]
+                        segs = [x.strip() for x in content.split(";")]
+                        hindi = ""
+                        if segs and re.search(r"[\u0900-\u097F]", segs[-1]):
+                            hindi = segs.pop()
+                        entry = {"word": w, "english": "; ".join(x for x in segs if x), "hindi": hindi}
+                        break
+            if entry: break
+        if entry is None:
+            for i, p in enumerate(paras):
+                m = pat.search(p)
+                if m:
+                    paras[i] = p[:m.start()] + "{" + w + "}" + p[m.end():]
+                    entry = {"word": w, "english": "", "hindi": ""}
+                    break
+        if entry is None:
+            print(f"  word nahi mila text me, skip: {w}")
+            continue
+        kept.append(entry)
+        if len(kept) >= 40:
+            break
+    data["paras"] = paras
+    data["vocab"] = kept
+    return data
+
+
+if __name__ == "__main__":
+    run("download_editorial.py")
+    inbox = os.path.join(BASE, "editorial_inbox")
+    files = [f for f in os.listdir(inbox) if re.match(r"^\d+_.+\.pdf$", f, re.I)]
+    if not files:
+        raise SystemExit("❌ editorial_inbox me PDF nahi mila")
+    files.sort(key=lambda f: int(re.match(r"^(\d+)_", f).group(1)))
+    src = os.path.join(inbox, files[-1])
+    print("Editorial source:", files[-1])
+
+    data_path = os.path.join(BASE, "editorial_data.json")
+    run("extract_editorial.py", src, data_path)
+    data = json.load(open(data_path, encoding="utf-8"))
+    data = wrap_words(data)
+
+    today = datetime.now(IST).date()
+    m = re.match(r"^(\d+)_(.+)\.pdf$", files[-1], re.I)
+    title = m.group(2).replace("_", " ").title() if m else data.get("title", "Daily Editorial")
+    compact = "".join(title.split())
+    data["title"] = title
+    data["date_str"] = today.strftime("%d %B %Y").lstrip("0")
+    data["date_iso"] = today.isoformat()
+    data["out_editorial"] = f"Editorial_{today.isoformat()}_{compact}_NDA_VijayAbhiyan.pdf"
+    data["out_vocab"] = f"Editorial_Vocabulary_{today.isoformat()}_{compact}_NDA_VijayAbhiyan.pdf"
+    json.dump(data, open(data_path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    print(f"Title: {title} | Vocab words: {len(data['vocab'])}")
+
+    run("gloss_fill.py", data_path)
+    run("make_editorial_pdfs.py", "--json", data_path)
+    run("telegram_bot_post.py", "--poster-doc", data["out_editorial"],
+        "--caption", f"📰 Daily Editorial — {title} ({data['date_str']})\n@NDA_VijayAbhiyan")
+    run("telegram_bot_post.py", "--poster-doc", data["out_vocab"],
+        "--caption", f"📖 Editorial Vocabulary — {title} | 40 Words\n@NDA_VijayAbhiyan")
+    print("✅ Editorial job done")
