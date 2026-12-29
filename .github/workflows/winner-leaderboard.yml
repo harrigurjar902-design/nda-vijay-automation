@@ -1,0 +1,53 @@
+name: Winner and Combined Leaderboard (8 PM)
+
+# Daily 8:00 PM IST = UTC 14:30
+# Test window: pichle din 8:45 PM -> aaj 8:00 PM tak ke attempts.
+# Posts: English winner card + Maths winner card + Combined leaderboard photo.
+on:
+  schedule:
+    - cron: "30 14 * * *"
+  workflow_dispatch:
+    inputs:
+      english_test:
+        description: "English test number (khali = auto-detect latest)"
+        required: false
+        default: ""
+      maths_test:
+        description: "Maths test number (khali = auto-detect latest)"
+        required: false
+        default: ""
+      test_date:
+        description: "Test date YYYY-MM-DD (khali = kal, jis din 8:45 PM live hua)"
+        required: false
+        default: ""
+      dry_run:
+        description: "Sirf images banao, Telegram par post mat karo"
+        type: boolean
+        required: false
+        default: false
+
+jobs:
+  winner-leaderboard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install deps
+        run: pip install -r requirements.txt
+      - name: Winner + Combined Leaderboard job
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_SESSION: ${{ secrets.TG_SESSION }}
+        run: |
+          ARGS=""
+          if [ -n "${{ inputs.english_test }}" ]; then ARGS="$ARGS --english ${{ inputs.english_test }}"; fi
+          if [ -n "${{ inputs.maths_test }}" ]; then ARGS="$ARGS --maths ${{ inputs.maths_test }}"; fi
+          if [ -n "${{ inputs.test_date }}" ]; then ARGS="$ARGS --test-date ${{ inputs.test_date }}"; fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          echo "Running: python3 daily_winner_leaderboard_job.py $ARGS"
+          python3 daily_winner_leaderboard_job.py $ARGS
