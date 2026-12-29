@@ -536,7 +536,9 @@ def main():
     out_dir = pathlib.Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     logo_uri = find_logo_uri()
-    print(f"English Test-{eng_n} | Maths Day-{day} | chapter={data.get('maths_chapter','')}", flush=True)
+    _nums = sorted(int(k) for k in data.get("english", {}).keys()) if data.get("english") else []
+    _numrange = f"{_nums[0]}-{_nums[-1]}" if _nums else "?"
+    print(f"English Test-{eng_n} | Maths Day-{day} | chapter={data.get('maths_chapter','')} | PDF numbering (original source): {_numrange}", flush=True)
 
     token = os.environ.get("BOT_TOKEN", "").strip()
     chat_id = os.environ.get("CHANNEL_ID", "@NDA_VijayAbhiyan").strip() or "@NDA_VijayAbhiyan"
