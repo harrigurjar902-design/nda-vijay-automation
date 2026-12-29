@@ -41,7 +41,7 @@ def already_posted(marker):
             try:
                 if not await client.is_user_authorized():
                     return False
-                entity = await client.get_input_entity(chan)
+                entity = await client.get_input_entity("NDA_VijayAbhiyan")
                 found = False
                 async for m in client.iter_messages(entity, limit=40):
                     if marker in (m.message or ""):
