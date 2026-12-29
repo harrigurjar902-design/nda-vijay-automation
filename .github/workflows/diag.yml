@@ -1,0 +1,34 @@
+name: DIAG (temporary)
+on:
+  workflow_dispatch: {}
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bot target check (getChat only, no post)
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+        run: python3 telegram_bot_post.py --test
+      - name: Secret lengths check (values kabhi print nahi hote)
+        env:
+          TG_SESSION: ${{ secrets.TG_SESSION }}
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+        run: |
+          python3 - << 'PY'
+          import os
+          s=os.environ.get("TG_SESSION",""); i=os.environ.get("TG_API_ID",""); h=os.environ.get("TG_API_HASH",""); c=os.environ.get("CHANNEL_ID","")
+          print(f"TG_SESSION len={len(s)} stripped_len={len(s.strip())} has_inner_space={any(ch.isspace() for ch in s.strip())}")
+          print(f"TG_API_ID len={len(i)} isdigit={i.strip().isdigit()}")
+          print(f"TG_API_HASH len={len(h)}")
+          print(f"CHANNEL_ID len={len(c)} starts_at={c.strip().startswith('@')} starts_minus100={c.strip().startswith('-100')}")
+          try:
+              from telethon.sessions import StringSession
+              ss=StringSession(s.strip())
+              print("StringSession OK, auth_key len:", len(ss.auth_key.key) if ss.auth_key else None)
+          except Exception as e:
+              print("StringSession FAIL:", type(e).__name__, str(e)[:120])
+          PY
