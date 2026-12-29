@@ -1,0 +1,52 @@
+name: EOS Next-Day PDFs (11 AM)
+
+# Roz subah 11:00 baje IST = UTC 05:30
+# Pichle din 8:45 PM live hue tests ki PDFs banata hai (NDA Vijay ABHIYAN design):
+#   English: 60 questions + options, last me ANSWER KEY + detailed explanations
+#   Maths:   20 questions + options, last me ANSWER KEY
+# Data: eos_data/current.json -> eos_data/test<Eng>_maths<Maths>.json (repo me)
+on:
+  schedule:
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+    inputs:
+      english_test:
+        description: "English test number (khali = current.json se)"
+        required: false
+        default: ""
+      maths_test:
+        description: "Maths test number (khali = current.json se)"
+        required: false
+        default: ""
+      dry_run:
+        description: "Sirf PDFs banao, Telegram par post mat karo"
+        type: boolean
+        required: false
+        default: false
+
+jobs:
+  eos-pdfs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install deps
+        run: |
+          pip install -r requirements.txt
+          python3 -m playwright install --with-deps chromium
+      - name: EOS next-day PDFs (English + Maths)
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_SESSION: ${{ secrets.TG_SESSION }}
+        run: |
+          ARGS=""
+          if [ -n "${{ inputs.english_test }}" ]; then ARGS="$ARGS --english ${{ inputs.english_test }}"; fi
+          if [ -n "${{ inputs.maths_test }}" ]; then ARGS="$ARGS --maths ${{ inputs.maths_test }}"; fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          echo "Running: python3 eos_pdf_job.py $ARGS"
+          python3 eos_pdf_job.py $ARGS
