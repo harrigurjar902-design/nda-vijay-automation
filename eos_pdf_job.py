@@ -123,6 +123,7 @@ body { font-family: Georgia, 'Times New Roman', 'DejaVu Serif', serif; color: #1
 .subtitle { color: #43506b; font-size: 17px; }
 .joinbar { margin-top: 20px; background: #0e2242; color: #fff; border-left: 6px solid #a97c0e; padding: 11px 18px; display: flex; justify-content: space-between; font-size: 15.5px; border-radius: 3px; }
 .joinbar b { color: #f2b705; font-weight: bold; }
+.joinbar a.extlink { color: #f2b705; text-decoration: none; }
 table.spec { width: 100%; border-collapse: collapse; margin-top: 22px; font-size: 15px; }
 table.spec th { background: #edf1f6; text-align: left; padding: 9px 12px; border: 1px solid #c3cedd; color: #12284b; }
 table.spec td { padding: 9px 12px; border: 1px solid #c3cedd; vertical-align: top; }
@@ -168,10 +169,10 @@ def english_html(data, logo_uri):
   <div>
     <div class="kicker">NDA VIJAY ABHIYAN</div>
     <div class="title">Exam Orientation Series Test-{eng_n}</div>
-    <div class="subtitle">Combined Defence Services Examination • English Practice Booklet ({range_label})</div>
+    <div class="subtitle">{esc(data.get("subtitle_prefix", "NDA Examination"))} • English Practice Booklet ({range_label})</div>
   </div>
 </div>
-<div class="joinbar"><span>Join Official Telegram Channel for Daily Tests &amp; PDFs</span><b>{CHANNEL_LINK}</b></div>
+<div class="joinbar"><span>Join Official Telegram Channel for Daily Tests &amp; PDFs</span><b><a href="{CHANNEL_LINK}" class="extlink">{CHANNEL_LINK}</a></b></div>
 <table class="spec"><tr>
   <th style="width:22%">Test Series</th><th style="width:14%">Total Items</th><th style="width:40%">Sections Covered</th><th style="width:24%">Penalty for Wrong Answer</th></tr>
 <tr><td><b>Exam Orientation Series Test-{eng_n}</b></td><td>{len(nums)}<br>Questions</td><td>{esc(sections_covered)}</td><td>One-third (0.33) of the marks assigned</td></tr></table>
@@ -242,6 +243,7 @@ body { font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; color: #15233c;
 .headbar .right { margin-left: auto; text-align: right; }
 .pill { display: inline-block; background: #f2b705; color: #0b1e3a; font-weight: bold; font-size: 13.5px; padding: 6px 14px; border-radius: 7px; letter-spacing: .4px; }
 .headbar .chan { color: #7fb0ff; font-size: 13.5px; margin-top: 7px; font-weight: bold; }
+.headbar .chan a { color: #7fb0ff; text-decoration: none; }
 .cols { columns: 2; column-gap: 16px; margin-top: 18px; position: relative; z-index: 1; }
 .qbox { break-inside: avoid; border: 1.3px solid #1b3358; border-left: 5px solid #1b3358; border-radius: 9px; padding: 8px 11px 9px 11px; margin-bottom: 9px; background: #fff; }
 .qbox .stem { margin: 0 0 6px 0; }
@@ -253,6 +255,7 @@ table.keym td { border: 1.4px solid #1b3358; padding: 7px 4px; text-align: cente
 table.keym tr:nth-child(even) td { background: #f4f7fb; }
 .footbar { margin-top: 14px; background: #0b1e3a; border: 1.5px solid #a97c0e; border-radius: 12px; padding: 10px 18px; color: #dbe6f7; text-align: center; font-size: 13px; line-height: 1.55; page-break-inside: avoid; }
 .footbar b { color: #f2b705; }
+.footbar a { color: #f2b705; text-decoration: none; }
 """
 
 
@@ -276,7 +279,7 @@ def maths_html(data, logo_uri):
     <div class="mtitle">MATHS EXAM ORIENTATION SERIES — DAY {day}</div>
     <div class="msub">{esc(chapter_short)} &nbsp;|&nbsp; {len(maths)} Practice Questions</div>
   </div>
-  <div class="right"><span class="pill">TARGET NDA 1 2027</span><div class="chan">t.me/NDA_VijayAbhiyan</div></div>
+  <div class="right"><span class="pill">TARGET NDA 1 2027</span><div class="chan"><a href="{CHANNEL_LINK}">t.me/NDA_VijayAbhiyan</a></div></div>
 </div>
 </div>""")
     # --- 2-column layout (table se, taaki print me page-break saaf ho) ---
@@ -326,7 +329,7 @@ def maths_html(data, logo_uri):
             cells.append(f"<td>{int(item['id'])}. ({letter})</td>")
         rows.append("<tr>" + "".join(cells) + "</tr>")
     out.append(f'<table class="keym">{"".join(rows)}</table>')
-    out.append(f"""<div class="footbar">For Daily NDA 1 2027 Practice Sheets, Notes &amp; Updates, Join Official Telegram Channel: <b>{CHANNEL_LINK}</b><br>Discussion Group: <b>{DISCUSSION}</b></div>""")
+    out.append(f"""<div class="footbar">For Daily NDA 1 2027 Practice Sheets, Notes &amp; Updates, Join Official Telegram Channel: <b><a href="{CHANNEL_LINK}">{CHANNEL_LINK}</a></b><br>Discussion Group: <b><a href="{DISCUSSION}">{DISCUSSION}</a></b></div>""")
     out.append("</body></html>")
     return "\n".join(out)
 
@@ -369,6 +372,64 @@ def html_to_pdf(html_text, out_path: pathlib.Path, footer_left: str, footer_righ
     except Exception:
         pass
     return out_path
+
+
+def add_pdf_link_annotations(pdf_path: pathlib.Path):
+    """Footer (template) me jo link text print hota hai use bhi clickable banao.
+
+    Body wale links (<a href>) Chromium khud annotation bana deta hai.
+    Footer template ke links kabhi-kabhi annotation nahi bante, isliye
+    PyMuPDF se har page par link text dhoondh kar URI annotation lagate hain
+    (jo pehle se clickable hai uspar duplicate nahi lagta).
+    """
+    try:
+        import pymupdf as fitz
+    except Exception:
+        import fitz
+    doc = fitz.open(pdf_path)
+    targets = [
+        ("https://t.me/NDA_VijayAbhiyan", CHANNEL_LINK),
+        ("t.me/NDA_VijayAbhiyan", CHANNEL_LINK),
+        ("NDA_VijayAbhiyandiscussion", DISCUSSION),
+    ]
+    added = 0
+    for page in doc:
+        existing = [fitz.Rect(l["from"]) for l in page.get_links() if l.get("from")]
+        for phrase, uri in targets:
+            for rect in page.search_for(phrase):
+                # pehle se usi jagah link hai to chhodo
+                dup = False
+                for er in existing:
+                    inter = fitz.Rect(rect) & er
+                    if inter.get_area() > 0.5 * max(rect.get_area(), 1):
+                        dup = True
+                        break
+                if dup:
+                    continue
+                page.insert_link({"kind": fitz.LINK_URI, "from": rect, "uri": uri})
+                existing.append(fitz.Rect(rect))
+                added += 1
+    tmp_out = pdf_path.with_suffix(".linked.pdf")
+    doc.save(tmp_out)
+    doc.close()
+    tmp_out.replace(pdf_path)
+    return added
+
+
+def pdf_link_uris(pdf_path: pathlib.Path):
+    try:
+        import pymupdf as fitz
+    except Exception:
+        import fitz
+    doc = fitz.open(pdf_path)
+    uris = []
+    for page in doc:
+        for l in page.get_links():
+            if l.get("uri"):
+                uris.append(l["uri"])
+    n_pages = len(doc)
+    doc.close()
+    return uris, n_pages
 
 
 # ---------------------------------------------------------------- Telegram bot
@@ -488,19 +549,25 @@ def main():
         eng_name = f"NDA Vijay ABHIYAN - Exam Orientation Series Test-{eng_n}.pdf"
         eng_pdf = out_dir / eng_name
         html_text = english_html(data, logo_uri)
-        footer_left = f"NDA Vijay ABHIYAN • Exam Orientation Series Test-{eng_n} • <b>t.me/NDA_VijayAbhiyan</b>"
+        footer_left = f'NDA Vijay ABHIYAN • Exam Orientation Series Test-{eng_n} • <b><a href="{CHANNEL_LINK}">t.me/NDA_VijayAbhiyan</a></b>'
         footer_right = 'Page <span class="pageNumber"></span> of <span class="totalPages"></span>'
         html_to_pdf(html_text, eng_pdf, footer_left, footer_right, wait_ms=800)
-        print(f"English PDF ready: {eng_pdf} ({eng_pdf.stat().st_size} bytes)", flush=True)
+        _added = add_pdf_link_annotations(eng_pdf)
+        _uris, _np = pdf_link_uris(eng_pdf)
+        assert CHANNEL_LINK in _uris, f"English PDF me channel link clickable nahi hai! uris={sorted(set(_uris))}"
+        print(f"English PDF ready: {eng_pdf} ({eng_pdf.stat().st_size} bytes) | pages={_np} | link annotations added={_added} | clickable links={sorted(set(_uris))}", flush=True)
         jobs.append(("english", eng_pdf, english_caption(data), eng_name))
     if args.only in ("all", "maths"):
         maths_name = f"NDA_Vijay_ABHIYAN_Maths_Day_{day}_Target_NDA_1_2027.pdf"
         maths_pdf = out_dir / maths_name
         html_text = maths_html(data, logo_uri)
         footer_left = "NDA VIJAY ABHIYAN | TARGET NDA 1 2027"
-        footer_right = 'Join Telegram: t.me/NDA_VijayAbhiyan | Page <span class="pageNumber"></span> of <span class="totalPages"></span>'
+        footer_right = f'Join Telegram: <a href="{CHANNEL_LINK}">t.me/NDA_VijayAbhiyan</a> | Page <span class="pageNumber"></span> of <span class="totalPages"></span>'
         html_to_pdf(html_text, maths_pdf, footer_left, footer_right, wait_ms=2500, margins={"top": "10mm", "bottom": "14mm", "left": "11mm", "right": "11mm"})
-        print(f"Maths PDF ready: {maths_pdf} ({maths_pdf.stat().st_size} bytes)", flush=True)
+        _added = add_pdf_link_annotations(maths_pdf)
+        _uris, _np = pdf_link_uris(maths_pdf)
+        assert CHANNEL_LINK in _uris and DISCUSSION in _uris, f"Maths PDF me links clickable nahi hain! uris={sorted(set(_uris))}"
+        print(f"Maths PDF ready: {maths_pdf} ({maths_pdf.stat().st_size} bytes) | pages={_np} | link annotations added={_added} | clickable links={sorted(set(_uris))}", flush=True)
         jobs.append(("maths", maths_pdf, maths_caption(data), maths_name))
 
     if args.dry_run:
