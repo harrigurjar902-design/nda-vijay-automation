@@ -14,6 +14,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install telethon (dedupe check ke liye)
+        run: pip install telethon
       - name: Daily Current Affairs job
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
