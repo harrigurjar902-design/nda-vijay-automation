@@ -1,9 +1,9 @@
 name: Daily Editorial
 
-# IST 11:00 = UTC 05:30
+# IST 10:00 = UTC 03:30
 on:
   schedule:
-    - cron: "30 5 * * *"
+    - cron: "30 3 * * *"
   workflow_dispatch: {}
 
 jobs:
