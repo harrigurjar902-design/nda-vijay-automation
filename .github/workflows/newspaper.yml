@@ -1,0 +1,30 @@
+name: Daily Newspapers (9:30 AM)
+
+# Roz subah 9:30 baje IST = UTC 04:00
+# The Hindu (Delhi) + Indian Express (Delhi) PDFs @NDA_VijayAbhiyan par.
+# Late-arrival polling cron-job.org dwara har 15 min (9:00 -> 11:00) is
+# workflow ko dispatch karke hota hai; file milte hi upload, warna SKIP.
+# Dedupe: caption marker "<Paper> — <date>" channel me ho to SKIP.
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+jobs:
+  newspapers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install deps
+        run: pip install telethon
+      - name: Daily newspapers (Hindu + IE Delhi)
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_SESSION: ${{ secrets.TG_SESSION }}
+        run: python3 newspaper_job.py
