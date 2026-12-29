@@ -86,6 +86,44 @@ def sentences(text, n=3):
             break
     return out
 
+def already_posted(marker):
+    """Channel me aaj ki ye post pehle se hai ya nahi (double-post protection).
+
+    GitHub cron + cron-job.org dispatch dono trigger ek saath chalein to bhi
+    dusri run yahan ruk jayegi. TG_* secrets na hon to bina check aage badhta hai.
+    """
+    sess = os.environ.get("TG_SESSION", "").strip()
+    api_id = os.environ.get("TG_API_ID", "").strip()
+    api_hash = os.environ.get("TG_API_HASH", "").strip()
+    chan = os.environ.get("CHANNEL_ID", "@NDA_VijayAbhiyan").strip()
+    if not (sess and api_id and api_hash):
+        return False
+    try:
+        import asyncio
+        from telethon import TelegramClient
+        from telethon.sessions import StringSession
+
+        async def _check():
+            client = TelegramClient(StringSession(sess), int(api_id), api_hash)
+            await client.connect()
+            try:
+                if not await client.is_user_authorized():
+                    return False
+                entity = await client.get_input_entity(chan)
+                found = False
+                async for m in client.iter_messages(entity, limit=40):
+                    if marker in (m.message or ""):
+                        found = True
+                        break
+                return found
+            finally:
+                await client.disconnect()
+        return bool(asyncio.run(_check()))
+    except Exception as e:
+        print(f"WARN: dedupe check fail ({type(e).__name__}), bina check aage badhta hoon", flush=True)
+        return False
+
+
 def main():
     dry = "--dry-run" in sys.argv
     now = datetime.now(timezone.utc)
@@ -135,6 +173,10 @@ def main():
     if dry:
         print("----- DRY RUN OUTPUT -----")
         print(text[:4000])
+        return
+    _marker = f"Daily Current Affairs \u2014 {today.strftime('%d %B %Y')}"
+    if already_posted(_marker):
+        print(f"SKIP: aaj ki Current Affairs post pehle se channel par hai ({_marker})", flush=True)
         return
     r = subprocess.run([sys.executable, "telegram_bot_post.py", "--news-html", out_html], cwd=BASE)
     if r.returncode != 0:
