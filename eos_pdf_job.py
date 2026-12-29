@@ -514,26 +514,78 @@ def send_message(token, chat_id, text):
         return json.loads(r.read().decode("utf-8"))
 
 
-def tonight_caption(data, eng_n, day):
-    """PDFs ke baad wali announcement: aaj shaam ke tests (Maths chapter + timing)."""
+def fetch_next_maths_chapter(next_day):
+    """Praveen Sir (@parveensirnda) channel se Day-(next_day) PDF ka chapter.
+    Caption me na ho to PDF ke pehle page se nikaalta hai. Na mile/masla ho to ''."""
+    sess = os.environ.get("TG_SESSION", "").strip()
+    api_id = os.environ.get("TG_API_ID", "").strip()
+    api_hash = os.environ.get("TG_API_HASH", "").strip()
+    if not (sess and api_id and api_hash):
+        return ""
+    try:
+        import asyncio
+        from telethon import TelegramClient
+        from telethon.sessions import StringSession
+
+        async def _find():
+            client = TelegramClient(StringSession(sess), int(api_id), api_hash)
+            await client.connect()
+            try:
+                ent = await client.get_input_entity("parveensirnda")
+                pat = re.compile(rf"^Day_0*{int(next_day)}_")
+                async for m in client.iter_messages(ent, limit=400):
+                    fn = ""
+                    if m.document:
+                        for a in (m.document.attributes or []):
+                            if getattr(a, "file_name", None):
+                                fn = a.file_name
+                    if fn and pat.match(fn):
+                        cap = m.message or ""
+                        mm = re.search(r"Chapter[:\-]\s*([^\n|]+)", cap)
+                        if mm:
+                            return mm.group(1).strip()
+                        data_b = await client.download_media(m.document, file=bytes)
+                        if data_b:
+                            try:
+                                import fitz
+                                doc = fitz.open(stream=data_b, filetype="pdf")
+                                txt = doc[0].get_text()
+                                _flat = txt[:1200].replace("\n", "|")
+                                _parts = [s.strip() for s in _flat.split("|") if s.strip()]
+                                for _i, _seg in enumerate(_parts):
+                                    if f"Day {next_day}" in _seg and "CHALLENGE" in " ".join(_parts[max(0, _i-1):_i+1]).upper():
+                                        for _cand in (_parts[_i+2] if _i + 2 < len(_parts) else "",
+                                                      _parts[_i+1] if _i + 1 < len(_parts) else ""):
+                                            if _cand and "question" not in _cand.lower() and not re.search(r"\d{4}", _cand):
+                                                return _cand
+                                mm2 = re.search(r"Chapter[:\-]\s*([^\n|]+)", txt)
+                                if mm2:
+                                    return mm2.group(1).strip()
+                            except Exception:
+                                pass
+                        return ""
+                return ""
+            finally:
+                await client.disconnect()
+        return (asyncio.run(_find()) or "").strip()
+    except Exception as e:
+        print(f"WARN next maths chapter fetch fail: {type(e).__name__}: {e}", flush=True)
+        return ""
+
+
+def next_test_caption(data, eng_n, day, next_chapter):
+    """PDFs ke baad wali announcement: agle (kal sham ke) tests ki jankari."""
     import datetime as _dt
     _ist = _dt.timezone(_dt.timedelta(hours=5, minutes=30))
-    today = _dt.datetime.now(_ist).date()
-    datestr = today.strftime("%d %B %Y")
-    chapter = (data.get("maths_chapter", "") or "").strip()
-    lines = [f"📢 Aaj Shaam Ke Tests Ki Jankari ({datestr})", "",
-             f"📚 English — Exam Orientation Series Test-{eng_n}",
-             f"🧮 Maths — Maths Exam Orientation Series Day-{day}"]
-    if chapter:
-        lines.append(f"📖 Maths Chapter: {chapter}")
-    lines += ["", "⏱️ Timing: Aaj shaam 8:45 PM sharp",
-              "English 60 min + Maths 45 min = 105 minutes",
-              "🎯 Marks: English +4 / -1.33 | Maths +2.5 / -0.83"]
-    link = (data.get("test_link", "") or "").strip()
-    if link:
-        lines += ["", f"🔗 Aaj ka test shaam 8:45 par yahan live hoga: {link}"]
-    lines += ["", "Upar pichhle test ki PDF mil gayi hai — solve karke score Discussion Group me share karo 💪",
-              f"Discussion Group: {DISCUSSION}", "Jai Hind 🫡"]
+    test_date = _dt.datetime.now(_ist).date()
+    datestr = test_date.strftime("%d %B %Y")
+    lines = [f"📢 Today's Exam orientation series tests ({datestr})", "",
+             f"📚 English — Exam Orientation Series Test-{eng_n + 1}", "",
+             f"🧮 Maths — Maths Exam Orientation Series Day-{day + 1}", ""]
+    if next_chapter:
+        lines.append(f"📖 Maths Chapter: {next_chapter}")
+        lines.append("")
+    lines += ["⏱️ Timing: Aaj shaam 8:45 PM sharp", "", f"Join- {DISCUSSION}"]
     return "\n".join(lines), datestr
 
 
@@ -615,8 +667,8 @@ def main():
         print("DRY-RUN: Telegram par kuch post nahi kiya gaya.", flush=True)
         for _k, pdf, caption, _n in jobs:
             print(f"\n--- caption ({_k}) ---\n{caption}", flush=True)
-        _cap, _ds = tonight_caption(data, eng_n, day)
-        print(f"\n--- announcement (aaj shaam ke tests) ---\n{_cap}", flush=True)
+        _cap, _ds = next_test_caption(data, eng_n, day, fetch_next_maths_chapter(day + 1))
+        print(f"\n--- announcement (agle kal ke tests) ---\n{_cap}", flush=True)
         return 0
 
     for kind, pdf, caption, marker_name in jobs:
@@ -631,10 +683,10 @@ def main():
             print("Telegram response:", json.dumps(res)[:500], flush=True)
             return 1
 
-    # --- Aaj shaam ke tests ki jankari (PDFs ke turant baad; dedupe ke saath) ---
+    # --- Kal shaam ke tests ki jankari (PDFs ke turant baad; dedupe ke saath) ---
     try:
-        _cap, _ds = tonight_caption(data, eng_n, day)
-        _marker = f"Aaj Shaam Ke Tests Ki Jankari ({_ds})"
+        _cap, _ds = next_test_caption(data, eng_n, day, fetch_next_maths_chapter(day + 1))
+        _marker = f"Today's Exam orientation series tests ({_ds})"
         if already_posted_marker(_marker):
             print(f"SKIP announcement: pehle se post hai ({_marker})", flush=True)
         else:
