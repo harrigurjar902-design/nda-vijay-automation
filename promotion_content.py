@@ -41,12 +41,27 @@ SHORT_ADMIN_PM = (
     "taaki students join kar sakein? Sirf ek baar, koi spam nahi. Dhanyavaad 🙏"
 )
 
+APPS = [
+    ("English Study Studio", "📘", "Grammar & vocabulary practice, chapter revision, PYQs and MCQ practice.",
+     "https://ndavijayabhiyanenglish.intactlinden256.chatgpt.site/"),
+    ("Biology Study Studio", "🧬", "Interactive diagrams, chapter revision, PYQs and MCQ practice.",
+     "https://nda-vijay-biology-studio.intactlinden256.chatgpt.site/"),
+    ("Geography Study Studio", "🌍", "Visual maps, chapter notes, PYQs and performance analytics.",
+     "https://nda-vijay-geography.intactlinden256.chatgpt.site/"),
+    ("Chemistry Study Studio", "🧪", "Visual revision, periodic table, chapter tests and question practice.",
+     "https://ndavijayabhiyanchemistry.intactlinden256.chatgpt.site/"),
+]
+
+APP_LINKS_TEXT = "\n".join(f"{e} {n}: {u}" for n, e, f, u in APPS)
+
 SHORT_STUDENT_DM = (
     "Hello! 👋 Aap NDA ki taiyaari kar rahe ho dekh kar khushi hui.\n"
     "Hum NDA Vijay ABHIYAN par roz subah vocab, current affairs, editorial aur shaam "
     "8:45 baje free English+Maths test series chalate hain — aap bhi join karke try kar "
     "sakte ho: " + CHANNEL + "\n"
     "Agar koi doubt ho to Discussion group me pooch sakte ho: " + DISCUSSION + "\n"
+    "🎁 Bonus: hamare FREE revision apps bhi try karna (notes + PYQs + practice):\n"
+    + APP_LINKS_TEXT + "\n"
     "Jai Hind 🫡"
 )
 
@@ -88,6 +103,7 @@ def a4_html():
 
     logo = img_data(CHANNEL_LOGO)
     poster = img_data(POSTER)
+    shot = img_data(SCRIPT_DIR / "app_hub_screenshot.jpg")
 
     def doc(title, body):
         return f"""<!DOCTYPE html><html lang="hi"><head><meta charset="utf-8">
@@ -116,6 +132,12 @@ body {{ margin:0; font-family: -apple-system, Arial, sans-serif; color:#1c2b4a; 
 pre {{ white-space:pre-wrap; font-family:inherit; font-size:11pt; line-height:1.5; margin:0; }}
 h2 {{ color:#16305e; font-size:16pt; margin-top:7mm; }}
 .small {{ color:#5b6b86; font-size:9.5pt; }}
+.appcard {{ background:#ffffff; border-radius:5mm; padding:5mm 6mm; margin-top:4mm; }}
+.appcard .an {{ font-size:15pt; font-weight:800; color:#16305e; }}
+.appcard .af {{ font-size:10.5pt; color:#42516d; margin-top:1mm; line-height:1.4; }}
+.appcard a {{ display:inline-block; margin-top:2.5mm; font-size:9.5pt; font-weight:700; color:#0e7c86; text-decoration:underline; word-break:break-all; }}
+.apps-note {{ background:#f5a623; color:#16305e; font-weight:800; font-size:11pt; border-radius:3mm; padding:3.5mm 5mm; margin-top:5mm; text-align:center; }}
+.shotimg {{ width:150mm; display:block; margin:5mm auto 0; border-radius:3mm; }}
 </style></head><body>{body}</body></html>"""
 
     logo_img = f'<img src="{logo}" alt="NDA Vijay ABHIYAN logo">' if logo else ""
@@ -151,7 +173,31 @@ h2 {{ color:#16305e; font-size:16pt; margin-top:7mm; }}
   Bina permission ke mass-DM mat karo — Telegram account ban kar deta hai.</p>
 </div>"""
 
-    pages = [page1]
+    _cards = []
+    for _n, _e, _f, _u in APPS:
+        _cards.append(
+            '<div class="appcard"><div class="an">' + _e + " " + html.escape(_n) + "</div>"
+            + '<div class="af">' + html.escape(_f) + "</div>"
+            + '<a href="' + _u + '">👉 CLICK KARKE KHOLO: ' + _u + "</a></div>"
+        )
+    _app_cards = "".join(_cards)
+    apps_page = f"""
+<div class="page" style="background:#0c2a47">
+  <div class="hdr" style="border-bottom-color:#f5a623">{logo_img}<div><div class="t1" style="color:#f5a623">NDA VIJAY ABHIYAN</div>
+  <div class="t2" style="color:#cfe0f5">YOUR NDA PREPARATION, CONNECTED</div></div></div>
+  <div class="hero" style="text-align:left"><div class="big" style="color:#ffffff">Continue your preparation.</div>
+  <div class="sub" style="color:#ffd166; text-align:left">Explore our subject-wise study studios for notes, question practice and performance analysis.</div></div>
+  <div class="apps-note">👇 Har card me app ki link hai — link par CLICK karo, app khul jayegi. Saari apps bilkul FREE hain!</div>
+  {_app_cards}
+  <div class="foot" style="color:#cfe0f5">🔥 Aur apps bhi jaldi aa rahe hain — channel par update milega: <a href="{CHANNEL}" style="color:#ffd166">t.me/NDA_VijayAbhiyan</a></div>
+</div>"""
+    shot_page = f"""
+<div class="page">
+  <h2 style="margin-top:0">Asli app page (screenshot) 📱</h2>
+  <p class="small">👆 Ye hamare apps ka asal page hai. Is page ki har app ki <b>clickable link pichhle page</b> par di gayi hai — wahan se kisi bhi app par click karke kholo. English app bhi wahi milegi (is purane screenshot me English baad me add hui hai).</p>
+  {f'<img class="shotimg" src="{shot}" alt="NDA Vijay Abhiyan apps screenshot">' if shot else '<p class="small">(screenshot image file nahi mili)</p>'}
+</div>"""
+    pages = [page1, apps_page, shot_page]
     for title, body in WEEKLY_POSTS:
         pages.append(f"""
 <div class="page">
