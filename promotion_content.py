@@ -233,6 +233,17 @@ def main(argv=None):
             page.pdf(path=str(out / "promotion_a4.pdf"), format="A4", print_background=True)
             browser.close()
         print(f"OK promotion_a4.pdf bana diya {out}/ me")
+        # Promotion me sirf PEHLE 3 pages jayenge (features + apps + screenshot)
+        try:
+            import pymupdf
+            _src = pymupdf.open(str(out / "promotion_a4.pdf"))
+            _o = pymupdf.open()
+            for _i in range(min(3, len(_src))):
+                _o.insert_pdf(_src, from_page=_i, to_page=_i)
+            _o.save(str(out / "promotion_3page.pdf"))
+            print("OK promotion_3page.pdf (promotion ke liye sirf yehi 3 pages bhejna)")
+        except Exception as _e:
+            print(f"WARN 3-page PDF nahi bani ({type(_e).__name__})")
     except Exception as e:
         print(f"WARN PDF nahi bani ({type(e).__name__}: {e}); promotion_a4.html ready hai, browser se Print>PDF kar lena.")
     print(f"Texts ready: {out}/short_group.txt, short_admin_pm.txt, short_student_dm.txt, weekly_posts.txt")
