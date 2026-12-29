@@ -1,0 +1,1069 @@
+{
+ "english_test": 49,
+ "maths_test": 11,
+ "maths_day": 11,
+ "maths_chapter": "Permutations and Combinations (part-2)",
+ "maths_chapter_short": "Permutations & Combinations Part 2",
+ "range_label": "Questions 1–60",
+ "sections_covered": "Sections A (1–25), B (26–50), C (51–60)",
+ "sections_phrase": "Sections A to C",
+ "english": {
+  "1": {
+   "q": "The wounded jawan bore months of painful treatment with great <u>fortitude</u>.",
+   "options": [
+    "endurance",
+    "fortune",
+    "fortification",
+    "recklessness"
+   ],
+   "ans": 0,
+   "section": 1,
+   "exp": "<strong>Answer: (a) endurance.</strong> Concept: Synonym in context: fortitude Fortitude is courage in pain or adversity; endurance of hardship.<br><strong>Option-wise analysis:</strong> (a) ✓endurance — Correct. (b) fortune — Incorrect. ‘Fortune’ (luck) is a look-alike. (c) fortification — Incorrect. ‘Fortification’ is a defensive wall. (d) recklessness — Incorrect. ‘Recklessness’ is a fault, not steady courage.<br><strong>Rule, usage &amp; examples:</strong> Synonyms: resilience, grit, steadfastness. Antonyms: faint-heartedness, cowardice."
+  },
+  "2": {
+   "q": "Even under heavy shelling, the battery commander gave his orders with complete <u>equanimity</u>.",
+   "options": [
+    "agitation",
+    "equality",
+    "composure",
+    "indifference"
+   ],
+   "ans": 2,
+   "section": 1,
+   "exp": "<strong>Answer: (c) composure.</strong> Concept: Synonym in context: equanimity Equanimity is mental calmness, especially in a difficult situation; composure.<br><strong>Option-wise analysis:</strong> (a) agitation — Incorrect. ‘Agitation’ is the opposite. (b) equality — Incorrect. ‘Equality’ shares the root equ- but means sameness of rank. (c) ✓composure — Correct. (d) indifference — Incorrect. ‘Indifference’ is lack of interest, not calm control.<br><strong>Rule, usage &amp; examples:</strong> Latin aequus (even) + animus (mind). Synonyms: sangfroid, poise, self-possession."
+  },
+  "3": {
+   "q": "The commandos carried out an <u>audacious</u> raid on the enemy airfield.",
+   "options": [
+    "clumsy",
+    "audible",
+    "cautious",
+    "daring"
+   ],
+   "ans": 3,
+   "section": 1,
+   "exp": "<strong>Answer: (d) daring.</strong> Concept: Synonym in context: audacious Audacious means showing a willingness to take bold risks; daring.<br><strong>Option-wise analysis:</strong> (a) clumsy — Incorrect. ‘Clumsy’ is unrelated. (b) audible — Incorrect. ‘Audible’ is a look-alike. (c) cautious — Incorrect. ‘Cautious’ is the opposite. (d) ✓daring — Correct.<br><strong>Rule, usage &amp; examples:</strong> Noun: audacity. Can also mean impudent (He had the audacity to question the general)."
+  },
+  "4": {
+   "q": "A good intelligence officer is <u>circumspect</u> in what he says, even among friends.",
+   "options": [
+    "circular",
+    "cautious",
+    "suspicious",
+    "impulsive"
+   ],
+   "ans": 1,
+   "section": 1,
+   "exp": "<strong>Answer: (b) cautious.</strong> Concept: Synonym in context: circumspect Circumspect means wary and unwilling to take risks; cautious.<br><strong>Option-wise analysis:</strong> (a) circular — Incorrect. ‘Circular’ is a look-alike. (b) ✓cautious — Correct. (c) suspicious — Incorrect. ‘Suspicious’ is close but means distrustful of others, not careful in one’s own conduct. (d) impulsive — Incorrect. ‘Impulsive’ is the opposite.<br><strong>Rule, usage &amp; examples:</strong> Latin circum (around) + specere (look): looking around before acting."
+  },
+  "5": {
+   "q": "Police uncovered the gang’s <u>nefarious</u> plan to smuggle arms across the border.",
+   "options": [
+    "secret",
+    "vague",
+    "wicked",
+    "ambitious"
+   ],
+   "ans": 2,
+   "section": 1,
+   "exp": "<strong>Answer: (c) wicked.</strong> Concept: Synonym in context: nefarious Nefarious means wicked or criminal.<br><strong>Option-wise analysis:</strong> (a) secret — Incorrect. ‘Secret’ is often true of such schemes but is not the meaning. (b) vague — Incorrect. ‘Nebulous’ (vague) is a look-alike. (c) ✓wicked — Correct. (d) ambitious — Incorrect. ‘Ambitious’ lacks the moral condemnation.<br><strong>Rule, usage &amp; examples:</strong> Synonyms: villainous, iniquitous, heinous. Antonyms: virtuous, upright."
+  },
+  "6": {
+   "q": "Apart from <u>sporadic</u> firing, the night on the border was quiet.",
+   "options": [
+    "constant",
+    "intermittent",
+    "spurious",
+    "scattered"
+   ],
+   "ans": 0,
+   "section": 1,
+   "exp": "<strong>Answer: (a) constant.</strong> Concept: Antonym: sporadic Sporadic means occurring at irregular intervals. Its opposite is constant.<br><strong>Option-wise analysis:</strong> (a) ✓constant — Correct. (b) intermittent — Incorrect. ‘Intermittent’ is a synonym. (c) spurious — Incorrect. ‘Spurious’ (false) is a look-alike. (d) scattered — Incorrect. ‘Scattered’ is a near synonym.<br><strong>Rule, usage &amp; examples:</strong> Synonyms: occasional, irregular, fitful. Antonyms: constant, steady, persistent."
+  },
+  "7": {
+   "q": "There was a <u>tacit</u> understanding between the two patrols not to fire first.",
+   "options": [
+    "silent",
+    "implied",
+    "tactful",
+    "expressed"
+   ],
+   "ans": 3,
+   "section": 1,
+   "exp": "<strong>Answer: (d) expressed.</strong> Concept: Antonym: tacit Tacit means understood or implied without being stated. Its opposite is expressed (stated openly).<br><strong>Option-wise analysis:</strong> (a) silent — Incorrect. ‘Silent’ is a near synonym; tacit comes from Latin tacitus, silent. (b) implied — Incorrect. ‘Implied’ is a synonym. (c) tactful — Incorrect. ‘Tactful’ is a look-alike. (d) ✓expressed — Correct.<br><strong>Rule, usage &amp; examples:</strong> tacit approval, a tacit agreement. Related: taciturn (habitually silent)."
+  },
+  "8": {
+   "q": "The <u>diffident</u> cadet hesitated before every answer, though he usually knew it.",
+   "options": [
+    "indifferent",
+    "different",
+    "timid",
+    "self-assured"
+   ],
+   "ans": 3,
+   "section": 1,
+   "exp": "<strong>Answer: (d) self-assured.</strong> Concept: Antonym: diffident Diffident means modest or shy because of a lack of self- confidence. Its opposite is self-assured.<br><strong>Option-wise analysis:</strong> (a) indifferent — Incorrect. ‘Indifferent’ means uninterested. (b) different — Incorrect. ‘Different’ is a look-alike. (c) timid — Incorrect. ‘Timid’ is a synonym. (d) ✓self-assured — Correct.<br><strong>Rule, usage &amp; examples:</strong> Noun: diffidence. Antonyms: confident, assertive, bold."
+  },
+  "9": {
+   "q": "The success of the counter-attack proved <u>transient</u>; by evening the position was lost again.",
+   "options": [
+    "fleeting",
+    "enduring",
+    "transparent",
+    "momentary"
+   ],
+   "ans": 1,
+   "section": 1,
+   "exp": "<strong>Answer: (b) enduring.</strong> Concept: Antonym: transient Transient means lasting only for a short time. Its opposite is enduring.<br><strong>Option-wise analysis:</strong> (a) fleeting — Incorrect. ‘Fleeting’ is a synonym. (b) ✓enduring — Correct. (c) transparent — Incorrect. ‘Transparent’ is a look-alike. (d) momentary — Incorrect. ‘Momentary’ is a synonym.<br><strong>Rule, usage &amp; examples:</strong> Synonyms: ephemeral, temporary, passing. Antonyms: permanent, lasting."
+  },
+  "10": {
+   "q": "Incapable of making mistakes",
+   "options": [
+    "incorrigible",
+    "invincible",
+    "infallible",
+    "inevitable"
+   ],
+   "ans": 2,
+   "section": 1,
+   "exp": "<strong>Answer: (c) infallible.</strong> Concept: One-word substitution: infallible Infallible means incapable of making mistakes.<br><strong>Option-wise analysis:</strong> (a) incorrigible — Incorrect. Incorrigible means impossible to reform. (b) invincible — Incorrect. Invincible means impossible to defeat. (c) ✓infallible — Correct. (d) inevitable — Incorrect. Inevitable means certain to happen.<br><strong>Rule, usage &amp; examples:</strong> Latin in- (not) + fallere (deceive). Noun: infallibility."
+  },
+  "11": {
+   "q": "Able to operate both on land and in water",
+   "options": [
+    "amphibious",
+    "airborne",
+    "ambidextrous",
+    "ambiguous"
+   ],
+   "ans": 0,
+   "section": 1,
+   "exp": "<strong>Answer: (a) amphibious.</strong> Concept: One-word substitution: amphibious Amphibious describes an operation, vehicle or animal that works both on land and in water.<br><strong>Option-wise analysis:</strong> (a) ✓amphibious — Correct. (b) airborne — Incorrect. Airborne refers to the air. (c) ambidextrous — Incorrect. Ambidextrous means able to use both hands equally. (d) ambiguous — Incorrect. Ambiguous means having two meanings.<br><strong>Rule, usage &amp; examples:</strong> An amphibious landing; Greek amphi (both) + bios (life)."
+  },
+  "12": {
+   "q": "A person who speaks several languages",
+   "options": [
+    "polymath",
+    "linguist",
+    "bilingual",
+    "polyglot"
+   ],
+   "ans": 3,
+   "section": 1,
+   "exp": "<strong>Answer: (d) polyglot.</strong> Concept: One-word substitution: polyglot A polyglot knows and uses several languages.<br><strong>Option-wise analysis:</strong> (a) polymath — Incorrect. A polymath knows many subjects. (b) linguist — Incorrect. A linguist may study languages without speaking many. (c) bilingual — Incorrect. A bilingual person speaks two languages. (d) ✓polyglot — Correct.<br><strong>Rule, usage &amp; examples:</strong> Greek poly (many) + glotta (tongue)."
+  },
+  "13": {
+   "q": "A soldier who fights for a foreign country for money",
+   "options": [
+    "conscript",
+    "volunteer",
+    "mercenary",
+    "veteran"
+   ],
+   "ans": 2,
+   "section": 1,
+   "exp": "<strong>Answer: (c) mercenary.</strong> Concept: One-word substitution: mercenary A mercenary is a professional soldier hired to serve in a foreign army.<br><strong>Option-wise analysis:</strong> (a) conscript — Incorrect. A conscript is compelled to serve. (b) volunteer — Incorrect. A volunteer serves by choice, usually unpaid or for his own country. (c) ✓mercenary — Correct. (d) veteran — Incorrect. A veteran has long experience.<br><strong>Rule, usage &amp; examples:</strong> As an adjective, mercenary means motivated chiefly by money."
+  },
+  "14": {
+   "q": "MINT : COINS :: BREWERY : ?",
+   "options": [
+    "beer",
+    "grapes",
+    "wine",
+    "bread"
+   ],
+   "ans": 0,
+   "section": 1,
+   "exp": "<strong>Answer: (a) beer.</strong> Concept: Analogy: place and what is produced there A mint produces coins; a brewery produces beer.<br><strong>Option-wise analysis:</strong> (a) ✓beer — Correct. (b) grapes — Incorrect. Grapes are grown in a vineyard. (c) wine — Incorrect. Wine is made in a winery. (d) bread — Incorrect. Bread is made in a bakery.<br><strong>Rule, usage &amp; examples:</strong> Relation: place : product. Similar: tannery : leather, foundry : castings."
+  },
+  "15": {
+   "q": "OPHTHALMOLOGY : EYE :: DERMATOLOGY : ?",
+   "options": [
+    "heart",
+    "skin",
+    "bones",
+    "nerves"
+   ],
+   "ans": 1,
+   "section": 1,
+   "exp": "<strong>Answer: (b) skin.</strong> Concept: Analogy: branch of medicine and organ Ophthalmology deals with the eye; dermatology deals with the skin.<br><strong>Option-wise analysis:</strong> (a) heart — Incorrect. The heart is cardiology. (b) ✓skin — Correct. (c) bones — Incorrect. Bones are orthopaedics. (d) nerves — Incorrect. The nervous system is neurology.<br><strong>Rule, usage &amp; examples:</strong> Also: nephrology (kidney), gastroenterology (digestive system), otology (ear)."
+  },
+  "16": {
+   "q": "SPARK : CONFLAGRATION :: DRIZZLE : ?",
+   "options": [
+    "cloud",
+    "umbrella",
+    "deluge",
+    "drought"
+   ],
+   "ans": 2,
+   "section": 1,
+   "exp": "<strong>Answer: (c) deluge.</strong> Concept: Analogy: small beginning and huge form of the same thing A spark is a tiny fire; a conflagration is a huge one. A drizzle is light rain; a deluge is a huge downpour.<br><strong>Option-wise analysis:</strong> (a) cloud — Incorrect. A cloud is the source, not a larger form. (b) umbrella — Incorrect. An umbrella is protection from rain, not more rain. (c) ✓deluge — Correct. (d) drought — Incorrect. Drought is the absence of rain, an opposite.<br><strong>Rule, usage &amp; examples:</strong> Relation: minimum : maximum of the same phenomenon. Check the second pair keeps the same substance."
+  },
+  "17": {
+   "q": "The briefing was spoilt by ________ interruptions from the radio operator.",
+   "options": [
+    "consecutive",
+    "continuous",
+    "contiguous",
+    "continual"
+   ],
+   "ans": 3,
+   "section": 1,
+   "exp": "<strong>Answer: (d) continual.</strong> Concept: Confusables: continual versus continuous Continual means happening repeatedly with breaks. Interruptions come one after another, so continual.<br><strong>Option-wise analysis:</strong> (a) consecutive — Incorrect. Consecutive means following in order, without the sense of annoyance. (b) continuous — Incorrect. Continuous means without any break; a stream of interruptions with no gap is illogical. (c) contiguous — Incorrect. Contiguous means touching or adjacent. (d) ✓continual — Correct.<br><strong>Rule, usage &amp; examples:</strong> a continuous line, the continuous hum of a generator; continual complaints, continual interruptions."
+  },
+  "18": {
+   "q": "The news of the victory raised the ________ of the troops.",
+   "options": [
+    "morale",
+    "moral",
+    "morality",
+    "mortal"
+   ],
+   "ans": 0,
+   "section": 1,
+   "exp": "<strong>Answer: (a) morale.</strong> Concept: Confusables: morale versus moral Morale is the confidence and spirit of a group.<br><strong>Option-wise analysis:</strong> (a) ✓morale — Correct. (b) moral — Incorrect. Moral concerns right and wrong, or the lesson of a story. (c) morality — Incorrect. Morality is a system of right conduct. (d) mortal — Incorrect. Mortal means subject to death.<br><strong>Rule, usage &amp; examples:</strong> Stress: mo-RALE (spirit) versus MO-ral (ethics)."
+  },
+  "19": {
+   "q": "After the conference, the officers returned to their ________ units.",
+   "options": [
+    "respectful",
+    "respective",
+    "respectable",
+    "respected"
+   ],
+   "ans": 1,
+   "section": 1,
+   "exp": "<strong>Answer: (b) respective.</strong> Concept: Confusables: respective / respectful / respectable Respective means belonging separately to each one. Each officer went back to his own unit.<br><strong>Option-wise analysis:</strong> (a) respectful — Incorrect. Respectful means showing respect. (b) ✓respective — Correct. (c) respectable — Incorrect. Respectable means deserving respect. (d) respected — Incorrect. Respected means admired; it does not express ‘each his own’.<br><strong>Rule, usage &amp; examples:</strong> They returned to their respective homes."
+  },
+  "20": {
+   "q": "His grandfather ________ from Punjab and settled in Canada in 1950.",
+   "options": [
+    "emigrated",
+    "immigrated",
+    "migrated",
+    "emerged"
+   ],
+   "ans": 0,
+   "section": 1,
+   "exp": "<strong>Answer: (a) emigrated.</strong> Concept: Confusables: emigrate / immigrate / migrate To emigrate is to leave one’s own country to settle in another. The sentence is from the point of view of the country left (from Punjab).<br><strong>Option-wise analysis:</strong> (a) ✓emigrated — Correct. (b) immigrated — Incorrect. Immigrate is used from the point of view of the new country (immigrated to Canada). (c) migrated — Incorrect. Migrated usually describes seasonal movement (birds, workers). (d) emerged — Incorrect. Emerged means came out.<br><strong>Rule, usage &amp; examples:</strong> emigrate from; immigrate to/into."
+  },
+  "21": {
+   "q": "In which sentence does ‘charge’ mean ‘rush forward to attack’?",
+   "options": [
+    "The canteen charges fifty rupees for a meal.",
+    "The police charged him with desertion.",
+    "The cavalry charged the enemy guns at dawn.",
+    "Remember to charge the radio batteries tonight."
+   ],
+   "ans": 2,
+   "section": 1,
+   "exp": "<strong>Answer: (c) The cavalry charged the enemy guns at dawn.</strong> Concept: Multiple meanings: charge = rush forward to attack In the first sentence charge means rush forward in attack.<br><strong>Option-wise analysis:</strong> (a) The canteen charges fifty rupees for a meal. — Incorrect. Here it means ask as a price. (b) The police charged him with desertion. — Incorrect. Here it means accuse formally. (c) ✓The cavalry charged the enemy guns at dawn. — Correct. (d) Remember to charge the radio batteries tonight. — Incorrect. Here it means fill with electricity.<br><strong>Rule, usage &amp; examples:</strong> Other senses: in charge of (responsible for), a charge (explosive)."
+  },
+  "22": {
+   "q": "The word ‘covered’ in ‘The patrol <u>covered</u> thirty kilometres before dusk’ means",
+   "options": [
+    "hid",
+    "travelled over",
+    "reported on",
+    "insured"
+   ],
+   "ans": 1,
+   "section": 1,
+   "exp": "<strong>Answer: (b) travelled over.</strong> Concept: Multiple meanings: cover = travel a distance Used with a distance, cover means travel over it.<br><strong>Option-wise analysis:</strong> (a) hid — Incorrect. That is cover = conceal, which does not fit thirty kilometres. (b) ✓travelled over — Correct. (c) reported on — Incorrect. That is cover = report on (journalism). (d) insured — Incorrect. That is cover = insure.<br><strong>Rule, usage &amp; examples:</strong> Other senses: cover a topic (deal with), cover a retreat (protect with fire), cover for someone (substitute)."
+  },
+  "23": {
+   "q": "Several factors, including poor roads and early snow, ________ against the success of the plan.",
+   "options": [
+    "mutilated",
+    "mitigated",
+    "meditated",
+    "militated"
+   ],
+   "ans": 3,
+   "section": 1,
+   "exp": "<strong>Answer: (d) militated.</strong> Concept: Precise usage: militate versus mitigate Militate against means to be a powerful factor preventing something. Mitigate means make less severe and does not take against.<br><strong>Option-wise analysis:</strong> (a) mutilated — Incorrect. Mutilate is unrelated. (b) mitigated — Incorrect. Mitigate against is a common error. (c) meditated — Incorrect. Meditate is unrelated. (d) ✓militated — Correct.<br><strong>Rule, usage &amp; examples:</strong> Poor weather militated against an early start. Rest will mitigate the pain."
+  },
+  "24": {
+   "q": "The villagers came out <u>en masse</u> to welcome the returning soldiers.",
+   "options": [
+    "in secret",
+    "one by one",
+    "all together",
+    "reluctantly"
+   ],
+   "ans": 2,
+   "section": 1,
+   "exp": "<strong>Answer: (c) all together.</strong> Concept: Foreign expression: en masse (French) En masse means all together, as a group.<br><strong>Option-wise analysis:</strong> (a) in secret — Incorrect. It is not in secret. (b) one by one — Incorrect. It is not one by one. (c) ✓all together — Correct. (d) reluctantly — Incorrect. It is not reluctantly.<br><strong>Rule, usage &amp; examples:</strong> The villagers came out en masse to welcome the soldiers."
+  },
+  "25": {
+   "q": "The officer declined to comment on the inquiry, saying the matter was <u>sub judice</u>.",
+   "options": [
+    "already decided",
+    "under consideration by a court",
+    "beneath contempt",
+    "classified as secret"
+   ],
+   "ans": 1,
+   "section": 1,
+   "exp": "<strong>Answer: (b) under consideration by a court.</strong> Concept: Foreign expression: sub judice (Latin) Sub judice (‘under a judge’) means under judicial consideration and therefore not to be publicly discussed.<br><strong>Option-wise analysis:</strong> (a) already decided — Incorrect. It does not mean already decided. (b) ✓under consideration by a court — Correct. (c) beneath contempt — Incorrect. It does not mean beneath contempt. (d) classified as secret — Incorrect. It does not mean secret by law.<br><strong>Rule, usage &amp; examples:</strong> The minister declined to comment, as the matter was sub judice. SECTION B · GRAMMAR AND ERROR DETECTION"
+  },
+  "26": {
+   "q": "<u>During his leave,</u> (a) <u>the young captain</u> (b) <u>has gone to Kashmir twice.</u> (c) No error (d)",
+   "options": [
+    "During his leave,",
+    "the young captain",
+    "has gone to Kashmir twice.",
+    "No error"
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) has gone to Kashmir twice.</strong> Concept: Been (visited and returned) versus gone Has gone to Kashmir means he is still there, so it cannot happen twice. For completed visits, use has been to.<br><strong>Option-wise analysis:</strong> (a) During his leave, — Correct. (b) the young captain — Correct. (c) ✓has gone to Kashmir twice. — Contains the error: has gone to Kashmir twice → has been to Kashmir twice. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> She has gone to Delhi (she is there now). She has been to Delhi (she went and came back)."
+  },
+  "27": {
+   "q": "<u>Your second attempt is very better</u> (a) <u>than the first,</u> (b) <u>but it still needs work.</u> (c) No error (d)",
+   "options": [
+    "Your second attempt is very better",
+    "than the first,",
+    "but it still needs work.",
+    "No error"
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) Your second attempt is very better.</strong> Concept: Very cannot modify a comparative Comparatives are intensified with much, far or a lot, not very: much better.<br><strong>Option-wise analysis:</strong> (a) ✓Your second attempt is very better — Contains the error: very better → much better. (b) than the first, — Correct. (c) but it still needs work. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> very good but much/far better; very tall but much taller."
+  },
+  "28": {
+   "q": "<u>The storekeeper</u> (a) <u>was accused for stealing</u> (b) <u>rations from the depot.</u> (c) No error (d)",
+   "options": [
+    "The storekeeper",
+    "was accused for stealing",
+    "rations from the depot.",
+    "No error"
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) was accused for stealing.</strong> Concept: Accused of One is accused of an offence, not for.<br><strong>Option-wise analysis:</strong> (a) The storekeeper — Correct. (b) ✓was accused for stealing — Contains the error: accused for → accused of. (c) rations from the depot. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> accused of, charged with, convicted of, acquitted of, blamed for."
+  },
+  "29": {
+   "q": "<u>The Netherlands</u> (a) <u>is a small country</u> (b) <u>with a long seafaring history.</u> (c) No error (d)",
+   "options": [
+    "The Netherlands",
+    "is a small country",
+    "with a long seafaring history.",
+    "No error"
+   ],
+   "ans": 3,
+   "section": 2,
+   "exp": "<strong>Answer: (d) No error.</strong> Concept: Plural-form proper name with a singular verb (no error) The Netherlands is the name of one country and takes a singular verb. The sentence is correct.<br><strong>Option-wise analysis:</strong> (a) The Netherlands — Correct. (b) is a small country — Correct. (c) with a long seafaring history. — Correct. (d) ✓No error — Correct answer: there is no error.<br><strong>Rule, usage &amp; examples:</strong> Also singular: The United States is …, The Philippines is …"
+  },
+  "30": {
+   "q": "<u>Many climbers</u> (a) <u>lose their lives every year</u> (b) <u>on the Mount Everest.</u> (c) No error (d)",
+   "options": [
+    "Many climbers",
+    "lose their lives every year",
+    "on the Mount Everest.",
+    "No error"
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) on the Mount Everest.</strong> Concept: No article before Mount + name Names of single mountains take no article: on Mount Everest. Mountain ranges do: the Himalayas.<br><strong>Option-wise analysis:</strong> (a) Many climbers — Correct. (b) lose their lives every year — Correct. (c) ✓on the Mount Everest. — Contains the error: on the Mount Everest → on Mount Everest. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> Mount Abu, Kanchenjunga, Lake Wular (no article); the Alps, the Indian Ocean, the Ganga (article)."
+  },
+  "31": {
+   "q": "<u>His two brother-in-laws</u> (a) <u>are both serving</u> (b) <u>as officers in the Navy.</u> (c) No error (d)",
+   "options": [
+    "His two brother-in-laws",
+    "are both serving",
+    "as officers in the Navy.",
+    "No error"
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) His two brother-in-laws.</strong> Concept: Plural of compound nouns: brothers-in-law In compounds like brother-in-law, the main noun takes the plural: brothers-in-law.<br><strong>Option-wise analysis:</strong> (a) ✓His two brother-in-laws — Contains the error: brother-in- laws → brothers-in-law. (b) are both serving — Correct. (c) as officers in the Navy. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> commanders-in-chief, passers-by, courts martial, mothers-in-law."
+  },
+  "32": {
+   "q": "<u>The colonel</u> (a) <u>ordered for a new set of maps</u> (b) <u>from the Survey of India.</u> (c) No error (d)",
+   "options": [
+    "The colonel",
+    "ordered for a new set of maps",
+    "from the Survey of India.",
+    "No error"
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) ordered for a new set of maps.</strong> Concept: Order takes a direct object Order (= request to be supplied) takes a direct object: ordered a new set of maps.<br><strong>Option-wise analysis:</strong> (a) The colonel — Correct. (b) ✓ordered for a new set of maps — Contains the error: ordered for → ordered. (c) from the Survey of India. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> Similar: request, demand, emphasise, discuss take a direct object."
+  },
+  "33": {
+   "q": "<u>The terrain in Ladakh</u> (a) <u>is very</u> (b) <u>different than that of the Kashmir valley.</u> (c) No error (d)",
+   "options": [
+    "The terrain in Ladakh",
+    "is very",
+    "different than that of the Kashmir valley.",
+    "No error"
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) different than that of the Kashmir valley.</strong> Concept: Different from In formal British and Indian usage, different is followed by from.<br><strong>Option-wise analysis:</strong> (a) The terrain in Ladakh — Correct. (b) is very — Correct. (c) ✓different than that of the Kashmir valley. — Contains the error: different than → different from. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> different from (standard), different to (informal British), different than (American)."
+  },
+  "34": {
+   "q": "<u>The thieves stole him of</u> (a) <u>his wallet and his watch</u> (b) <u>while he slept on the train.</u> (c) No error (d)",
+   "options": [
+    "The thieves stole him of",
+    "his wallet and his watch",
+    "while he slept on the train.",
+    "No error"
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) The thieves stole him of.</strong> Concept: Rob a person, steal a thing One robs a person of something; one steals a thing from someone.<br><strong>Option-wise analysis:</strong> (a) ✓The thieves stole him of — Contains the error: stole him of → robbed him of. (b) his wallet and his watch — Correct. (c) while he slept on the train. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> They robbed him of his watch. They stole his watch from him."
+  },
+  "35": {
+   "q": "<u>Whoever wins the final</u> (a) <u>will represent the battalion</u> (b) <u>at the national championship.</u> (c) No error (d)",
+   "options": [
+    "Whoever wins the final",
+    "will represent the battalion",
+    "at the national championship.",
+    "No error"
+   ],
+   "ans": 3,
+   "section": 2,
+   "exp": "<strong>Answer: (d) No error.</strong> Concept: Whoever-clause as subject (no error) Whoever wins the final is a noun clause acting as the subject of will represent. The sentence is correct.<br><strong>Option-wise analysis:</strong> (a) Whoever wins the final — Correct. (b) will represent the battalion — Correct. (c) at the national championship. — Correct. (d) ✓No error — Correct answer: there is no error.<br><strong>Rule, usage &amp; examples:</strong> Whoever is the subject of its own clause (wins), so not whomever."
+  },
+  "36": {
+   "q": "<u>Because of an emergency at home,</u> (a) <u>he must go on leave yesterday</u> (b) <u>without waiting for formal approval.</u> (c) No error (d)",
+   "options": [
+    "Because of an emergency at home,",
+    "he must go on leave yesterday",
+    "without waiting for formal approval.",
+    "No error"
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) he must go on leave yesterday.</strong> Concept: Must has no past form; use had to Must cannot refer to past obligation. With yesterday, use had to.<br><strong>Option-wise analysis:</strong> (a) Because of an emergency at home, — Correct. (b) ✓he must go on leave yesterday — Contains the error: must go → had to go. (c) without waiting for formal approval. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> must have gone is deduction (he must have gone = surely he went), not obligation."
+  },
+  "37": {
+   "q": "<u>After two months in hospital,</u> (a) <u>the wounded major</u> (b) <u>found difficult to climb even a gentle slope.</u> (c) No error (d)",
+   "options": [
+    "After two months in hospital,",
+    "the wounded major",
+    "found difficult to climb even a gentle slope.",
+    "No error"
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) found difficult to climb even a gentle slope.</strong> Concept: Find it + adjective + to-infinitive When find is followed by an adjective and an infinitive, the dummy object it is needed: found it difficult to climb.<br><strong>Option-wise analysis:</strong> (a) After two months in hospital, — Correct. (b) the wounded major — Correct. (c) ✓found difficult to climb even a gentle slope. — Contains the error: found difficult → found it difficult. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> Also make it clear that, think it wise to, consider it necessary to."
+  },
+  "38": {
+   "q": "<u>He is best officer in the unit</u> (a) <u>and has won</u> (b) <u>almost every prize on offer.</u> (c) No error (d)",
+   "options": [
+    "He is best officer in the unit",
+    "and has won",
+    "almost every prize on offer.",
+    "No error"
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) He is best officer in the unit.</strong> Concept: The before a superlative A superlative needs the definite article: the best officer.<br><strong>Option-wise analysis:</strong> (a) ✓He is best officer in the unit — Contains the error: best officer → the best officer. (b) and has won — Correct. (c) almost every prize on offer. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> Exceptions: after a possessive (my best friend) and in predicative use without a noun (This method is best)."
+  },
+  "39": {
+   "q": "<u>All the furniture in the officers’ mess</u> (a) <u>was brought</u> (b) <u>from Burma in 1945.</u> (c) No error (d)",
+   "options": [
+    "All the furniture in the officers’ mess",
+    "was brought",
+    "from Burma in 1945.",
+    "No error"
+   ],
+   "ans": 3,
+   "section": 2,
+   "exp": "<strong>Answer: (d) No error.</strong> Concept: Uncountable furniture with a singular verb (no error) Furniture is uncountable, so All the furniture … was is correct. The sentence is correct.<br><strong>Option-wise analysis:</strong> (a) All the furniture in the officers’ mess — Correct. (b) was brought — Correct. (c) from Burma in 1945. — Correct. (d) ✓No error — Correct answer: there is no error.<br><strong>Rule, usage &amp; examples:</strong> All the equipment was …; All the information is …"
+  },
+  "40": {
+   "q": "<u>The adjutant</u> (a) <u>informed that the parade</u> (b) <u>had been postponed till Monday.</u> (c) No error (d)",
+   "options": [
+    "The adjutant",
+    "informed that the parade",
+    "had been postponed till Monday.",
+    "No error"
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) informed that the parade.</strong> Concept: Inform needs a personal object Inform must be followed by the person informed: informed us that. Compare announced that, which needs no object.<br><strong>Option-wise analysis:</strong> (a) The adjutant — Correct. (b) ✓informed that the parade — Contains the error: informed that → informed us that. (c) had been postponed till Monday. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> tell, inform, notify, remind + person; say, announce, explain + that."
+  },
+  "41": {
+   "q": "Consider the following sentences:<br>1. Where does the new adjutant live?<br>2. Who did tell you about the transfer?<br>3. What happened at the bridge last night?<br>4. How many soldiers were wounded?<br>Which of the sentences given above is/are correct?",
+   "options": [
+    "1, 2, 3 and 4",
+    "1 and 3 only",
+    "3 and 4 only",
+    "1, 3 and 4"
+   ],
+   "ans": 3,
+   "section": 2,
+   "exp": "<strong>Answer: (d) 1, 3 and 4.</strong> Concept: Questions: subject questions take no do Sentence 1 is correct. Sentence 2 is wrong: when who is the subject, no auxiliary do is used, so Who told you this? Sentence 3 is correct (what is the subject). Sentence 4 is correct.<br><strong>Option-wise analysis:</strong> (a) 1, 2, 3 and 4 — Incorrect. Sentence 2 is wrong. (b) 1 and 3 only — Incorrect. Sentence 4 is also correct. (c) 3 and 4 only — Incorrect. Sentence 1 is also correct. (d) ✓1, 3 and 4 — Correct. 1, 3 and 4.<br><strong>Rule, usage &amp; examples:</strong> Subject question: Who called? Object question: Whom did you call?"
+  },
+  "42": {
+   "q": "Consider the following sentences:<br>1. The lecture on logistics was boring.<br>2. I was very interesting in the lecture.<br>3. The news from the front was shocking.<br>4. We were exhausting after the march.<br>Which of the sentences given above is/are incorrect?",
+   "options": [
+    "2 and 4 only",
+    "2 only",
+    "1, 2 and 4",
+    "2, 3 and 4"
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) 2 and 4 only.</strong> Concept: Participial adjectives: -ed versus -ing Sentence 1 is correct. Sentence 2 is wrong: a person feels interested. Sentence 3 is correct. Sentence 4 is wrong: people feel exhausted; the march was exhausting.<br><strong>Option-wise analysis:</strong> (a) ✓2 and 4 only — Correct. 2 and 4 only. (b) 2 only — Incorrect. Sentence 4 is also wrong. (c) 1, 2 and 4 — Incorrect. Sentence 1 is correct. (d) 2, 3 and 4 — Incorrect. Sentence 3 is correct.<br><strong>Rule, usage &amp; examples:</strong> -ing: what causes the feeling; -ed: how one feels."
+  },
+  "43": {
+   "q": "Consider the following sentences:<br>1. Two passer-bys stopped to help the injured driver.<br>2. The data are not yet reliable.<br>3. The old colonel has three sons-in-law.<br>4. The police has arrived at the scene.<br>Which of the sentences given above is/are correct?",
+   "options": [
+    "2, 3 and 4",
+    "3 only",
+    "1, 2 and 3",
+    "2 and 3 only"
+   ],
+   "ans": 3,
+   "section": 2,
+   "exp": "<strong>Answer: (d) 2 and 3 only.</strong> Concept: Irregular plurals and plural-only nouns Sentence 1 is wrong: passers-by. Sentence 2 is correct: data as a plural is standard in formal usage. Sentence 3 is correct. Sentence 4 is wrong: police is always plural, so have arrived.<br><strong>Option-wise analysis:</strong> (a) 2, 3 and 4 — Incorrect. Sentence 4 is wrong. (b) 3 only — Incorrect. Sentence 2 is also correct. (c) 1, 2 and 3 — Incorrect. Sentence 1 is wrong. (d) ✓2 and 3 only — Correct. 2 and 3 only.<br><strong>Rule, usage &amp; examples:</strong> datum/data, passer-by/passers-by, son-in-law/sons-in-law; police, cattle, people are plural."
+  },
+  "44": {
+   "q": "Consider the following sentences:<br>1. Each soldier has his own rifle.<br>2. Every of the soldiers was given a medal.<br>3. Both of them were absent from the parade.<br>4. All the two rifles were found to be faulty.<br>Which of the sentences given above is/are incorrect?",
+   "options": [
+    "2 only",
+    "2 and 4 only",
+    "2, 3 and 4",
+    "1, 2 and 4"
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) 2 and 4 only.</strong> Concept: Determiners: each, every, both, all Sentence 1 is correct. Sentence 2 is wrong: every cannot be followed by of, so every one of the soldiers or every soldier. Sentence 3 is correct. Sentence 4 is wrong: for two, use both.<br><strong>Option-wise analysis:</strong> (a) 2 only — Incorrect. Sentence 4 is also wrong. (b) ✓2 and 4 only — Correct. 2 and 4 only. (c) 2, 3 and 4 — Incorrect. Sentence 3 is correct. (d) 1, 2 and 4 — Incorrect. Sentence 1 is correct.<br><strong>Rule, usage &amp; examples:</strong> each of ✓, every one of ✓, every of ✗; both for two, all for more than two."
+  },
+  "45": {
+   "q": "He said, “Goodbye, my friends.” Select the correct indirect form.",
+   "options": [
+    "He bade his friends goodbye.",
+    "He said that goodbye to his friends.",
+    "He told goodbye his friends.",
+    "He asked his friends goodbye."
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) He bade his friends goodbye.</strong> Concept: Indirect speech: a greeting or farewell A farewell is reported with bade … goodbye (or bade farewell to), not with said that.<br><strong>Option-wise analysis:</strong> (a) ✓He bade his friends goodbye. — Correct. (b) He said that goodbye to his friends. — Incorrect. Said that goodbye is ungrammatical. (c) He told goodbye his friends. — Incorrect. Told goodbye his friends is wrong. (d) He asked his friends goodbye. — Incorrect. Asked reports questions, not farewells.<br><strong>Rule, usage &amp; examples:</strong> Good morning → wished … good morning; Goodbye → bade … goodbye; Thank you → thanked."
+  },
+  "46": {
+   "q": "Select the passive form of: ‘The colonel gave the cadet a medal.’",
+   "options": [
+    "The cadet has been given a medal by the colonel.",
+    "The cadet was given to a medal by the colonel.",
+    "The cadet was given a medal by the colonel.",
+    "The cadet was gave a medal by the colonel."
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) The cadet was given a medal by the colonel.</strong> Concept: Passive of a verb with two objects The colonel gave the cadet a medal → The cadet was given a medal by the colonel. The indirect object (the cadet) becomes the subject.<br><strong>Option-wise analysis:</strong> (a) The cadet has been given a medal by the colonel. — Incorrect. Has been given changes the tense. (b) The cadet was given to a medal by the colonel. — Incorrect. Given to a medal reverses the roles. (c) ✓The cadet was given a medal by the colonel. — Correct. (d) The cadet was gave a medal by the colonel. — Incorrect. Was gave is ungrammatical.<br><strong>Rule, usage &amp; examples:</strong> Either object can become the subject: A medal was given to the cadet."
+  },
+  "47": {
+   "q": "He said, “I may go to Leh next week.” Select the correct indirect form.",
+   "options": [
+    "He said that he might go to Leh next week.",
+    "He said that he may go to Leh the following week.",
+    "He said that he might go to Leh the following week.",
+    "He said that he would go to Leh the following week."
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) He said that he might go to Leh the following week.</strong> Concept: Indirect speech: may and next week After a past reporting verb, may → might and next week → the following week.<br><strong>Option-wise analysis:</strong> (a) He said that he might go to Leh next week. — Incorrect. Next week is not changed. (b) He said that he may go to Leh the following week. — Incorrect. May is not backshifted. (c) ✓He said that he might go to Leh the following week. — Correct. (d) He said that he would go to Leh the following week. — Incorrect. Would changes possibility into certainty.<br><strong>Rule, usage &amp; examples:</strong> tomorrow → the next day, next week → the following week, ago → before."
+  },
+  "48": {
+   "q": "Combine: ‘This is the officer. His son won the gold medal.’",
+   "options": [
+    "This is the officer whose son won the gold medal.",
+    "This is the officer who his son won the gold medal.",
+    "This is the officer whom son won the gold medal.",
+    "This is the officer which son won the gold medal."
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) This is the officer whose son won the gold medal.</strong> Concept: Synthesis with whose The two sentences share a person (the officer / his son). His becomes whose.<br><strong>Option-wise analysis:</strong> (a) ✓This is the officer whose son won the gold medal. — Correct. (b) This is the officer who his son won the gold medal. — Incorrect. Who his son keeps the pronoun. (c) This is the officer whom son won the gold medal. — Incorrect. Whom is not possessive. (d) This is the officer which son won the gold medal. — Incorrect. Which is not used for people.<br><strong>Rule, usage &amp; examples:</strong> Possessive his/her/its/their → whose."
+  },
+  "49": {
+   "q": "Select the passive form of: ‘The other cadets laughed at him.’",
+   "options": [
+    "He was laughing at by the other cadets.",
+    "He was laughed by the other cadets.",
+    "At him was laughed by the other cadets.",
+    "He was laughed at by the other cadets."
+   ],
+   "ans": 3,
+   "section": 2,
+   "exp": "<strong>Answer: (d) He was laughed at by the other cadets.</strong> Concept: Passive of a prepositional verb In the passive of a verb + preposition (laugh at), the preposition stays after the verb: He was laughed at.<br><strong>Option-wise analysis:</strong> (a) He was laughing at by the other cadets. — Incorrect. Was laughing at is active. (b) He was laughed by the other cadets. — Incorrect. The preposition has been dropped. (c) At him was laughed by the other cadets. — Incorrect. At him was laughed is ungrammatical. (d) ✓He was laughed at by the other cadets. — Correct.<br><strong>Rule, usage &amp; examples:</strong> The matter will be looked into. The child was looked after."
+  },
+  "50": {
+   "q": "Select the sentence closest in meaning to: ‘No other soldier in the platoon is as strong as Ravi.’",
+   "options": [
+    "Ravi is stronger than some soldiers in the platoon.",
+    "Ravi is the strongest soldier in the platoon.",
+    "Ravi is not the strongest soldier in the platoon.",
+    "Ravi is as strong as any other soldier in the platoon."
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) Ravi is the strongest soldier in the platoon.</strong> Concept: Degrees of comparison: No other … as … as ‘No other soldier is as strong as Ravi’ means Ravi is the strongest.<br><strong>Option-wise analysis:</strong> (a) Ravi is stronger than some soldiers in the platoon. — Incorrect. ‘Stronger than some’ weakens the claim. (b) ✓Ravi is the strongest soldier in the platoon. — Correct. (c) Ravi is not the strongest soldier in the platoon. — Incorrect. ‘Not the strongest’ reverses it. (d) Ravi is as strong as any other soldier in the platoon. — Incorrect. ‘As strong as any other’ allows equals.<br><strong>Rule, usage &amp; examples:</strong> Positive (No other … as … as) = Comparative (…er than any other) = Superlative (the …est). SECTION C · SENTENCE IMPROVEMENT AND COMPLETION"
+  },
+  "51": {
+   "q": "We <u>have been knowing each other</u> since our first term at the academy.",
+   "options": [
+    "have known each other",
+    "knew each other",
+    "are knowing each other",
+    "No improvement"
+   ],
+   "ans": 0,
+   "section": 3,
+   "exp": "<strong>Answer: (a) have known each other.</strong> Concept: Stative verb know: no continuous form Know is a stative verb and is not used in the continuous. For a state continuing up to now, use the present perfect simple: have known.<br><strong>Option-wise analysis:</strong> (a) ✓have known each other — Correct. (b) knew each other — Incorrect. Knew (simple past) does not reach up to the present. (c) are knowing each other — Incorrect. Are knowing is still continuous. (d) No improvement — Incorrect. The underlined part contains an error, so it needs improvement.<br><strong>Rule, usage &amp; examples:</strong> Stative verbs: know, believe, own, belong, seem, consist."
+  },
+  "52": {
+   "q": "The patrol <u>reached at the village</u> just before dusk.",
+   "options": [
+    "arrived the village",
+    "reached to the village",
+    "reached the village",
+    "No improvement"
+   ],
+   "ans": 2,
+   "section": 3,
+   "exp": "<strong>Answer: (c) reached the village.</strong> Concept: Reach takes a direct object Reach (= arrive at) is transitive: reached the village. Compare arrived at.<br><strong>Option-wise analysis:</strong> (a) arrived the village — Incorrect. Arrived the village lacks at. (b) reached to the village — Incorrect. Reached to is wrong. (c) ✓reached the village — Correct. (d) No improvement — Incorrect. The underlined part contains an error, so it needs improvement.<br><strong>Rule, usage &amp; examples:</strong> reach a place; arrive at/in a place; get to a place."
+  },
+  "53": {
+   "q": "The old soldier <u>was reluctant for accepting</u> a desk job at headquarters.",
+   "options": [
+    "was reluctant in accepting",
+    "was reluctant to accept",
+    "was reluctant of accepting",
+    "No improvement"
+   ],
+   "ans": 1,
+   "section": 3,
+   "exp": "<strong>Answer: (b) was reluctant to accept.</strong> Concept: Reluctant to + infinitive Reluctant is followed by a to-infinitive.<br><strong>Option-wise analysis:</strong> (a) was reluctant in accepting — Incorrect. Reluctant in accepting is not idiomatic. (b) ✓was reluctant to accept — Correct. (c) was reluctant of accepting — Incorrect. Reluctant of is wrong. (d) No improvement — Incorrect. The underlined part contains an error, so it needs improvement.<br><strong>Rule, usage &amp; examples:</strong> reluctant/unwilling/hesitant to do; averse to doing."
+  },
+  "54": {
+   "q": "<u>The both brothers</u> joined the army on the same day.",
+   "options": [
+    "Both of brothers",
+    "The both of brothers",
+    "Both the brothers",
+    "No improvement"
+   ],
+   "ans": 2,
+   "section": 3,
+   "exp": "<strong>Answer: (c) Both the brothers.</strong> Concept: Both + the + noun Both comes before the: Both the brothers or simply Both brothers.<br><strong>Option-wise analysis:</strong> (a) Both of brothers — Incorrect. Both of brothers needs the. (b) The both of brothers — Incorrect. The both of brothers is ungrammatical. (c) ✓Both the brothers — Correct. (d) No improvement — Incorrect. The underlined part contains an error, so it needs improvement.<br><strong>Rule, usage &amp; examples:</strong> Similarly all the soldiers, half the time, double the amount."
+  },
+  "55": {
+   "q": "He has <u>lesser money than</u> his younger brother.",
+   "options": [
+    "less money than",
+    "fewer money than",
+    "least money than",
+    "No improvement"
+   ],
+   "ans": 0,
+   "section": 3,
+   "exp": "<strong>Answer: (a) less money than.</strong> Concept: Less (quantity) versus lesser (importance) For a smaller amount of something uncountable (money), use less. Lesser means of smaller importance (a lesser officer, the lesser evil).<br><strong>Option-wise analysis:</strong> (a) ✓less money than — Correct. (b) fewer money than — Incorrect. Fewer is for countable nouns. (c) least money than — Incorrect. Least is the superlative and cannot take than. (d) No improvement — Incorrect. The underlined part contains an error, so it needs improvement.<br><strong>Rule, usage &amp; examples:</strong> less money, fewer coins, the lesser of two evils."
+  },
+  "56": {
+   "q": "<u>So far as I know</u>, the bridge at Kiratpur is still intact.",
+   "options": [
+    "So long as I know",
+    "As much as I know",
+    "As far I know",
+    "No improvement"
+   ],
+   "ans": 3,
+   "section": 3,
+   "exp": "<strong>Answer: (d) No improvement.</strong> Concept: So far as I know (no improvement) So far as I know and As far as I know are both standard. The sentence is correct.<br><strong>Option-wise analysis:</strong> (a) So long as I know — Incorrect. So long as means ‘provided that’. (b) As much as I know — Incorrect. As much as changes the meaning to degree. (c) As far I know — Incorrect. As far I know drops a word. (d) ✓No improvement — Correct. The sentence needs no improvement.<br><strong>Rule, usage &amp; examples:</strong> Do not ‘correct’ an expression just because a more common variant exists."
+  },
+  "57": {
+   "q": "After three attempts, she finally <u>succeeded to win</u> the shooting trophy.",
+   "options": [
+    "succeeded to winning",
+    "succeeded in winning",
+    "succeeded for winning",
+    "No improvement"
+   ],
+   "ans": 1,
+   "section": 3,
+   "exp": "<strong>Answer: (b) succeeded in winning.</strong> Concept: Succeed in + gerund Succeed is followed by in + gerund.<br><strong>Option-wise analysis:</strong> (a) succeeded to winning — Incorrect. Succeeded to win is wrong; succeed to means inherit (succeed to the throne). (b) ✓succeeded in winning — Correct. (c) succeeded for winning — Incorrect. Succeeded for winning is wrong. (d) No improvement — Incorrect. The underlined part contains an error, so it needs improvement.<br><strong>Rule, usage &amp; examples:</strong> succeed in, persist in, insist on, prevent from + gerund."
+  },
+  "58": {
+   "q": "The scout moved so ________ through the undergrowth that even the sentries, who were fully ________, did not hear him.",
+   "options": [
+    "clumsily … deaf",
+    "noisily … alert",
+    "stealthily … asleep",
+    "stealthily … alert"
+   ],
+   "ans": 3,
+   "section": 3,
+   "exp": "<strong>Answer: (d) stealthily … alert.</strong> Concept: Double blank: even as a logic clue Even the sentries … did not hear only makes sense if the sentries were listening carefully. So the scout moved stealthily and the sentries were alert.<br><strong>Option-wise analysis:</strong> (a) clumsily … deaf — Incorrect. A clumsy scout would be heard, and deaf sentries would not be a test. (b) noisily … alert — Incorrect. Moving noisily contradicts did not hear. (c) stealthily … asleep — Incorrect. If the sentries were asleep, even loses its force. (d) ✓stealthily … alert — Correct.<br><strong>Rule, usage &amp; examples:</strong> Even marks the least likely case: the sentries were the ones most expected to hear."
+  },
+  "59": {
+   "q": "He was so ________ that he believed every rumour he heard in the canteen.",
+   "options": [
+    "guiltless",
+    "guileful",
+    "gallant",
+    "gullible"
+   ],
+   "ans": 3,
+   "section": 3,
+   "exp": "<strong>Answer: (d) gullible.</strong> Concept: Vocabulary from a result clause: gullible A person who believes every rumour is gullible: easily deceived.<br><strong>Option-wise analysis:</strong> (a) guiltless — Incorrect. Guiltless means innocent. (b) guileful — Incorrect. Guileful means crafty, the opposite. (c) gallant — Incorrect. Gallant means brave or courteous. (d) ✓gullible — Correct.<br><strong>Rule, usage &amp; examples:</strong> Synonyms: credulous, naive, trusting. Antonyms: sceptical, shrewd."
+  },
+  "60": {
+   "q": "I ________ him since we left the academy in 2019.",
+   "options": [
+    "am not seeing",
+    "didn’t see",
+    "haven’t seen",
+    "hadn’t seen"
+   ],
+   "ans": 2,
+   "section": 3,
+   "exp": "<strong>Answer: (c) haven’t seen.</strong> Concept: Present perfect with since + past event From a past point (since we left) up to now, the main clause takes the present perfect: haven’t seen.<br><strong>Option-wise analysis:</strong> (a) am not seeing — Incorrect. Am not seeing is wrong with since. (b) didn’t see — Incorrect. Didn’t see does not reach up to the present. (c) ✓haven’t seen — Correct. (d) hadn’t seen — Incorrect. Hadn’t seen needs a past reference point.<br><strong>Rule, usage &amp; examples:</strong> since + past simple in the time clause; present perfect in the main clause."
+  }
+ },
+ "maths": [
+  {
+   "id": 1,
+   "q": "Eight chairs are numbered 1 to 8. Two women and three men wish to occupy one chair each. First the women choose the chairs from amongst the chairs marked 1 to 4, and then the men select the chairs from amongst the remaining. The number of possible arrangements is",
+   "options": [
+    "\\({}^4C_3 \\times {}^4C_2\\)",
+    "\\({}^4C_2 \\times {}^4P_3\\)",
+    "\\({}^4P_2 \\times {}^4P_3\\)",
+    "None of these"
+   ],
+   "ans": 3,
+   "key": "d"
+  },
+  {
+   "id": 2,
+   "q": "Let \\(A = \\{x : x \\text{ is a prime number and } x < 30\\}\\). The number of different rational numbers whose numerator and denominator belong to \\(A\\) is",
+   "options": [
+    "90",
+    "180",
+    "91",
+    "None of these"
+   ],
+   "ans": 2,
+   "key": "c"
+  },
+  {
+   "id": 3,
+   "q": "Let \\(S\\) be the set of all functions from the set \\(A\\) to the set \\(A\\). If \\(n(A) = k\\), then \\(n(S)\\) is",
+   "options": [
+    "\\(k!\\)",
+    "\\(k^k\\)",
+    "\\(2^k - 1\\)",
+    "\\(2^k\\)"
+   ],
+   "ans": 1,
+   "key": "b"
+  },
+  {
+   "id": 4,
+   "q": "Let \\(A\\) be the set of 4-digit numbers \\(a_1a_2a_3a_4\\) where \\(a_1 > a_2 > a_3 > a_4\\). Then \\(n(A)\\) is equal to",
+   "options": [
+    "126",
+    "84",
+    "210",
+    "None of these"
+   ],
+   "ans": 2,
+   "key": "c"
+  },
+  {
+   "id": 5,
+   "q": "An \\(n\\)-digit number is a positive number with exactly \\(n\\) digits. Nine hundred distinct \\(n\\)-digit numbers are to be formed using only the three digits 2, 5 and 7. The smallest value of \\(n\\) for which this is possible is",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "ans": 1,
+   "key": "b"
+  },
+  {
+   "id": 6,
+   "q": "In a country, no two persons have an identical set of teeth and there is no person without a tooth. Also no person has more than 32 teeth. If the shape and size of a tooth is disregarded and only the position of the tooth is considered, then the maximum population of the country can be",
+   "options": [
+    "\\(2^{32}\\)",
+    "\\(2^{32} - 1\\)",
+    "Cannot be determined",
+    "None of these"
+   ],
+   "ans": 1,
+   "key": "b"
+  },
+  {
+   "id": 7,
+   "q": "\\(n\\) different toys have to be distributed among \\(n\\) children. The total number of ways in which these toys can be distributed so that exactly one child gets no toy is equal to",
+   "options": [
+    "\\(n!\\)",
+    "\\(n! \\cdot {}^nC_2\\)",
+    "\\((n-1)! \\cdot {}^nC_2\\)",
+    "\\(n! \\cdot {}^{n-1}C_2\\)"
+   ],
+   "ans": 1,
+   "key": "b"
+  },
+  {
+   "id": 8,
+   "q": "The total number of permutations of \\(k\\) different things in a row, taken not more than \\(r\\) at a time (each thing may be repeated any number of times), is equal to",
+   "options": [
+    "\\(k^r - 1\\)",
+    "\\(k^r\\)",
+    "\\(\\dfrac{k^r - 1}{k - 1}\\)",
+    "\\(\\dfrac{k(k^r - 1)}{k - 1}\\)"
+   ],
+   "ans": 3,
+   "key": "d"
+  },
+  {
+   "id": 9,
+   "q": "A person predicts the outcome of 20 cricket matches of his home team. Each match can result in a win, loss or tie for the home team. The total number of ways in which he can make the predictions so that exactly 10 predictions are correct is equal to",
+   "options": [
+    "\\({}^{20}C_{10} \\cdot 2^{10}\\)",
+    "\\({}^{20}C_{10} \\cdot 3^{20}\\)",
+    "\\({}^{20}C_{10} \\cdot 3^{10}\\)",
+    "\\({}^{20}C_{10} \\cdot 2^{20}\\)"
+   ],
+   "ans": 0,
+   "key": "a"
+  },
+  {
+   "id": 10,
+   "q": "The total number of numbers that are less than \\(3 \\times 10^8\\) and can be formed using the digits 1, 2, 3 is equal to",
+   "options": [
+    "\\(\\dfrac{1}{2}\\left(3^9 + 4 \\cdot 3^8\\right)\\)",
+    "\\(\\dfrac{1}{2}\\left(3^9 - 3\\right)\\)",
+    "\\(\\dfrac{1}{2}\\left(7 \\cdot 3^8 - 3\\right)\\)",
+    "\\(\\dfrac{1}{2}\\left(3^9 - 3 + 3^8\\right)\\)"
+   ],
+   "ans": 2,
+   "key": "c"
+  },
+  {
+   "id": 11,
+   "q": "In an examination of 9 papers, a candidate has to pass in more papers than the number of papers in which he fails, in order to be successful. The number of ways in which he can be unsuccessful is",
+   "options": [
+    "255",
+    "256",
+    "193",
+    "319"
+   ],
+   "ans": 1,
+   "key": "b"
+  },
+  {
+   "id": 12,
+   "q": "In a club election, the number of contestants is one more than the maximum number of candidates for which a voter can vote. If the total number of ways in which a voter can vote is 62, then the number of candidates is",
+   "options": [
+    "7",
+    "5",
+    "6",
+    "None of these"
+   ],
+   "ans": 2,
+   "key": "c"
+  },
+  {
+   "id": 13,
+   "q": "Two players \\(P_1\\) and \\(P_2\\) play a series of \\(2n\\) games. Each game can result in either a win or a loss for \\(P_1\\). The total number of ways in which \\(P_1\\) can win the series (i.e. win more games than he loses) is equal to",
+   "options": [
+    "\\(\\dfrac{1}{2}\\left(2^{2n} - {}^{2n}C_n\\right)\\)",
+    "\\(\\dfrac{1}{2}\\left(2^{2n} - 2 \\cdot {}^{2n}C_n\\right)\\)",
+    "\\(\\dfrac{1}{2}\\left(2^{n} - {}^{2n}C_n\\right)\\)",
+    "\\(\\dfrac{1}{2}\\left(2^{n} - 2 \\cdot {}^{2n}C_n\\right)\\)"
+   ],
+   "ans": 0,
+   "key": "a"
+  },
+  {
+   "id": 14,
+   "q": "In the decimal system of numeration, the number of 6-digit numbers in which the sum of the digits is divisible by 5 is",
+   "options": [
+    "180000",
+    "540000",
+    "\\(5 \\times 10^5\\)",
+    "None of these"
+   ],
+   "ans": 0,
+   "key": "a"
+  },
+  {
+   "id": 15,
+   "q": "The number of different matrices that can be formed with elements 0, 1, 2 or 3, each matrix having 4 elements, is",
+   "options": [
+    "\\(3 \\times 2^4\\)",
+    "\\(2 \\times 4^4\\)",
+    "\\(3 \\times 4^4\\)",
+    "None of these"
+   ],
+   "ans": 2,
+   "key": "c"
+  },
+  {
+   "id": 16,
+   "q": "There are 20 questions in a question paper. If no two students solve the same combination of questions but solve an equal number of questions, then the maximum number of students who appeared in the examination is",
+   "options": [
+    "\\({}^{20}C_9\\)",
+    "\\({}^{20}C_{11}\\)",
+    "\\({}^{20}C_{10}\\)",
+    "None of these"
+   ],
+   "ans": 2,
+   "key": "c"
+  },
+  {
+   "id": 17,
+   "q": "A shopkeeper sells three varieties of perfumes and he has a large number of bottles of the same size of each variety in his stock. There are 5 places in a row in his showcase. The number of different ways of displaying the three varieties of perfumes in the showcase (each variety displayed at least once) is",
+   "options": [
+    "6",
+    "50",
+    "150",
+    "None of these"
+   ],
+   "ans": 2,
+   "key": "c"
+  },
+  {
+   "id": 18,
+   "q": "The number of ways in which 3 boys and 3 girls (all of different heights) can be arranged in a line, so that boys as well as girls among themselves are in decreasing order of height from left to right, is",
+   "options": [
+    "1",
+    "\\(6!\\)",
+    "20",
+    "None of these"
+   ],
+   "ans": 2,
+   "key": "c"
+  },
+  {
+   "id": 19,
+   "q": "The number of ways in which a mixed doubles game can be arranged amongst 9 married couples, if no husband and wife play in the same game, is",
+   "options": [
+    "756",
+    "1512",
+    "3024",
+    "None of these"
+   ],
+   "ans": 1,
+   "key": "b"
+  },
+  {
+   "id": 20,
+   "q": "The number of times the digit 3 will be written when listing the integers from 1 to 1000 is",
+   "options": [
+    "269",
+    "300",
+    "271",
+    "302"
+   ],
+   "ans": 1,
+   "key": "b"
+  }
+ ],
+ "english_structure": [
+  {
+   "type": "section",
+   "before": 1,
+   "title": "SECTION A: VOCABULARY AND WORD USAGE (ITEMS 1–25)"
+  },
+  {
+   "type": "directions",
+   "before": 1,
+   "items": "Items 1–5",
+   "text": "Each of the following items contains a sentence with a word underlined. Select the option that is nearest in meaning to the underlined word as used in the sentence."
+  },
+  {
+   "type": "directions",
+   "before": 6,
+   "items": "Items 6–9",
+   "text": "Each of the following items contains a sentence with a word underlined. Select the option that is most nearly opposite in meaning to the underlined word as used in the sentence."
+  },
+  {
+   "type": "directions",
+   "before": 10,
+   "items": "Items 10–13",
+   "text": "Select the word that can best replace the given expression."
+  },
+  {
+   "type": "directions",
+   "before": 14,
+   "items": "Items 14–16",
+   "text": "Each of the following items contains a pair of words related in a certain way. Select the option that completes the second pair in the same way."
+  },
+  {
+   "type": "directions",
+   "before": 17,
+   "items": "Items 17–20",
+   "text": "Each of the following sentences has a blank. Select the word that fits the blank most appropriately."
+  },
+  {
+   "type": "directions",
+   "before": 21,
+   "items": "Items 21–23",
+   "text": "Read each item carefully and answer as directed."
+  },
+  {
+   "type": "directions",
+   "before": 24,
+   "items": "Items 24–25",
+   "text": "Each of the following sentences contains an expression of foreign origin, underlined. Select the option that gives its meaning as used in the sentence."
+  },
+  {
+   "type": "section",
+   "before": 26,
+   "title": "SECTION B: GRAMMAR AND ERROR DETECTION (ITEMS 26–50)"
+  },
+  {
+   "type": "directions",
+   "before": 26,
+   "items": "Items 26–40",
+   "text": "Each item in this group has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part. If there is no error, your response should be (d)."
+  },
+  {
+   "type": "directions",
+   "before": 41,
+   "items": "Items 41–44",
+   "text": "Consider the sentences given in each item and answer as directed."
+  },
+  {
+   "type": "directions",
+   "before": 45,
+   "items": "Items 45–50",
+   "text": "Select the option that answers each item correctly."
+  },
+  {
+   "type": "section",
+   "before": 51,
+   "title": "SECTION C: SENTENCE IMPROVEMENT AND COMPLETION (ITEMS 51–60)"
+  },
+  {
+   "type": "directions",
+   "before": 51,
+   "items": "Items 51–57",
+   "text": "Each of the following sentences has a part underlined. Below each sentence are three possible substitutes for the underlined part. If one of them is better than the underlined part, mark it as your response. If none of the substitutes improves the sentence, your response should be (d)."
+  },
+  {
+   "type": "directions",
+   "before": 58,
+   "items": "Items 58–60",
+   "text": "Each of the following sentences has one or more blanks. Select the option that completes the sentence most appropriately."
+  }
+ ],
+ "section_titles": {
+  "1": "SECTION A: VOCABULARY AND WORD USAGE",
+  "2": "SECTION B: GRAMMAR AND ERROR DETECTION",
+  "3": "SECTION C: SENTENCE IMPROVEMENT AND COMPLETION"
+ },
+ "booklet_phrase": "the first 60 items (Questions 1–60) across Sections A to C"
+}
