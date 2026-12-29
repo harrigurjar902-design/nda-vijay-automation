@@ -31,6 +31,12 @@ SCRIPT_DIR = pathlib.Path(__file__).resolve().parent
 OFFSET_FILE = SCRIPT_DIR / "faq_bot_offset.txt"
 CHANNEL = "https://t.me/NDA_VijayAbhiyan"
 DISCUSSION = "https://t.me/NDA_VijayAbhiyandiscussion"
+APPS = [
+    ("English", "https://ndavijayabhiyanenglish.intactlinden256.chatgpt.site/"),
+    ("Biology", "https://nda-vijay-biology-studio.intactlinden256.chatgpt.site/"),
+    ("Geography", "https://nda-vijay-geography.intactlinden256.chatgpt.site/"),
+    ("Chemistry", "https://ndavijayabhiyanchemistry.intactlinden256.chatgpt.site/"),
+]
 _last_reply = {}
 
 
@@ -62,6 +68,26 @@ def current_test_link():
 def answer_for(text: str):
     t = text.lower()
     link, eng, maths = current_test_link()
+    # --- Pehchan: bot owner ki pehchan nahi banata, saaf batata hai ---
+    if any(k in t for k in ["kaun ho", "kon ho", "tum kaun", "aap kaun", "harri bhai ho",
+                            "admin ho kya", "bot ho kya", "tum bot ho"]):
+        return ("Main NDA Vijay ABHIYAN ka assistant bot hoon 🤖 Channel team ki taraf se "
+                "yahan sawalon ke jawab deta hoon. Personal baat karni ho to Harri bhai group me hi milenge 🫡")
+    # --- Apps ---
+    if any(k in t for k in ["apps", "study app", "app link", "revision app", "notes app"]):
+        lines = "\n".join(f"{i+1}. {n} — {u}" for i, (n, u) in enumerate(APPS))
+        return ("🎁 Hamare FREE revision apps (link par click karke kholo):\n" + lines +
+                "\nBaki apps bhi jaldi aa rahe hain 🔥 Jai Hind 🫡")
+    # --- Greeting / chhoti baat (friendly, jaise owner baat karta hai) ---
+    if t.strip() in ("hi", "hello", "hey", "namaste", "jai hind", "jai hind 🫡"):
+        return "Jai Hind bhai 🫡 Kaise ho? Test link, PDF timing ya kisi cheez me doubt ho to yahi pooch lo 👇"
+    if any(k in t for k in ["kaise ho", "kese ho", "kya haal"]):
+        return "Badhiya bhai, tum batao padhai kaisi chal rahi hai? 💪 Aaj ka test shaam 8:45 PM hai, taiyaar rehna!"
+    if any(k in t for k in ["haha", "😂", "majaa", "maza", "funny"]):
+        return "Haha sahi hai 😄 Masti chalegi, bas padhai bhi side me chalti rahe — shaam 8:45 PM test hai, miss mat karna 🫡"
+    # --- Decorum: fight/abuse wali baat ho to pyaar se roko ---
+    if any(k in t for k in ["bewakoof", "pagal", "chutiya", "bhosd", "madarchod", "fuck"]):
+        return "Bhai group me izzat se baat karte hain 🙏 Ladai-jhagda nahi, sirf padhai. Koi doubt ho to pooch lo, help milegi 🫡"
     if any(k in t for k in ["test link", "test kaha", "test kaise", "kaunsa test", "aaj ka test", "attempt"]):
         return (f"📚 Aaj ka test yahan hai 👇\n{link}\n"
                 f"⏰ Roz shaam 8:45 PM naya test live hota hai (English 60 Q + Maths 20 Q).\n"
