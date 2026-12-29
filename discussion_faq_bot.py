@@ -24,6 +24,14 @@ Env:
   BOT_TOKEN           (zaroori)
   DISCUSSION_CHAT_ID  (reply sirf isi group me hoga)
   EOS_CURRENT_JSON    (optional, test link yahan se aayegi; default ./eos_data/current.json)
+
+AI MODE (samajh-bujh wale jawab — optional lekin recommended):
+  AI_API_KEY   OpenAI ki key (ya kisi bhi OpenAI-compatible API ki key)
+  AI_BASE_URL  default https://api.openai.com/v1
+  AI_MODEL     default gpt-4o-mini
+  AI_API_KEY set ho to bot har sawal samajh kar owner ki style me fresh jawab banayega
+  (hasi-mazaak par usi tone me, doubt par samajh kar). Key na ho to FAQ jawab chalenge.
+  Pehchan wala niyam AI par bhi lagu hai: bot owner nahi banta, assistant bot hi rehta hai.
 """
 import json, os, pathlib, sys, time, urllib.request, urllib.parse
 
@@ -128,6 +136,54 @@ def answer_for(text: str):
     return None
 
 
+def _needs_guard(t: str) -> bool:
+    return any(k in t for k in ["kaun ho", "kon ho", "tum kaun", "aap kaun", "harri bhai ho",
+                                "admin ho kya", "bot ho kya", "tum bot ho",
+                                "bewakoof", "pagal", "chutiya", "bhosd", "madarchod", "fuck"])
+
+
+def ai_answer(text: str):
+    """AI se samajh-bujh wala jawab (owner ki style me, lekin bot hi bankar).
+    Key na ho ya API fail ho to None — FAQ fallback chalega."""
+    key = os.environ.get("AI_API_KEY", "").strip()
+    if not key:
+        return None
+    base = os.environ.get("AI_BASE_URL", "https://api.openai.com/v1").strip().rstrip("/")
+    model = os.environ.get("AI_MODEL", "gpt-4o-mini").strip()
+    link, eng, maths = current_test_link()
+    apps_txt = "; ".join(f"{n}: {u}" for n, u in APPS)
+    system = (
+        "Tum NDA Vijay ABHIYAN Telegram channel ke assistant bot ho. Rules:\n"
+        "1) Owner (Harri bhai) ki pehchan kabhi mat banao. Agar koi puche kaun ho, saaf bolo assistant bot hoon.\n"
+        "2) Tone: owner jaisi friendly Hinglish. Hasi-mazaak wala message aaye to usi tone me halka mazaak karo. "
+        "Gussa/abuse aaye to pyaar se samjhao, ladna nahi. Group ka decorum hamesha rakho.\n"
+        "3) Sirf yahi facts sach hain, iske aage kuch invent mat karo: "
+        f"Roz 7:00 AM Daily Vocabulary poster; 8:00 AM Current Affairs (5 news); 10:00 AM Daily Editorial + 40 Editorial Vocabulary PDF; "
+        f"11:00 AM pichhle din ke test ki PDF (English+Maths); 8:00 PM winner + combined leaderboard; 8:45 PM naya EOS test (English 60Q 60min + Maths 20Q 45min). "
+        f"Aaj ka test link: {link} Marking: English +4/-1.33, Maths +2.5/-0.83. "
+        f"Free revision apps: {apps_txt} Channel: {CHANNEL} Discussion group: {DISCUSSION}\n"
+        "4) Padhai ka doubt aaye to chhota, sahi aur simple jawab do. Pakka pata na ho to galat jawab mat do — "
+        "bolo ki iska detail jawab Harri bhai group me denge.\n"
+        "5) Jawab 2-4 lines me, simple Hinglish me. Aakhir me kabhi-kabhi 'Jai Hind 🫡' jod sakte ho."
+    )
+    payload = {"model": model, "temperature": 0.7,
+               "messages": [{"role": "system", "content": system},
+                            {"role": "user", "content": text}]}
+    try:
+        req = urllib.request.Request(base + "/chat/completions",
+                                     data=json.dumps(payload).encode("utf-8"),
+                                     headers={"Content-Type": "application/json",
+                                              "Authorization": f"Bearer {key}"})
+        with urllib.request.urlopen(req, timeout=40) as r:
+            resp = json.loads(r.read().decode("utf-8"))
+        out = (resp.get("choices") or [{}])[0].get("message", {}).get("content", "")
+        out = (out or "").strip()
+        return out[:1500] if out else None
+    except Exception as e:
+        print(f"WARN AI jawab fail ({type(e).__name__}), FAQ fallback use hoga", flush=True)
+        return None
+
+
 def main():
     token = os.environ.get("BOT_TOKEN", "").strip()
     if not token:
@@ -164,8 +220,11 @@ def main():
                 if not text or msg.get("from", {}).get("is_bot"):
                     continue
                 low = text.lower()
-                # sirf tab jawab jab sawal jaisa lage ya keyword aaye
-                ans = answer_for(text)
+                # Pehchan/decorum wale sawalon par hard guard pehle; varna AI (samajh kar) -> FAQ fallback
+                if _needs_guard(low):
+                    ans = answer_for(text)
+                else:
+                    ans = ai_answer(text) or answer_for(text)
                 if not ans:
                     continue
                 now = time.time()
