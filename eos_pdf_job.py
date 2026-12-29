@@ -36,7 +36,7 @@ Usage:
   python3 eos_pdf_job.py                           # banao + post karo
   python3 eos_pdf_job.py --only english --dry-run
 """
-import argparse, base64, io, json, os, pathlib, re, sys, urllib.request, uuid, html as htmlmod
+import argparse, base64, io, json, os, pathlib, re, sys, urllib.request, urllib.parse, uuid, html as htmlmod
 
 SCRIPT_DIR = pathlib.Path(__file__).resolve().parent
 LETTERS = "abcd"
@@ -467,7 +467,7 @@ def already_posted_marker(marker: str) -> bool:
             try:
                 if not await client.is_user_authorized():
                     return False
-                entity = await client.get_input_entity(chan)
+                entity = await client.get_input_entity("NDA_VijayAbhiyan")
                 found = False
                 async for m in client.iter_messages(entity, limit=80):
                     text = m.message or ""
@@ -505,6 +505,38 @@ def maths_caption(data):
             f"Yesterday's math test PDF")
 
 
+def send_message(token, chat_id, text):
+    url = f"https://api.telegram.org/bot{token}/sendMessage"
+    body = urllib.parse.urlencode(
+        {"chat_id": chat_id, "text": text[:4096], "disable_web_page_preview": "true"}).encode("utf-8")
+    req = urllib.request.Request(url, data=body, method="POST")
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def tonight_caption(data, eng_n, day):
+    """PDFs ke baad wali announcement: aaj shaam ke tests (Maths chapter + timing)."""
+    import datetime as _dt
+    _ist = _dt.timezone(_dt.timedelta(hours=5, minutes=30))
+    today = _dt.datetime.now(_ist).date()
+    datestr = today.strftime("%d %B %Y")
+    chapter = (data.get("maths_chapter", "") or "").strip()
+    lines = [f"📢 Aaj Shaam Ke Tests Ki Jankari ({datestr})", "",
+             f"📚 English — Exam Orientation Series Test-{eng_n}",
+             f"🧮 Maths — Maths Exam Orientation Series Day-{day}"]
+    if chapter:
+        lines.append(f"📖 Maths Chapter: {chapter}")
+    lines += ["", "⏱️ Timing: Aaj shaam 8:45 PM sharp",
+              "English 60 min + Maths 45 min = 105 minutes",
+              "🎯 Marks: English +4 / -1.33 | Maths +2.5 / -0.83"]
+    link = (data.get("test_link", "") or "").strip()
+    if link:
+        lines += ["", f"🔗 Aaj ka test shaam 8:45 par yahan live hoga: {link}"]
+    lines += ["", "Upar pichhle test ki PDF mil gayi hai — solve karke score Discussion Group me share karo 💪",
+              f"Discussion Group: {DISCUSSION}", "Jai Hind 🫡"]
+    return "\n".join(lines), datestr
+
+
 # ---------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser(description="EOS next-day PDFs (11 AM) maker + poster")
@@ -523,6 +555,13 @@ def main():
         if alt.exists():
             data_path = alt
     data, _base = load_data(data_path)
+    if not data.get("test_link"):
+        try:
+            _cur = json.loads(pathlib.Path(data_path).read_text(encoding="utf-8"))
+            if isinstance(_cur, dict) and _cur.get("test_link"):
+                data["test_link"] = _cur["test_link"]
+        except Exception:
+            pass
     if args.english:
         data["english_test"] = args.english
     if args.maths:
@@ -576,6 +615,8 @@ def main():
         print("DRY-RUN: Telegram par kuch post nahi kiya gaya.", flush=True)
         for _k, pdf, caption, _n in jobs:
             print(f"\n--- caption ({_k}) ---\n{caption}", flush=True)
+        _cap, _ds = tonight_caption(data, eng_n, day)
+        print(f"\n--- announcement (aaj shaam ke tests) ---\n{_cap}", flush=True)
         return 0
 
     for kind, pdf, caption, marker_name in jobs:
@@ -589,6 +630,19 @@ def main():
         if not ok:
             print("Telegram response:", json.dumps(res)[:500], flush=True)
             return 1
+
+    # --- Aaj shaam ke tests ki jankari (PDFs ke turant baad; dedupe ke saath) ---
+    try:
+        _cap, _ds = tonight_caption(data, eng_n, day)
+        _marker = f"Aaj Shaam Ke Tests Ki Jankari ({_ds})"
+        if already_posted_marker(_marker):
+            print(f"SKIP announcement: pehle se post hai ({_marker})", flush=True)
+        else:
+            _res = send_message(token, chat_id, _cap)
+            print(f"ANNOUNCED tonight tests: ok={bool(_res.get('ok'))} "
+                  f"message_id={(_res.get('result') or {}).get('message_id')}", flush=True)
+    except Exception as _e:
+        print(f"WARN announcement fail (PDF posts par koi asar nahi): {type(_e).__name__}: {_e}", flush=True)
     return 0
 
 
