@@ -51,7 +51,6 @@ jobs:
         env:
           APP_API_TOKEN: ${{ secrets.APP_API_TOKEN }}
         run: |
-          TODAY=$(TZ=Asia/Kolkata date +%F)
-          ED=$(ls Editorial_${TODAY}_*_NDA_VijayAbhiyan.pdf | head -1)
-          echo "App ko bhej rahe hain: $ED"
-          python3 app_publish_job.py --editorial "$ED"
+          SRC=$(ls editorial_inbox/*.pdf | sed 's/.*\///' | sort -t_ -k1,1n | tail -1)
+          echo "App ko asal Barracks Buddy editorial PDF bhej rahe hain: $SRC"
+          python3 app_publish_job.py --editorial "editorial_inbox/$SRC"
