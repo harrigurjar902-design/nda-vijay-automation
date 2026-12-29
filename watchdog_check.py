@@ -91,7 +91,7 @@ def dispatch(wf):
 
 def main():
     now_ist = datetime.datetime.now(IST)
-    dry = os.environ.get("WATCHDOG_DRY_RUN", "") == "1"
+    dry = os.environ.get("WATCHDOG_DRY_RUN", "").strip().lower() in ("1", "true", "yes")
     print(f"Watchdog check @ IST {now_ist:%Y-%m-%d %H:%M} | dry_run={dry}", flush=True)
     slots = due_slots(now_ist)
     if not slots:
