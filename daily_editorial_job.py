@@ -86,6 +86,29 @@ def wrap_words(data):
     return data
 
 
+def already_posted_today(title):
+    """Channel ke pichle posts check karo — aaj ki ye editorial pehle se hai to True (duplicate rokne ke liye)."""
+    try:
+        import asyncio
+        from telethon import TelegramClient
+        from telethon.sessions import StringSession
+        async def _check():
+            client = TelegramClient(StringSession(os.environ["TG_SESSION"]),
+                                    int(os.environ["TG_API_ID"]), os.environ["TG_API_HASH"])
+            await client.connect()
+            found = False
+            async for m in client.iter_messages("NDA_VijayAbhiyan", limit=20):
+                t = m.message or ""
+                if "Daily Editorial" in t and title in t:
+                    found = True
+                    break
+            await client.disconnect()
+            return found
+        return asyncio.run(_check())
+    except Exception as e:
+        print(f"  dedupe check fail ({type(e).__name__}), phir bhi post kar raha hoon")
+        return False
+
 if __name__ == "__main__":
     run("download_editorial.py")
     inbox = os.path.join(BASE, "editorial_inbox")
@@ -112,6 +135,9 @@ if __name__ == "__main__":
     data["out_vocab"] = f"Editorial_Vocabulary_{today.isoformat()}_{compact}_NDA_VijayAbhiyan.pdf"
     json.dump(data, open(data_path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print(f"Title: {title} | Vocab words: {len(data['vocab'])}")
+    if already_posted_today(title):
+        print(f"⏭️ '{title}' aaj channel par pehle se hai — duplicate rok diya, kuch post nahi kiya.")
+        raise SystemExit(0)
 
     run("gloss_fill.py", data_path)
     run("make_editorial_pdfs.py", "--json", data_path)
