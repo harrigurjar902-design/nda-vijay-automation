@@ -334,7 +334,7 @@ def maths_html(data, logo_uri):
 # ---------------------------------------------------------------- PDF render
 def html_to_pdf(html_text, out_path: pathlib.Path, footer_left: str, footer_right: str, wait_ms=1500, margins=None):
     from playwright.sync_api import sync_playwright
-    tmp = out_path.with_suffix(".tmp.html")
+    tmp = out_path.resolve().with_suffix(".tmp.html")
     tmp.write_text(html_text, encoding="utf-8")
     footer = (
         '<div style="width:100%;display:flex;justify-content:space-between;align-items:center;'
