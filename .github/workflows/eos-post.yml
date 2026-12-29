@@ -1,0 +1,50 @@
+name: EOS Announcement Post (8:45 PM)
+
+# Roz shaam 8:45 baje IST = UTC 15:15
+# EOS poster photo + caption (test numbers, questions, time, marks, permanent link)
+# channel par post karta hai. Link = GitHub Pages (docs/index.html).
+# Test numbers + link: eos_data/current.json
+on:
+  schedule:
+    - cron: "15 15 * * *"
+  workflow_dispatch:
+    inputs:
+      english_test:
+        description: "English test number (khali = current.json se)"
+        required: false
+        default: ""
+      maths_test:
+        description: "Maths test number (khali = current.json se)"
+        required: false
+        default: ""
+      dry_run:
+        description: "Sirf caption dikhao, Telegram par post mat karo"
+        type: boolean
+        required: false
+        default: false
+
+jobs:
+  eos-post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install deps
+        run: pip install -r requirements.txt
+      - name: EOS announcement post
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_SESSION: ${{ secrets.TG_SESSION }}
+          EOS_TEST_LINK: ${{ vars.EOS_TEST_LINK }}
+        run: |
+          ARGS=""
+          if [ -n "${{ inputs.english_test }}" ]; then ARGS="$ARGS --english ${{ inputs.english_test }}"; fi
+          if [ -n "${{ inputs.maths_test }}" ]; then ARGS="$ARGS --maths ${{ inputs.maths_test }}"; fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          echo "Running: python3 daily_eos_post_job.py $ARGS"
+          python3 daily_eos_post_job.py $ARGS
