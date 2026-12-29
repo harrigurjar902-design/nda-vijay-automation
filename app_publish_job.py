@@ -4,16 +4,18 @@ NDA Vijay ABHIYAN — English App Auto-Publish Job
 =================================================
 Roz editorial channel par post hone ke BAAD ye script tumhare English app
 (https://ndavijayabhiyanenglish.intactlinden256.chatgpt.site) ke token API ko
-aaj ki Editorial PDF + Editorial Vocabulary PDF bhejti hai. App apne existing
-extraction se vocab nikalkar publish karta hai aur students ko notification
-bhejta hai ("Aaj ka editorial aur vocabulary upload ho gaya — padho, vocab test do").
+aaj ki SIRF EK Editorial PDF bhejti hai. App usi ek PDF se editorial + vocabulary
+(Hindi meaning ke saath) extract karke validate/fix karke publish karta hai
+aur students ko notification bhejta hai. Galti ho to app publish nahi karta,
+issues list wapas bhejta hai — wo main dekhkar theek karunga.
 
 Order pakka: pehle channel post (daily_editorial_job), PHIR ye script.
 
 Endpoint (app me banana hai — dekho APP_TOKEN_SETUP_Hinglish.md):
   POST {APP_BASE_URL}/api/daily/publish
   Authorization: Bearer <APP_API_TOKEN>
-  multipart: editorial_pdf (.pdf), vocab_pdf (.pdf)
+  multipart: editorial_pdf (.pdf)  [vocab_pdf optional, agar diya to]
+  (app ek hi PDF se vocab + Hindi meanings nikalta hai)
 
 Env:
   APP_API_TOKEN   (GitHub secret — token kabhi chat/code me nahi)
@@ -47,13 +49,15 @@ def multipart_body(files):
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--editorial", required=True, help="Aaj ki Editorial PDF ka path")
-    ap.add_argument("--vocab", required=True, help="Aaj ki Editorial Vocabulary PDF ka path")
+    ap.add_argument("--vocab", required=False, default=None,
+                    help="(Optional) Editorial Vocabulary PDF — app ek hi editorial PDF se vocab nikalta hai, isliye aam taur par NAHI bhejna")
     ap.add_argument("--base-url", default=os.environ.get("APP_BASE_URL", DEFAULT_BASE))
     ap.add_argument("--endpoint", default="/api/daily/publish")
     ap.add_argument("--dry-run", action="store_true", help="Sirf check karo, API call mat karo")
     args = ap.parse_args(argv)
 
-    for label, fp in [("editorial", args.editorial), ("vocab", args.vocab)]:
+    _checks = [("editorial", args.editorial)] + ([("vocab", args.vocab)] if args.vocab else [])
+    for label, fp in _checks:
         if not pathlib.Path(fp).exists():
             print(f"❌ {label} PDF nahi mili: {fp}", flush=True)
             return 2
@@ -69,7 +73,10 @@ def main(argv=None):
               flush=True)
         return 0
 
-    body, ctype = multipart_body({"editorial_pdf": args.editorial, "vocab_pdf": args.vocab})
+    _files = {"editorial_pdf": args.editorial}
+    if args.vocab:
+        _files["vocab_pdf"] = args.vocab
+    body, ctype = multipart_body(_files)
     req = urllib.request.Request(
         args.base_url.rstrip("/") + args.endpoint, data=body, method="POST",
         headers={"Authorization": f"Bearer {token}", "Content-Type": ctype,
