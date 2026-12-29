@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
 """
-Daily Editorial job (subah 11:00 IST wala slot):
+Daily Editorial job (subah 10:00 IST wala slot — Barracks Buddy par aate hi turant post):
 1) Barracks Buddy se aaj ka PDF download (download_editorial.py)
 2) Text + bold 40 words extract (extract_editorial.py)
 3) Har word pehli baar {word} se wrap, title filename se
 4) Glosses auto-fill (gloss_fill.py: Wiktionary + MyMemory)
 5) Dono PDFs banao (make_editorial_pdfs.py) aur channel par post karo
-GitHub Actions cron: 05:30 UTC = 11:00 IST
+Trigger: 10:00 IST (cron-job.org dispatch; GitHub cron 03:30 UTC backup). Script nayi file aane tak wait karta hai
 
 ⚠️ Dhyaan: daily cron ek baar chalti hai. Agar manually dobara chalaya to
 usi din duplicate post ho jayega — dobara chalane se pehle socho.
 """
-import os, re, sys, json, subprocess
+import os, re, sys, json, subprocess, time
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
@@ -110,14 +110,32 @@ def already_posted_today(title):
         return False
 
 if __name__ == "__main__":
-    run("download_editorial.py")
+    # 10:00 baje job shuru hota hai; nayi editorial Barracks Buddy par aate hi pakad lega.
+    # Jab tak nayi file na aaye (latest file pehle se posted ho), har POLL_SEC par dobara check.
+    POLL_SEC = int(os.environ.get("POLL_INTERVAL_SEC", "120"))
+    MAX_WAIT_MIN = float(os.environ.get("MAX_WAIT_MIN", "120"))
     inbox = os.path.join(BASE, "editorial_inbox")
-    files = [f for f in os.listdir(inbox) if re.match(r"^\d+_.+\.pdf$", f, re.I)]
-    if not files:
-        raise SystemExit("❌ editorial_inbox me PDF nahi mila")
-    files.sort(key=lambda f: int(re.match(r"^(\d+)_", f).group(1)))
-    src = os.path.join(inbox, files[-1])
-    print("Editorial source:", files[-1])
+    deadline = time.time() + MAX_WAIT_MIN * 60
+    src = fname = None
+    while True:
+        run("download_editorial.py")
+        files = [f for f in os.listdir(inbox) if re.match(r"^\d+_.+\.pdf$", f, re.I)] if os.path.isdir(inbox) else []
+        if files:
+            files.sort(key=lambda f: int(re.match(r"^(\d+)_", f).group(1)))
+            cand = files[-1]
+            mm = re.match(r"^(\d+)_(.+)\.pdf$", cand, re.I)
+            cand_title = mm.group(2).replace("_", " ").title() if mm else ""
+            if cand_title and not already_posted_today(cand_title):
+                src = os.path.join(inbox, cand); fname = cand
+                print(f"Nayi editorial mili: {fname}")
+                break
+            print(f"Latest file '{cand}' pehle se posted hai — nayi editorial ka wait, {POLL_SEC}s baad phir check...")
+        else:
+            print("Abhi koi editorial file nahi mili — wait kar raha hoon...")
+        if time.time() >= deadline:
+            print("⏰ Max wait tak nayi editorial nahi aayi Barracks Buddy par — aaj kuch post nahi kiya. Baad me manual run kar sakte ho.")
+            raise SystemExit(0)
+        time.sleep(POLL_SEC)
 
     data_path = os.path.join(BASE, "editorial_data.json")
     run("extract_editorial.py", src, data_path)
@@ -125,7 +143,7 @@ if __name__ == "__main__":
     data = wrap_words(data)
 
     today = datetime.now(IST).date()
-    m = re.match(r"^(\d+)_(.+)\.pdf$", files[-1], re.I)
+    m = re.match(r"^(\d+)_(.+)\.pdf$", fname, re.I)
     title = m.group(2).replace("_", " ").title() if m else data.get("title", "Daily Editorial")
     compact = "".join(title.split())
     data["title"] = title
