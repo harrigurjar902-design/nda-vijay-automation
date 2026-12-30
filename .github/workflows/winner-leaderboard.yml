@@ -4,8 +4,6 @@ name: Winner and Combined Leaderboard (8 PM)
 # Test window: pichle din 8:45 PM -> aaj 8:00 PM tak ke attempts.
 # Posts: English winner card + Maths winner card + Combined leaderboard photo.
 on:
-  schedule:
-    - cron: "30 14 * * *"
   workflow_dispatch:
     inputs:
       english_test:
