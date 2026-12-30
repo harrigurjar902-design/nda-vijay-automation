@@ -1,10 +1,10 @@
 {
- "english_test": 49,
- "maths_test": 11,
- "maths_day": 11,
- "maths_chapter": "Permutations and Combinations (part-2)",
- "data_file": "test49_maths11.json",
- "test_link": "https://harrigurjar902-design.github.io/nda-vijay-automation/ndavijayabhiyan-eos-test-4911/",
+ "english_test": 50,
+ "maths_test": 12,
+ "maths_day": 12,
+ "maths_chapter": "Binomial Theorem",
+ "data_file": "test50_maths12.json",
+ "test_link": "https://harrigurjar902-design.github.io/nda-vijay-automation/n/ndavijayabhiyan-eos-test-5012/",
  "poster_file": "eos_poster.jpg",
- "test_slug": "ndavijayabhiyan-eos-test-4911"
+ "test_slug": "ndavijayabhiyan-eos-test-5012"
 }
