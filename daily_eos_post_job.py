@@ -134,6 +134,9 @@ def main():
     eng_n = args.english or int(current.get("english_test", 0) or 0)
     maths_n = args.maths or int(current.get("maths_test", 0) or 0)
     link = args.link or os.environ.get("EOS_TEST_LINK", "").strip() or current.get("test_link") or DEFAULT_LINK
+    link = link.replace("/nda-vijay-automation/n/", "/nda-vijay-automation/")  # safety: purana /n/ bug
+    if link.rstrip("/") == DEFAULT_LINK.rstrip("/") and eng_n and maths_n:
+        link = f"{DEFAULT_LINK}ndavijayabhiyan-eos-test-{eng_n}{maths_n}/"
     caption = build_caption(eng_n, maths_n, link)
     poster = pathlib.Path(args.poster) if args.poster else find_poster(current)
     print(f"English Test-{eng_n} | Maths Test-{maths_n} | link={link}", flush=True)
