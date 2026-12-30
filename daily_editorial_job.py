@@ -169,6 +169,36 @@ if __name__ == "__main__":
 
     run("gloss_fill.py", data_path)
     run("make_editorial_pdfs.py", "--json", data_path)
+
+    # Post se pehle content checks - galat PDF channel par kabhi nahi jayegi
+    try:
+        import fitz as _fitz
+        def _nt(s):
+            s = re.sub(r"[^a-z0-9&' ]", " ", (s or "").lower())
+            s = re.sub(r"\s+", " ", s).strip()
+            return s[4:] if s.startswith("the ") else s
+        _full = ""
+        for _k in ("out_editorial", "out_vocab"):
+            _doc = _fitz.open(os.path.join(BASE, data[_k]))
+            _full += "".join(_pg.get_text() for _pg in _doc)
+        _bad = []
+        if "\u25a0" in _full or re.search(r"I{4,}", _full):
+            _bad.append("black-box Hindi")
+        if "manual check needed" in _full:
+            _bad.append("title phantom gloss")
+        if len(data.get("vocab", [])) != 40:
+            _bad.append("vocab count " + str(len(data.get("vocab", []))))
+        _first = _nt(data["paras"][0]) if data.get("paras") else ""
+        _title_n = _nt(title)
+        if _first and _title_n and (_first == _title_n or _first.startswith(_title_n)):
+            _bad.append("first para = title")
+        if _bad:
+            print("Editorial content check FAIL: " + str(_bad) + " - galat PDF post NAHI kar raha.", flush=True)
+            raise SystemExit(1)
+        print("Editorial content checks PASS (no black-box/phantom, 40 vocab, first para sahi).", flush=True)
+    except ImportError:
+        print("WARN: fitz nahi mila, content check skip.", flush=True)
+
     run("telegram_bot_post.py", "--poster-doc", data["out_editorial"],
         "--caption", f"📰 Daily Editorial — {title} ({data['date_str']})\n@NDA_VijayAbhiyan")
     run("telegram_bot_post.py", "--poster-doc", data["out_vocab"],
