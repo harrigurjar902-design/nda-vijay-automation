@@ -585,6 +585,46 @@ def fetch_next_maths_chapter(next_day):
             try:
                 ent = await client.get_input_entity("parveensirnda")
                 pat = re.compile(rf"^Day_0*{int(next_day)}_")
+
+                async def _chapter_of(m):
+                    cap = m.message or ""
+                    mm = re.search(r"Chapter[:\-]\s*([^\n|]+)", cap)
+                    if mm:
+                        return mm.group(1).strip()
+                    data_b = await client.download_media(m.document, file=bytes)
+                    if data_b:
+                        try:
+                            import fitz
+                            doc = fitz.open(stream=data_b, filetype="pdf")
+                            txt = doc[0].get_text()
+                            _flat = txt[:1200].replace("\n", "|")
+                            _parts = [s.strip() for s in _flat.split("|") if s.strip()]
+                            for _i, _seg in enumerate(_parts):
+                                if f"Day {next_day}" in _seg and "CHALLENGE" in " ".join(_parts[max(0, _i-1):_i+1]).upper():
+                                    for _cand in (_parts[_i+2] if _i + 2 < len(_parts) else "",
+                                                  _parts[_i+1] if _i + 1 < len(_parts) else ""):
+                                        if _cand and "question" not in _cand.lower() and not re.search(r"\d{4}", _cand):
+                                            return _cand
+                            mm2 = re.search(r"Chapter[:\-]\s*([^\n|]+)", txt)
+                            if mm2:
+                                return mm2.group(1).strip()
+                        except Exception:
+                            pass
+                    return ""
+
+                # Pehle server-side search (purani files bhi milti hain), phir haal ke 400 messages.
+                for _kw in (f"Day_{int(next_day):03d}", f"Day {int(next_day)}"):
+                    try:
+                        async for m in client.iter_messages(ent, search=_kw, limit=30):
+                            fn = ""
+                            if m.document:
+                                for a in (m.document.attributes or []):
+                                    if getattr(a, "file_name", None):
+                                        fn = a.file_name
+                            if fn and pat.match(fn):
+                                return await _chapter_of(m)
+                    except Exception:
+                        pass
                 async for m in client.iter_messages(ent, limit=400):
                     fn = ""
                     if m.document:
@@ -592,30 +632,7 @@ def fetch_next_maths_chapter(next_day):
                             if getattr(a, "file_name", None):
                                 fn = a.file_name
                     if fn and pat.match(fn):
-                        cap = m.message or ""
-                        mm = re.search(r"Chapter[:\-]\s*([^\n|]+)", cap)
-                        if mm:
-                            return mm.group(1).strip()
-                        data_b = await client.download_media(m.document, file=bytes)
-                        if data_b:
-                            try:
-                                import fitz
-                                doc = fitz.open(stream=data_b, filetype="pdf")
-                                txt = doc[0].get_text()
-                                _flat = txt[:1200].replace("\n", "|")
-                                _parts = [s.strip() for s in _flat.split("|") if s.strip()]
-                                for _i, _seg in enumerate(_parts):
-                                    if f"Day {next_day}" in _seg and "CHALLENGE" in " ".join(_parts[max(0, _i-1):_i+1]).upper():
-                                        for _cand in (_parts[_i+2] if _i + 2 < len(_parts) else "",
-                                                      _parts[_i+1] if _i + 1 < len(_parts) else ""):
-                                            if _cand and "question" not in _cand.lower() and not re.search(r"\d{4}", _cand):
-                                                return _cand
-                                mm2 = re.search(r"Chapter[:\-]\s*([^\n|]+)", txt)
-                                if mm2:
-                                    return mm2.group(1).strip()
-                            except Exception:
-                                pass
-                        return ""
+                        return await _chapter_of(m)
                 return ""
             finally:
                 await client.disconnect()
