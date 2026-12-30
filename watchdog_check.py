@@ -141,7 +141,7 @@ def buffer_status(base=None):
     return eng, last, last - eng
 
 
-def send_reminder(text):
+def send_reminder(text, label="Buffer reminder"):
     token = os.environ.get("BOT_TOKEN", "").strip()
     if not token:
         print("BOT_TOKEN nahi hai — reminder skip.", flush=True)
@@ -152,7 +152,7 @@ def send_reminder(text):
             req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=body,
                                          headers={"Content-Type": "application/json"}, method="POST")
             with urllib.request.urlopen(req, timeout=30) as r:
-                print(f"Buffer reminder bhej diya ({chat}, HTTP {r.status}).", flush=True)
+                print(f"{label} bhej diya ({chat}, HTTP {r.status}).", flush=True)
             return
         except Exception as e:
             print(f"Reminder {chat} par fail: {type(e).__name__}", flush=True)
@@ -178,6 +178,40 @@ def buffer_reminder(now_ist, dry):
     send_reminder(text)
 
 
+def test_ready(n, base=None):
+    """Kya Test-n system me bana hua hai? (eos_data JSON ya docs page)"""
+    if base is None:
+        base = os.path.dirname(os.path.abspath(__file__))
+    day = n - 38  # anchor: Test-49 <-> Day-11
+    p1 = os.path.join(base, "eos_data", f"test{n}_maths{day}.json")
+    p2 = os.path.join(base, "docs", f"ndavijayabhiyan-eos-test-{n}{day}", "index.html")
+    return os.path.exists(p1) or os.path.exists(p2)
+
+
+def tonight_check(now_ist, dry=False, base=None):
+    """Roz 20:00 IST safety-net: aaj raat 8:45 wala test ready hai ya nahi.
+    Ready NAHI ho to urgent reminder (admin ko Arena me bolna padega)."""
+    delta = (now_ist.date() - ANCHOR_DATE).days
+    if delta < 0:
+        return
+    n = ANCHOR_ENG + delta
+    ma = ANCHOR_MA + delta
+    if test_ready(n, base):
+        print(f"Aaj raat 8:45 wala Test-{n} (Maths Day-{ma}): ready hai — koi reminder nahi.", flush=True)
+        return
+    if not (now_ist.hour == 20 and now_ist.minute < 20):
+        print(f"Aaj ka Test-{n} ready NAHI hai lekin urgent window (roz 20:00 IST) abhi nahi hai — skip.", flush=True)
+        return
+    text = (f"🚨 URGENT — Aaj ka EOS Test Ready Nahi Hai!\n\n"
+            f"Aaj raat 8:45 baje Test-{n} (Maths Test-{ma}) post hona hai, lekin system me ye test abhi bana hua NAHI hai.\n\n"
+            f"Arena me turant bol dijiye — \"Test-{n} banao\" — main bana dunga, phir 8:45 par auto-post ho jayega.\n\n"
+            f"— NDA Vijay ABHIYAN watchdog")
+    if dry:
+        print(f"   DRY-RUN: urgent reminder bhejna padta:\n{text}", flush=True)
+        return
+    send_reminder(text, label="Urgent reminder")
+
+
 def main():
     now_ist = datetime.datetime.now(IST)
     dry = os.environ.get("WATCHDOG_DRY_RUN", "").strip().lower() in ("1", "true", "yes")
@@ -186,6 +220,10 @@ def main():
         buffer_reminder(now_ist, dry)
     except Exception as e:
         print(f"Buffer reminder check fail (ignore): {type(e).__name__}: {e}", flush=True)
+    try:
+        tonight_check(now_ist, dry)
+    except Exception as e:
+        print(f"Tonight check fail (ignore): {type(e).__name__}: {e}", flush=True)
     checks = due_checks(now_ist)
     if not checks:
         print("Abhi koi slot due nahi hai. Kuch karne ki zaroorat nahi.", flush=True)
