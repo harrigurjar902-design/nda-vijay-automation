@@ -367,13 +367,15 @@ def send_photo(token, chat_id, path, caption):
             time.sleep(3)
 
 async def already_posted(marker):
+    """Fail-closed dedupe: creds na hon ya scan fail ho to True (SKIP) —
+    double-post rokna priority hai; watchdog baad me retry karega."""
     sess = os.environ.get("TG_SESSION", "").strip()
     api_id = os.environ.get("TG_API_ID", "").strip()
     api_hash = os.environ.get("TG_API_HASH", "").strip()
-    chan = os.environ.get("CHANNEL_ID", CHANNEL_HANDLE).strip() or CHANNEL_HANDLE
+    chan = "NDA_VijayAbhiyan"  # hardcoded username (numeric CHANNEL_ID Telethon resolve nahi karta)
     if not (sess and api_id and api_hash):
-        print("TG_SESSION not set — duplicate check skipped", flush=True)
-        return False
+        print("SKIP: TG_* env nahi hai — bina dedupe check post nahi karunga (fail-closed).", flush=True)
+        return True
     from telethon import TelegramClient
     from telethon.sessions import StringSession
     client = TelegramClient(StringSession(sess), int(api_id), api_hash)
@@ -383,6 +385,9 @@ async def already_posted(marker):
             if marker in (m.message or ""):
                 return True
         return False
+    except Exception as e:
+        print(f"SKIP: dedupe scan fail ({type(e).__name__}: {e}) — fail-closed, post nahi hogi.", flush=True)
+        return True
     finally:
         await client.disconnect()
 
@@ -443,8 +448,16 @@ def main():
         ma_entries = normalize_entries({str(i): e for i, e in enumerate(ma_raw)}, 50)
     else:
         if eng_n is None or maths_n is None:
-            d_eng, d_ma = detect_numbers(base)
-            eng_n = eng_n or d_eng; maths_n = maths_n or d_ma
+            _delta = (test_date - date(2026, 12, 29)).days
+            if _delta >= 0:
+                # Anchor: Test-49/Day-11 = 29 Dec 2026 shaam live. test_date se numbers
+                # pakke niklo (Firebase "latest" early-attempts par galat pakad sakta hai).
+                if eng_n is None: eng_n = 49 + _delta
+                if maths_n is None: maths_n = 11 + _delta
+                print(f"Anchor numbers: English Test-{eng_n} | Maths Day-{maths_n} (test_date={test_date})", flush=True)
+            else:
+                d_eng, d_ma = detect_numbers(base)
+                eng_n = eng_n or d_eng; maths_n = maths_n or d_ma
         if not eng_n or not maths_n:
             print("ERROR: test numbers auto-detect nahi hue — --english/--maths do.", flush=True); return 1
         eng_entries = normalize_entries(http_get_json(f"{base}/leaderboard_test{eng_n}.json"), 240)
@@ -496,13 +509,14 @@ def main():
     if not token:
         print("ERROR: BOT_TOKEN env nahi hai (dry-run ke bina post nahi hoga).", flush=True); return 1
 
-    marker = f"Combined Leaderboard — Test-{eng_n} + Maths Test-{maths_n}"
+    marker = f"Combined Leaderboard — Test-{eng_n} + Maths Test-{maths_n} ({test_date.strftime('%d %b %Y')})"
     try:
         if asyncio.run(already_posted(marker)):
             print(f"SKIP: '{marker}' pehle hi post ho chuka hai (duplicate rok diya).", flush=True)
             return 0
     except Exception as e:
-        print(f"Dedupe check failed ({e}); aage badh rahe hain.", flush=True)
+        print(f"SKIP: dedupe check failed ({e}) — fail-closed, double-post rokne ke liye post nahi hogi.", flush=True)
+        return 0
 
     def esc(s): return str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
     if eng_rank:
