@@ -455,7 +455,7 @@ def already_posted_marker(marker: str) -> bool:
     api_hash = os.environ.get("TG_API_HASH", "").strip()
     chan = os.environ.get("CHANNEL_ID", "@NDA_VijayAbhiyan").strip()
     if not (sess and api_id and api_hash):
-        return False
+        return True  # fail-closed: bina check post nahi (double-post rokna priority)
     try:
         import asyncio
         from telethon import TelegramClient
@@ -466,7 +466,7 @@ def already_posted_marker(marker: str) -> bool:
             await client.connect()
             try:
                 if not await client.is_user_authorized():
-                    return False
+                    return True  # fail-closed
                 entity = await client.get_input_entity("NDA_VijayAbhiyan")
                 found = False
                 async for m in client.iter_messages(entity, limit=80):
@@ -484,8 +484,60 @@ def already_posted_marker(marker: str) -> bool:
                 await client.disconnect()
         return bool(asyncio.run(_check()))
     except Exception as e:
-        print(f"WARN: dedupe check fail ({e}), bina check aage badhta hoon", flush=True)
-        return False
+        print(f"WARN: dedupe check fail ({e}) — double-post rokne ke liye SKIP karta hoon", flush=True)
+        return True
+
+
+def maybe_advance_current(data, eng_n, day):
+    """PDFs+announcement ke baad current.json ko AGLE test par badhao — lekin sirf
+    tab jab agle test ki data file (eos_data/test<N>_maths<D>.json) repo me pehle
+    se ho. Isse shaam 8:45 wala post sahi (agle) test announce karega bina manual
+    step ke. Fail ho to sirf WARN (job successful hi rahega)."""
+    try:
+        import subprocess as _sp
+        nxt_eng, nxt_day = int(eng_n) + 1, int(day) + 1
+        data_file = f"test{nxt_eng}_maths{nxt_day}.json"
+        here = pathlib.Path(__file__).resolve().parent
+        if not (here / "eos_data" / data_file).exists():
+            print(f"AUTO-ADVANCE SKIP: {data_file} repo me nahi hai (agle test ka data ready nahi hai).", flush=True)
+            return
+        cur_path = here / "eos_data" / "current.json"
+        cur = json.loads(cur_path.read_text(encoding="utf-8"))
+        if int(cur.get("english_test") or 0) != int(eng_n):
+            print("AUTO-ADVANCE SKIP: current.json pehle se is test se aage hai.", flush=True)
+            return
+        slug = f"ndavijayabhiyan-eos-test-{nxt_eng}{nxt_day}"
+        old_slug = cur.get("test_slug", "")
+        old_link = cur.get("test_link", "")
+        if old_slug and old_slug in old_link:
+            base = old_link[: -len(old_slug)].rstrip("/") + "/"
+        else:
+            base = "https://harrigurjar902-design.github.io/nda-vijay-automation/"
+        new = dict(cur)
+        new.update({
+            "english_test": nxt_eng,
+            "maths_test": nxt_day,
+            "maths_day": nxt_day,
+            "maths_chapter": fetch_next_maths_chapter(nxt_day) or cur.get("maths_chapter", ""),
+            "data_file": data_file,
+            "test_slug": slug,
+            "test_link": base + slug + "/",
+        })
+        cur_path.write_text(json.dumps(new, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+        def _git(*a):
+            r = _sp.run(["git", *a], cwd=str(here), capture_output=True, text=True, timeout=120)
+            if r.returncode != 0:
+                raise RuntimeError(f"git {' '.join(a[:2])} fail: {(r.stderr or r.stdout)[:300]}")
+            return r
+        _git("config", "user.email", "eos-auto@nda-vijay-abhiyan.local")
+        _git("config", "user.name", "EOS auto-advance")
+        _git("add", "eos_data/current.json")
+        _git("commit", "-m", f"eos_data: advance current to Test-{nxt_eng} / Day-{nxt_day} (auto after PDFs)")
+        _git("push", "origin", "HEAD:main")
+        print(f"AUTO-ADVANCE DONE: current.json ab Test-{nxt_eng} / Day-{nxt_day} par hai (link {new['test_link']}).", flush=True)
+    except Exception as e:
+        print(f"WARN auto-advance fail (PDFs/announcement par koi asar nahi): {type(e).__name__}: {e}", flush=True)
 
 
 # ---------------------------------------------------------------- captions
@@ -695,6 +747,8 @@ def main():
                   f"message_id={(_res.get('result') or {}).get('message_id')}", flush=True)
     except Exception as _e:
         print(f"WARN announcement fail (PDF posts par koi asar nahi): {type(_e).__name__}: {_e}", flush=True)
+    # --- Auto-advance current.json agle test par (data file repo me ho tabhi) ---
+    maybe_advance_current(data, eng_n, day)
     return 0
 
 
