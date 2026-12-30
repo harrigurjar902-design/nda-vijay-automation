@@ -120,6 +120,18 @@ def already_posted(marker: str) -> bool:
         return True
 
 
+def link_ok(url):
+    """Test link asal me khulta hai ya nahi (HTTP 200) — post se pehle pakka check."""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=25) as r:
+            r.read(2048)
+            return r.status == 200
+    except Exception as e:
+        print(f"LINK CHECK FAIL {type(e).__name__}: {e}", flush=True)
+        return False
+
+
 def main():
     ap = argparse.ArgumentParser(description="EOS daily 8:45 PM announcement post")
     ap.add_argument("--data", default=str(SCRIPT_DIR / "eos_data" / "current.json"))
@@ -137,11 +149,21 @@ def main():
     link = link.replace("/nda-vijay-automation/n/", "/nda-vijay-automation/")  # safety: purana /n/ bug
     if link.rstrip("/") == DEFAULT_LINK.rstrip("/") and eng_n and maths_n:
         link = f"{DEFAULT_LINK}ndavijayabhiyan-eos-test-{eng_n}{maths_n}/"
+    expected_slug = f"ndavijayabhiyan-eos-test-{eng_n}{maths_n}" if eng_n and maths_n else ""
+    if expected_slug and expected_slug not in link:
+        fixed_link = f"{DEFAULT_LINK}{expected_slug}/"
+        print(f"LINK FIX: expected slug link me nahi tha, sahi link lagaya: {fixed_link}", flush=True)
+        link = fixed_link
     caption = build_caption(eng_n, maths_n, link)
     poster = pathlib.Path(args.poster) if args.poster else find_poster(current)
     print(f"English Test-{eng_n} | Maths Test-{maths_n} | link={link}", flush=True)
     print(f"Poster: {poster}", flush=True)
     print("--- caption ---\n" + caption, flush=True)
+
+    if not link_ok(link):
+        print(f"ERROR: test link khul nahi raha ({link}) - galat link ke saath post NAHI karunga.", flush=True)
+        return 3
+    print("LINK CHECK PASS: test link 200 OK hai.", flush=True)
 
     if args.dry_run:
         print("DRY-RUN: Telegram par kuch post nahi kiya gaya.", flush=True)
