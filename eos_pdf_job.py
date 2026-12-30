@@ -510,9 +510,12 @@ def maybe_advance_current(data, eng_n, day):
         old_slug = cur.get("test_slug", "")
         old_link = cur.get("test_link", "")
         if old_slug and old_slug in old_link:
-            base = old_link[: -len(old_slug)].rstrip("/") + "/"
+            base = old_link.split(old_slug)[0]
+            if not base.endswith("/"):
+                base += "/"
         else:
             base = "https://harrigurjar902-design.github.io/nda-vijay-automation/"
+        base = base.replace("/nda-vijay-automation/n/", "/nda-vijay-automation/")
         new = dict(cur)
         new.update({
             "english_test": nxt_eng,
