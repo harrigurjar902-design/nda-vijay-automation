@@ -97,7 +97,7 @@ def already_posted(marker):
     api_hash = os.environ.get("TG_API_HASH", "").strip()
     chan = os.environ.get("CHANNEL_ID", "@NDA_VijayAbhiyan").strip()
     if not (sess and api_id and api_hash):
-        return False
+        return True  # fail-closed: bina check post nahi (double-post rokna priority)
     try:
         import asyncio
         from telethon import TelegramClient
@@ -108,7 +108,7 @@ def already_posted(marker):
             await client.connect()
             try:
                 if not await client.is_user_authorized():
-                    return False
+                    return True  # fail-closed
                 entity = await client.get_input_entity("NDA_VijayAbhiyan")
                 found = False
                 async for m in client.iter_messages(entity, limit=40):
@@ -120,8 +120,8 @@ def already_posted(marker):
                 await client.disconnect()
         return bool(asyncio.run(_check()))
     except Exception as e:
-        print(f"WARN: dedupe check fail ({type(e).__name__}), bina check aage badhta hoon", flush=True)
-        return False
+        print(f"WARN: dedupe check fail ({type(e).__name__}) — double-post rokne ke liye is baar SKIP karta hoon", flush=True)
+        return True
 
 
 def main():
