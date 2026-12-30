@@ -91,7 +91,7 @@ def already_posted(marker: str) -> bool:
     sess = os.environ.get("TG_SESSION", "").strip()
     api_id = os.environ.get("TG_API_ID", "").strip()
     api_hash = os.environ.get("TG_API_HASH", "").strip()
-    chan = os.environ.get("CHANNEL_ID", "@NDA_VijayAbhiyan").strip()
+    chan = "NDA_VijayAbhiyan"  # hardcoded username: numeric CHANNEL_ID resolve fail hota hai (dedupe bypass bug)
     if not (sess and api_id and api_hash):
         return False
     try:
