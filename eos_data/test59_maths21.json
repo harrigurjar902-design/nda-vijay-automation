@@ -1,0 +1,1070 @@
+{
+ "english_test": 59,
+ "maths_test": 21,
+ "maths_day": 21,
+ "maths_chapter": "Heights and Distances",
+ "maths_chapter_short": "Heights and Distances",
+ "range_label": "Questions 1–60",
+ "sections_covered": "Sections A (1–25), B (26–50), C (51–60)",
+ "sections_phrase": "Sections A to C",
+ "english": {
+  "1": {
+   "q": "The general’s tactical <u>acumen</u> turned a likely defeat into a narrow victory.",
+   "options": [
+    "acuteness of pain",
+    "accumulation",
+    "ignorance",
+    "shrewdness"
+   ],
+   "ans": 3,
+   "section": 1,
+   "exp": "<strong>Answer: (d) shrewdness.</strong> Concept: Synonym in context: acumen Acumen means the ability to make good judgements and quick decisions, especially in a particular field.<br><strong>Option-wise analysis:</strong> (a) acuteness of pain — Incorrect. ‘Acuteness of pain’ confuses it with acute in the medical sense. (b) accumulation — Incorrect. ‘Accumulation’ is a look-alike. (c) ignorance — Incorrect. ‘Ignorance’ is the opposite. (d) ✓shrewdness — Correct.<br><strong>Rule, usage &amp; examples:</strong> Synonyms: shrewdness, insight, astuteness. Often in business acumen, tactical acumen."
+  },
+  "2": {
+   "q": "Even under heavy shelling, the old signaller remained quite <u>nonchalant.</u>",
+   "options": [
+    "careless",
+    "nervous",
+    "calm and unconcerned",
+    "noisy"
+   ],
+   "ans": 2,
+   "section": 1,
+   "exp": "<strong>Answer: (c) calm and unconcerned.</strong> Concept: Synonym in context: nonchalant Nonchalant means calm and casual, showing no anxiety or excitement.<br><strong>Option-wise analysis:</strong> (a) careless — Incorrect. ‘Careless’ is close but suggests neglect; nonchalant stresses calm, not error. (b) nervous — Incorrect. ‘Nervous’ is the opposite. (c) ✓calm and unconcerned — Correct. (d) noisy — Incorrect. ‘Noisy’ is unrelated.<br><strong>Rule, usage &amp; examples:</strong> Synonyms: unconcerned, cool, composed. Noun: nonchalance."
+  },
+  "3": {
+   "q": "Every true soldier <u>abhors</u> cruelty to prisoners.",
+   "options": [
+    "admires",
+    "detests",
+    "avoids",
+    "abandons"
+   ],
+   "ans": 1,
+   "section": 1,
+   "exp": "<strong>Answer: (b) detests.</strong> Concept: Synonym in context: abhor To abhor is to regard with disgust and hatred; to detest.<br><strong>Option-wise analysis:</strong> (a) admires — Incorrect. ‘Admire’ is the opposite. (b) ✓detests — Correct. (c) avoids — Incorrect. ‘Avoid’ is a possible result, not the meaning. (d) abandons — Incorrect. ‘Abandon’ is a look-alike.<br><strong>Rule, usage &amp; examples:</strong> Adjective: abhorrent. Synonyms: loathe, abominate."
+  },
+  "4": {
+   "q": "The young deserter appealed to the President for <u>clemency.</u>",
+   "options": [
+    "severity",
+    "clarity",
+    "mercy",
+    "calmness of weather"
+   ],
+   "ans": 2,
+   "section": 1,
+   "exp": "<strong>Answer: (c) mercy.</strong> Concept: Synonym in context: clemency Clemency means mercy, especially in punishing someone.<br><strong>Option-wise analysis:</strong> (a) severity — Incorrect. ‘Severity’ is the opposite. (b) clarity — Incorrect. ‘Clarity’ is a look-alike. (c) ✓mercy — Correct. (d) calmness of weather — Incorrect. ‘Calmness of weather’ is a rare secondary sense that does not fit a sentence about a punishment.<br><strong>Rule, usage &amp; examples:</strong> Adjective: clement (merciful; mild of weather). Antonym: inclement."
+  },
+  "5": {
+   "q": "The <u>querulous</u> old clerk grumbled about every file placed on his desk.",
+   "options": [
+    "complaining",
+    "questioning",
+    "quarrelsome",
+    "cheerful"
+   ],
+   "ans": 0,
+   "section": 1,
+   "exp": "<strong>Answer: (a) complaining.</strong> Concept: Synonym in context: querulous Querulous means complaining in a petulant or whining way.<br><strong>Option-wise analysis:</strong> (a) ✓complaining — Correct. (b) questioning — Incorrect. ‘Questioning’ is the trap from query; querulous is about complaining. (c) quarrelsome — Incorrect. ‘Quarrelsome’ is close in sound but means eager to fight, not whining. (d) cheerful — Incorrect. ‘Cheerful’ is the opposite.<br><strong>Rule, usage &amp; examples:</strong> Synonyms: peevish, fretful, petulant. Do not confuse with quizzical."
+  },
+  "6": {
+   "q": "The surrender of the garrison marked the <u>nadir</u> of the campaign.",
+   "options": [
+    "horizon",
+    "depth",
+    "bottom",
+    "zenith"
+   ],
+   "ans": 3,
+   "section": 1,
+   "exp": "<strong>Answer: (d) zenith.</strong> Concept: Antonym: nadir Nadir is the lowest point. Its opposite is zenith, the highest point.<br><strong>Option-wise analysis:</strong> (a) horizon — Incorrect. ‘Horizon’ is neither highest nor lowest. (b) depth — Incorrect. ‘Depth’ is close in meaning. (c) bottom — Incorrect. ‘Bottom’ is a synonym. (d) ✓zenith — Correct.<br><strong>Rule, usage &amp; examples:</strong> nadir (lowest point) ↔ zenith, peak, acme, apex."
+  },
+  "7": {
+   "q": "The new mules proved surprisingly <u>tractable</u> on the mountain track.",
+   "options": [
+    "docile",
+    "unruly",
+    "traceable",
+    "attractive"
+   ],
+   "ans": 1,
+   "section": 1,
+   "exp": "<strong>Answer: (b) unruly.</strong> Concept: Antonym: tractable Tractable means easy to control or influence. Its opposite is unruly.<br><strong>Option-wise analysis:</strong> (a) docile — Incorrect. ‘Docile’ is a synonym. (b) ✓unruly — Correct. (c) traceable — Incorrect. ‘Traceable’ is a look-alike. (d) attractive — Incorrect. ‘Attractive’ is a look-alike.<br><strong>Rule, usage &amp; examples:</strong> Synonyms: manageable, docile, compliant. Antonyms: intractable, unruly, wilful."
+  },
+  "8": {
+   "q": "Fresh troops were sent to <u>augment</u> the garrison before winter.",
+   "options": [
+    "maintain",
+    "supplement",
+    "argue",
+    "diminish"
+   ],
+   "ans": 3,
+   "section": 1,
+   "exp": "<strong>Answer: (d) diminish.</strong> Concept: Antonym: augment To augment is to increase or add to. Its opposite is diminish.<br><strong>Option-wise analysis:</strong> (a) maintain — Incorrect. ‘Maintain’ means keep the same, not reduce. (b) supplement — Incorrect. ‘Supplement’ is a synonym. (c) argue — Incorrect. ‘Argue’ is a look-alike. (d) ✓diminish — Correct.<br><strong>Rule, usage &amp; examples:</strong> Synonyms: increase, boost, supplement. Antonyms: reduce, diminish, lessen."
+  },
+  "9": {
+   "q": "The climbers held a <u>precarious</u> position on the icy ledge.",
+   "options": [
+    "secure",
+    "perilous",
+    "precious",
+    "previous"
+   ],
+   "ans": 0,
+   "section": 1,
+   "exp": "<strong>Answer: (a) secure.</strong> Concept: Antonym: precarious Precarious means not securely held; dangerously likely to fall or collapse. Its opposite is secure.<br><strong>Option-wise analysis:</strong> (a) ✓secure — Correct. (b) perilous — Incorrect. ‘Perilous’ is a synonym. (c) precious — Incorrect. ‘Precious’ is a look-alike. (d) previous — Incorrect. ‘Previous’ is a look-alike.<br><strong>Rule, usage &amp; examples:</strong> Synonyms: unstable, shaky, insecure."
+  },
+  "10": {
+   "q": "The story of a person’s life written by that person himself or herself",
+   "options": [
+    "biography",
+    "autobiography",
+    "memorandum",
+    "anthology"
+   ],
+   "ans": 1,
+   "section": 1,
+   "exp": "<strong>Answer: (b) autobiography.</strong> Concept: One-word substitution: autobiography An account of a person’s life written by that person is an autobiography.<br><strong>Option-wise analysis:</strong> (a) biography — Incorrect. A biography is written by someone else. (b) ✓autobiography — Correct. (c) memorandum — Incorrect. A memorandum is an official note. (d) anthology — Incorrect. An anthology is a collection of works by different writers.<br><strong>Rule, usage &amp; examples:</strong> auto (self) + bio (life) + graphy (writing)."
+  },
+  "11": {
+   "q": "One who believes that all events are predetermined and cannot be altered",
+   "options": [
+    "stoic",
+    "pessimist",
+    "fatalist",
+    "sceptic"
+   ],
+   "ans": 2,
+   "section": 1,
+   "exp": "<strong>Answer: (c) fatalist.</strong> Concept: One-word substitution: fatalist A fatalist believes that all events are decided in advance and cannot be changed.<br><strong>Option-wise analysis:</strong> (a) stoic — Incorrect. A stoic endures without complaint. (b) pessimist — Incorrect. A pessimist expects the worst but does not hold that events are fixed. (c) ✓fatalist — Correct. (d) sceptic — Incorrect. A sceptic doubts accepted beliefs.<br><strong>Rule, usage &amp; examples:</strong> Noun: fatalism."
+  },
+  "12": {
+   "q": "A person who tries to win favour from influential people by flattering them",
+   "options": [
+    "philanthropist",
+    "hypocrite",
+    "mercenary",
+    "sycophant"
+   ],
+   "ans": 3,
+   "section": 1,
+   "exp": "<strong>Answer: (d) sycophant.</strong> Concept: One-word substitution: sycophant A sycophant flatters powerful people to gain advantage.<br><strong>Option-wise analysis:</strong> (a) philanthropist — Incorrect. A philanthropist gives money to good causes. (b) hypocrite — Incorrect. A hypocrite pretends to have virtues he lacks. (c) mercenary — Incorrect. A mercenary fights for money. (d) ✓sycophant — Correct.<br><strong>Rule, usage &amp; examples:</strong> Synonyms: toady, flatterer, yes- man."
+  },
+  "13": {
+   "q": "Gradually recovering health after an illness or a wound",
+   "options": [
+    "contagious",
+    "convalescent",
+    "moribund",
+    "invalid"
+   ],
+   "ans": 1,
+   "section": 1,
+   "exp": "<strong>Answer: (b) convalescent.</strong> Concept: One-word substitution: convalescent A person who is recovering from illness or injury is convalescent.<br><strong>Option-wise analysis:</strong> (a) contagious — Incorrect. ‘Contagious’ means able to spread by contact. (b) ✓convalescent — Correct. (c) moribund — Incorrect. ‘Moribund’ means near death. (d) invalid — Incorrect. ‘Invalid’ is close but means a person made weak by long illness, not one getting better.<br><strong>Rule, usage &amp; examples:</strong> Noun: convalescence. a convalescent home."
+  },
+  "14": {
+   "q": "THIRST : DRINK :: FATIGUE : ?",
+   "options": [
+    "rest",
+    "work",
+    "sleeplessness",
+    "exercise"
+   ],
+   "ans": 0,
+   "section": 1,
+   "exp": "<strong>Answer: (a) rest.</strong> Concept: Analogy: need and what satisfies it Thirst is relieved by drinking; fatigue is relieved by rest.<br><strong>Option-wise analysis:</strong> (a) ✓rest — Correct. (b) work — Incorrect. Work causes fatigue; it does not relieve it. (c) sleeplessness — Incorrect. Sleeplessness worsens fatigue. (d) exercise — Incorrect. Exercise causes fatigue.<br><strong>Rule, usage &amp; examples:</strong> Relation: condition : what removes it."
+  },
+  "15": {
+   "q": "CANDLE : BULB :: CARRIAGE : ?",
+   "options": [
+    "wheel",
+    "horse",
+    "car",
+    "cart"
+   ],
+   "ans": 2,
+   "section": 1,
+   "exp": "<strong>Answer: (c) car.</strong> Concept: Analogy: old form and modern replacement The bulb replaced the candle as a source of light; the car replaced the horse-drawn carriage.<br><strong>Option-wise analysis:</strong> (a) wheel — Incorrect. A wheel is a part of a carriage. (b) horse — Incorrect. A horse pulls a carriage; it did not replace it. (c) ✓car — Correct. (d) cart — Incorrect. A cart is another old vehicle.<br><strong>Rule, usage &amp; examples:</strong> Relation: older device : modern device for the same purpose."
+  },
+  "16": {
+   "q": "MENDACIOUS : LIE :: LOQUACIOUS : ?",
+   "options": [
+    "talk",
+    "listen",
+    "lie",
+    "laugh"
+   ],
+   "ans": 0,
+   "section": 1,
+   "exp": "<strong>Answer: (a) talk.</strong> Concept: Analogy: trait and the act it is given to A mendacious person is given to lying; a loquacious person is given to talking.<br><strong>Option-wise analysis:</strong> (a) ✓talk — Correct. (b) listen — Incorrect. Listen is the opposite tendency. (c) lie — Incorrect. Lie belongs to the first pair. (d) laugh — Incorrect. Laugh is a look-alike from the sound of ‘lo-’.<br><strong>Rule, usage &amp; examples:</strong> Relation: adjective of habit : the act it describes."
+  },
+  "17": {
+   "q": "The cyclone ________ havoc on the coastal villages.",
+   "options": [
+    "wrecked",
+    "wreaked",
+    "reeked",
+    "wreaked on"
+   ],
+   "ans": 1,
+   "section": 1,
+   "exp": "<strong>Answer: (b) wreaked.</strong> Concept: Confusables: wreak versus wreck One wreaks havoc (causes great damage). Wreck means destroy something.<br><strong>Option-wise analysis:</strong> (a) wrecked — Incorrect. wrecked havoc is a common error. (b) ✓wreaked — Correct. (c) reeked — Incorrect. reeked means smelled strongly. (d) wreaked on — Incorrect. wreaked on is wrong in the blank, which needs only the verb.<br><strong>Rule, usage &amp; examples:</strong> wreak havoc / vengeance; past: wreaked."
+  },
+  "18": {
+   "q": "Any soldier who chooses to ________ his post in wartime faces court martial.",
+   "options": [
+    "deserve",
+    "dessert",
+    "desert",
+    "dissert"
+   ],
+   "ans": 2,
+   "section": 1,
+   "exp": "<strong>Answer: (c) desert.</strong> Concept: Confusables: desert versus dessert To desert (stress on the second syllable) is to abandon one’s post. Dessert is the sweet course of a meal.<br><strong>Option-wise analysis:</strong> (a) deserve — Incorrect. deserve means be worthy of. (b) dessert — Incorrect. dessert is a sweet dish. (c) ✓desert — Correct. (d) dissert — Incorrect. dissert is not a standard verb.<br><strong>Rule, usage &amp; examples:</strong> desert (n.) = dry land; desert (v.) = abandon; dessert = sweet dish."
+  },
+  "19": {
+   "q": "The attack on the left flank was only a ________; the real blow fell on the right.",
+   "options": [
+    "fate",
+    "faint",
+    "feign",
+    "feint"
+   ],
+   "ans": 3,
+   "section": 1,
+   "exp": "<strong>Answer: (d) feint.</strong> Concept: Confusables: feint versus faint A feint is a pretended attack meant to distract the enemy. Faint means weak or to lose consciousness.<br><strong>Option-wise analysis:</strong> (a) fate — Incorrect. fate is unrelated. (b) faint — Incorrect. faint makes no sense as a pretended attack. (c) feign — Incorrect. feign is a verb (to pretend), not a noun. (d) ✓feint — Correct.<br><strong>Rule, usage &amp; examples:</strong> make a feint; feign illness; a faint hope."
+  },
+  "20": {
+   "q": "The commander visited the villages to ________ the fears of the people.",
+   "options": [
+    "alley",
+    "allay",
+    "ally",
+    "alloy"
+   ],
+   "ans": 1,
+   "section": 1,
+   "exp": "<strong>Answer: (b) allay.</strong> Concept: Confusables: allay versus alley and ally To allay fears is to reduce or calm them.<br><strong>Option-wise analysis:</strong> (a) alley — Incorrect. An alley is a narrow lane. (b) ✓allay — Correct. (c) ally — Incorrect. ally means join with. (d) alloy — Incorrect. alloy is a mixture of metals.<br><strong>Rule, usage &amp; examples:</strong> allay fears / suspicion / doubts."
+  },
+  "21": {
+   "q": "In which sentence does ‘head’ mean ‘lead’?",
+   "options": [
+    "He leapt to head the ball into the net.",
+    "The convoy will head north at dawn.",
+    "Brigadier Singh will head the inquiry into the accident.",
+    "Write your name at the head of the page."
+   ],
+   "ans": 2,
+   "section": 1,
+   "exp": "<strong>Answer: (c) Brigadier Singh will head the inquiry into the accident.</strong> Concept: Multiple meanings: head (verb) = lead In the first sentence head means lead or be in charge of.<br><strong>Option-wise analysis:</strong> (a) He leapt to head the ball into the net. — Incorrect. Here it means strike the ball with the head. (b) The convoy will head north at dawn. — Incorrect. Here it means move towards. (c) ✓Brigadier Singh will head the inquiry into the accident. — Correct. (d) Write your name at the head of the page. — Incorrect. Here it is a noun meaning the top part.<br><strong>Rule, usage &amp; examples:</strong> Other senses: head for home, head off trouble, head the ball."
+  },
+  "22": {
+   "q": "In which sentence does ‘strike’ mean ‘discover’?",
+   "options": [
+    "After digging for two days, the engineers struck water.",
+    "The batsman struck the ball over the boundary.",
+    "The workers threatened to strike for higher wages.",
+    "It struck me that the map was upside down."
+   ],
+   "ans": 0,
+   "section": 1,
+   "exp": "<strong>Answer: (a) After digging for two days, the engineers struck water.</strong> Concept: Multiple meanings: strike = discover suddenly In the first sentence, to strike water is to find it by digging.<br><strong>Option-wise analysis:</strong> (a) ✓After digging for two days, the engineers struck water. — Correct. (b) The batsman struck the ball over the boundary. — Incorrect. Here it means hit. (c) The workers threatened to strike for higher wages. — Incorrect. Here it means refuse to work. (d) It struck me that the map was upside down. — Incorrect. Here it means occur to (an idea).<br><strong>Rule, usage &amp; examples:</strong> strike oil / gold / water = discover; strike a bargain = agree."
+  },
+  "23": {
+   "q": "In which sentence is ‘literally’ used correctly?",
+   "options": [
+    "It was literally raining cats and dogs.",
+    "When he heard the joke, he literally died laughing.",
+    "The noise was so loud that my head literally exploded.",
+    "The name ‘Himalaya’ literally means ‘abode of snow’."
+   ],
+   "ans": 3,
+   "section": 1,
+   "exp": "<strong>Answer: (d) The name ‘Himalaya’ literally means ‘abode of snow’.</strong> Concept: Precise usage: literally Literally means in a strict, actual sense. It is used correctly only where the words are actually true, as in the first sentence.<br><strong>Option-wise analysis:</strong> (a) It was literally raining cats and dogs. — Incorrect. It did not actually rain cats and dogs. (b) When he heard the joke, he literally died laughing. — Incorrect. He did not actually die of laughter; literally is misused for emphasis. (c) The noise was so loud that my head literally exploded. — Incorrect. Nobody’s head actually exploded. (d) ✓The name ‘Himalaya’ literally means ‘abode of snow’. — Correct.<br><strong>Rule, usage &amp; examples:</strong> Careful writers keep literally for statements that are actually true."
+  },
+  "24": {
+   "q": "The convoy halted at Sonamarg <u>en route</u> to Leh.",
+   "options": [
+    "on the way",
+    "according to the route map",
+    "after a delay",
+    "on the return journey"
+   ],
+   "ans": 0,
+   "section": 1,
+   "exp": "<strong>Answer: (a) on the way.</strong> Concept: Foreign expression: en route (French) En route means on the way.<br><strong>Option-wise analysis:</strong> (a) ✓on the way — Correct. (b) according to the route map — Incorrect. It is not about a fixed route map. (c) after a delay — Incorrect. It is not about a delay. (d) on the return journey — Incorrect. It is not about a return journey.<br><strong>Rule, usage &amp; examples:</strong> en route to Leh."
+  },
+  "25": {
+   "q": "Both armies agreed to maintain the <u>status quo</u> along the border until talks were held.",
+   "options": [
+    "high rank",
+    "existing state of affairs",
+    "sudden change",
+    "pending legal case"
+   ],
+   "ans": 1,
+   "section": 1,
+   "exp": "<strong>Answer: (b) existing state of affairs.</strong> Concept: Foreign expression: status quo (Latin) Status quo means the existing state of affairs.<br><strong>Option-wise analysis:</strong> (a) high rank — Incorrect. It is not about rank. (b) ✓existing state of affairs — Correct. (c) sudden change — Incorrect. It is not a change. (d) pending legal case — Incorrect. It is not a legal case.<br><strong>Rule, usage &amp; examples:</strong> maintain the status quo; status quo ante = the state before. SECTION B · GRAMMAR AND ERROR DETECTION"
+  },
+  "26": {
+   "q": "<u>The sceneries of Ladakh are</u> (a) <u>among the most striking</u> (b) <u>in the whole country.</u> (c) No error (d)",
+   "options": [
+    "The sceneries of Ladakh are",
+    "among the most striking",
+    "in the whole country.",
+    "No error"
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) The sceneries of Ladakh are.</strong> Concept: Scenery is uncountable Scenery has no plural form: The scenery of Ladakh is …<br><strong>Option-wise analysis:</strong> (a) ✓The sceneries of Ladakh are — Contains the error: sceneries … are → scenery … is. (b) among the most striking — Correct. (c) in the whole country. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> Uncountable: scenery, machinery, equipment, baggage."
+  },
+  "27": {
+   "q": "<u>The quartermaster issued</u> (a) <u>two dozens rifles</u> (b) <u>to the new platoon.</u> (c) No error (d)",
+   "options": [
+    "The quartermaster issued",
+    "two dozens rifles",
+    "to the new platoon.",
+    "No error"
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) two dozens rifles.</strong> Concept: Dozen after a number has no -s After a number, dozen, hundred and thousand stay singular: two dozen rifles.<br><strong>Option-wise analysis:</strong> (a) The quartermaster issued — Correct. (b) ✓two dozens rifles — Contains the error: two dozens rifles → two dozen rifles. (c) to the new platoon. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> three dozen eggs, but dozens of eggs."
+  },
+  "28": {
+   "q": "<u>Ten kilometres</u> (a) <u>is a long way</u> (b) <u>to march with a full pack.</u> (c) No error (d)",
+   "options": [
+    "Ten kilometres",
+    "is a long way",
+    "to march with a full pack.",
+    "No error"
+   ],
+   "ans": 3,
+   "section": 2,
+   "exp": "<strong>Answer: (d) No error.</strong> Concept: A distance as a single amount (no error) Ten kilometres is thought of as one distance, so the singular is is correct. The sentence is correct.<br><strong>Option-wise analysis:</strong> (a) Ten kilometres — Correct. (b) is a long way — Correct. (c) to march with a full pack. — Correct. (d) ✓No error — Correct answer: there is no error.<br><strong>Rule, usage &amp; examples:</strong> Amounts of distance, time and money as a whole take a singular verb."
+  },
+  "29": {
+   "q": "<u>Although he was wounded,</u> (a) <u>the captain</u> (b) <u>insisted to lead the patrol.</u> (c) No error (d)",
+   "options": [
+    "Although he was wounded,",
+    "the captain",
+    "insisted to lead the patrol.",
+    "No error"
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) insisted to lead the patrol.</strong> Concept: Insist on + gerund Insist takes on + gerund.<br><strong>Option-wise analysis:</strong> (a) Although he was wounded, — Correct. (b) the captain — Correct. (c) ✓insisted to lead the patrol. — Contains the error: insisted to lead → insisted on leading. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> insist on, persist in, succeed in + - ing."
+  },
+  "30": {
+   "q": "<u>The old subedar’s hair are</u> (a) <u>turning grey,</u> (b) <u>but his eyes are as sharp as ever.</u> (c) No error (d)",
+   "options": [
+    "The old subedar’s hair are",
+    "turning grey,",
+    "but his eyes are as sharp as ever.",
+    "No error"
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) The old subedar’s hair are.</strong> Concept: Hair (on the head) is uncountable Hair meaning all the hair on the head is uncountable and takes a singular verb.<br><strong>Option-wise analysis:</strong> (a) ✓The old subedar’s hair are — Contains the error: hair are → hair is. (b) turning grey, — Correct. (c) but his eyes are as sharp as ever. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> His hair is grey; but I found two hairs in the soup (single strands)."
+  },
+  "31": {
+   "q": "<u>My</u> (a) <u>cousin brother</u> (b) <u>has joined the Assam Rifles.</u> (c) No error (d)",
+   "options": [
+    "My",
+    "cousin brother",
+    "has joined the Assam Rifles.",
+    "No error"
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) cousin brother.</strong> Concept: Cousin brother is an Indianism In standard English, cousin alone is used, for male or female.<br><strong>Option-wise analysis:</strong> (a) My — Correct. (b) ✓cousin brother — Contains the error: cousin brother → cousin. (c) has joined the Assam Rifles. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> Avoid cousin brother / cousin sister in formal English."
+  },
+  "32": {
+   "q": "<u>The helicopters</u> (a) <u>took off on time</u> (b) <u>despite of the low clouds.</u> (c) No error (d)",
+   "options": [
+    "The helicopters",
+    "took off on time",
+    "despite of the low clouds.",
+    "No error"
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) despite of the low clouds.</strong> Concept: Despite takes no of Despite is followed directly by a noun. In spite of has of; despite does not.<br><strong>Option-wise analysis:</strong> (a) The helicopters — Correct. (b) took off on time — Correct. (c) ✓despite of the low clouds. — Contains the error: despite of → despite (or in spite of). (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> despite the rain = in spite of the rain."
+  },
+  "33": {
+   "q": "<u>Much of the ammunition</u> (a) <u>was found</u> (b) <u>to be damp after the flood.</u> (c) No error (d)",
+   "options": [
+    "Much of the ammunition",
+    "was found",
+    "to be damp after the flood.",
+    "No error"
+   ],
+   "ans": 3,
+   "section": 2,
+   "exp": "<strong>Answer: (d) No error.</strong> Concept: Much of + uncountable noun (no error) Ammunition is uncountable, so much of and the singular was are correct. The sentence is correct.<br><strong>Option-wise analysis:</strong> (a) Much of the ammunition — Correct. (b) was found — Correct. (c) to be damp after the flood. — Correct. (d) ✓No error — Correct answer: there is no error.<br><strong>Rule, usage &amp; examples:</strong> much of + uncountable; many of + plural."
+  },
+  "34": {
+   "q": "<u>During the floods,</u> (a) <u>hundred of villagers</u> (b) <u>were rescued by the army.</u> (c) No error (d)",
+   "options": [
+    "During the floods,",
+    "hundred of villagers",
+    "were rescued by the army.",
+    "No error"
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) hundred of villagers.</strong> Concept: Hundreds of (no number before it) Without a number before it, use the plural hundreds of.<br><strong>Option-wise analysis:</strong> (a) During the floods, — Correct. (b) ✓hundred of villagers — Contains the error: hundred of → hundreds of. (c) were rescued by the army. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> two hundred soldiers; hundreds of soldiers."
+  },
+  "35": {
+   "q": "<u>Thanks to quick first aid,</u> (a) <u>the number of casualties</u> (b) <u>were lower than expected.</u> (c) No error (d)",
+   "options": [
+    "Thanks to quick first aid,",
+    "the number of casualties",
+    "were lower than expected.",
+    "No error"
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) were lower than expected.</strong> Concept: The number of takes a singular verb The number of is singular: The number of casualties was low. (A number of is plural.)<br><strong>Option-wise analysis:</strong> (a) Thanks to quick first aid, — Correct. (b) the number of casualties — Correct. (c) ✓were lower than expected. — Contains the error: were → was. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> The number of … is; A number of … are."
+  },
+  "36": {
+   "q": "<u>The recruits spent the whole morning to clean</u> (a) <u>their rifles</u> (b) <u>before the inspection.</u> (c) No error (d)",
+   "options": [
+    "The recruits spent the whole morning to clean",
+    "their rifles",
+    "before the inspection.",
+    "No error"
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) The recruits spent the whole morning to clean.</strong> Concept: Spend (time) + gerund After spend + time, use the gerund: spent the day cleaning.<br><strong>Option-wise analysis:</strong> (a) ✓The recruits spent the whole morning to clean — Contains the error: to clean → cleaning. (b) their rifles — Correct. (c) before the inspection. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> spend / waste time + -ing."
+  },
+  "37": {
+   "q": "<u>Few of the recruits from Kerala</u> (a) <u>had ever seen snow</u> (b) <u>before they reached Gulmarg.</u> (c) No error (d)",
+   "options": [
+    "Few of the recruits from Kerala",
+    "had ever seen snow",
+    "before they reached Gulmarg.",
+    "No error"
+   ],
+   "ans": 3,
+   "section": 2,
+   "exp": "<strong>Answer: (d) No error.</strong> Concept: Few (= hardly any) with a plural noun (no error) Few of the recruits is plural and correctly means ‘hardly any’. had ever seen is correct for a time before the past. The sentence is correct.<br><strong>Option-wise analysis:</strong> (a) Few of the recruits from Kerala — Correct. (b) had ever seen snow — Correct. (c) before they reached Gulmarg. — Correct. (d) ✓No error — Correct answer: there is no error.<br><strong>Rule, usage &amp; examples:</strong> few = hardly any; a few = some."
+  },
+  "38": {
+   "q": "<u>The prisoners</u> (a) <u>were made work</u> (b) <u>on the road for twelve hours a day.</u> (c) No error (d)",
+   "options": [
+    "The prisoners",
+    "were made work",
+    "on the road for twelve hours a day.",
+    "No error"
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) were made work.</strong> Concept: Passive of make takes to In the active, make takes a bare infinitive (made them work). In the passive, to returns: were made to work.<br><strong>Option-wise analysis:</strong> (a) The prisoners — Correct. (b) ✓were made work — Contains the error: were made work → were made to work. (c) on the road for twelve hours a day. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> Active: made him go; passive: he was made to go."
+  },
+  "39": {
+   "q": "<u>The drunken man</u> (a) <u>tried hard to</u> (b) <u>pick up a quarrel with the sentry.</u> (c) No error (d)",
+   "options": [
+    "The drunken man",
+    "tried hard to",
+    "pick up a quarrel with the sentry.",
+    "No error"
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) pick up a quarrel with the sentry.</strong> Concept: Pick a quarrel (no up) The idiom is pick a quarrel with someone.<br><strong>Option-wise analysis:</strong> (a) The drunken man — Correct. (b) tried hard to — Correct. (c) ✓pick up a quarrel with the sentry. — Contains the error: pick up a quarrel → pick a quarrel. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> pick a quarrel / a fight with; pick up means lift or collect."
+  },
+  "40": {
+   "q": "<u>When the patrol reached to the post,</u> (a) <u>it found</u> (b) <u>the gate unguarded.</u> (c) No error (d)",
+   "options": [
+    "When the patrol reached to the post,",
+    "it found",
+    "the gate unguarded.",
+    "No error"
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) When the patrol reached to the post,.</strong> Concept: Reach takes no preposition Reach is transitive: reached the post.<br><strong>Option-wise analysis:</strong> (a) ✓When the patrol reached to the post, — Contains the error: reached to the post → reached the post. (b) it found — Correct. (c) the gate unguarded. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> reach the station; but arrive at the station."
+  },
+  "41": {
+   "q": "Consider the following sentences:<br>1. She is having lunch with the commanding officer.<br>2. I am knowing the answer to this question.<br>3. He is seeing the doctor tomorrow morning.<br>4. This box is containing hand grenades. Which of the sentences given above is/are incorrect?",
+   "options": [
+    "1, 2 and 4 only",
+    "2, 3 and 4 only",
+    "2 and 4 only",
+    "2 only"
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) 2 and 4 only.</strong> Concept: Stative verbs in continuous tenses Sentences 2 and 4 are wrong: know and contain are stative verbs, so I know and This box contains. In 1 and 3, have (eat) and see (meet) are actions, so the continuous is correct.<br><strong>Option-wise analysis:</strong> (a) 1, 2 and 4 only — Incorrect. Sentence 1 is correct: having lunch means eating. (b) 2, 3 and 4 only — Incorrect. Sentence 3 is correct: seeing the doctor means meeting. (c) ✓2 and 4 only — Correct. 2 and 4 only. (d) 2 only — Incorrect. Sentence 4 is wrong too.<br><strong>Rule, usage &amp; examples:</strong> Stative: know, believe, contain, own, belong. Some verbs (have, see, think) have an action sense too."
+  },
+  "42": {
+   "q": "Consider the following sentences:<br>1. He is an honest man.<br>2. Her husband is a European.<br>3. The tired sentry went to the bed early.<br>4. The Himalayas protect India from cold winds. Which of the sentences given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "1 and 4 only",
+    "1, 3 and 4 only",
+    "1, 2 and 4"
+   ],
+   "ans": 3,
+   "section": 2,
+   "exp": "<strong>Answer: (d) 1, 2 and 4.</strong> Concept: Articles: an honest, a European, go to bed 1, 2 and 4 are correct. Sentence 3 is wrong: one goes to bed, without the, when the purpose is sleep.<br><strong>Option-wise analysis:</strong> (a) 1 and 2 only — Incorrect. Sentence 4 is correct: mountain ranges take the. (b) 1 and 4 only — Incorrect. Sentence 2 is correct: European begins with a ‘y’ sound. (c) 1, 3 and 4 only — Incorrect. Sentence 3 is wrong. (d) ✓1, 2 and 4 — Correct. 1, 2 and 4.<br><strong>Rule, usage &amp; examples:</strong> an hour, a university, a one-rupee coin; go to bed / school / church for their purpose."
+  },
+  "43": {
+   "q": "Consider the following sentences:<br>1. Let’s go to the canteen, shall we?<br>2. Nobody came to the meeting, did they?<br>3. I am on duty tonight, amn’t I?<br>4. He hardly ever writes home, doesn’t he? Which of the sentences given above is/are correct?",
+   "options": [
+    "1, 2 and 3 only",
+    "1, 2 and 4 only",
+    "1 and 2 only",
+    "1 only"
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) 1 and 2 only.</strong> Concept: Question tags 1 and 2 are correct. Sentence 3 should be aren’t I?. Sentence 4 should be does he? because hardly makes the statement negative.<br><strong>Option-wise analysis:</strong> (a) 1, 2 and 3 only — Incorrect. Sentence 3 is wrong: amn’t I is not standard. (b) 1, 2 and 4 only — Incorrect. Sentence 4 is wrong: hardly takes a positive tag. (c) ✓1 and 2 only — Correct. 1 and 2 only. (d) 1 only — Incorrect. Sentence 2 is correct: nobody takes they and a positive tag.<br><strong>Rule, usage &amp; examples:</strong> Let’s …, shall we? Nobody …, did they? I am …, aren’t I? He hardly …, does he?"
+  },
+  "44": {
+   "q": "Consider the following sentences:<br>1. ‘He stopped to smoke’ means he gave up smoking.<br>2. ‘I remember locking the door’ means I locked it and can recall doing so.<br>3. ‘He forgot to sign the letter’ means he did not sign it.<br>4. ‘She tried opening the window’ means she made an effort but could not open it. Which of the statements given above is/are correct?",
+   "options": [
+    "1, 2 and 3 only",
+    "2 and 3 only",
+    "2, 3 and 4 only",
+    "2 only"
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) 2 and 3 only.</strong> Concept: Gerund versus infinitive: change of meaning Statements 2 and 3 are right. 1 is wrong: stopped to smoke means he paused in order to smoke. 4 is wrong: tried opening means she opened it as an experiment; tried to open means she made an effort.<br><strong>Option-wise analysis:</strong> (a) 1, 2 and 3 only — Incorrect. Statement 1 is wrong. (b) ✓2 and 3 only — Correct. 2 and 3 only. (c) 2, 3 and 4 only — Incorrect. Statement 4 is wrong. (d) 2 only — Incorrect. Statement 3 is right too.<br><strong>Rule, usage &amp; examples:</strong> stop / remember / forget / try change meaning with -ing and to."
+  },
+  "45": {
+   "q": "The sentry said to me, “Where are you going?” Select the correct indirect form.",
+   "options": [
+    "The sentry asked me where I was going.",
+    "The sentry asked me where was I going.",
+    "The sentry said to me where I was going.",
+    "The sentry asked me where I am going?"
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) The sentry asked me where I was going.</strong> Concept: Indirect speech: a wh-question Where are you going? → asked me where I was going: statement order, tense shifted back, no question mark.<br><strong>Option-wise analysis:</strong> (a) ✓The sentry asked me where I was going. — Correct. (b) The sentry asked me where was I going. — Incorrect. where was I going keeps question order. (c) The sentry said to me where I was going. — Incorrect. said to me where is wrong for a question. (d) The sentry asked me where I am going? — Incorrect. where I am going does not shift the tense.<br><strong>Rule, usage &amp; examples:</strong> Reported question: asked + wh- word + subject + verb."
+  },
+  "46": {
+   "q": "Select the correct passive form of: ‘Who wrote this letter?’",
+   "options": [
+    "By who was this letter wrote?",
+    "Who was this letter written?",
+    "By whom this letter was written?",
+    "By whom was this letter written?"
+   ],
+   "ans": 3,
+   "section": 2,
+   "exp": "<strong>Answer: (d) By whom was this letter written?</strong> Concept: Passive of a who-question Who wrote this letter? → By whom was this letter written?<br><strong>Option-wise analysis:</strong> (a) By who was this letter wrote? — Incorrect. By who did write is garbled. (b) Who was this letter written? — Incorrect. Who was this letter written? drops by. (c) By whom this letter was written? — Incorrect. By whom this letter was written? lacks question order. (d) ✓By whom was this letter written? — Correct.<br><strong>Rule, usage &amp; examples:</strong> Who (subject) → By whom in the passive."
+  },
+  "47": {
+   "q": "Having served in Siachen, he ________ in extreme cold.",
+   "options": [
+    "is used to working",
+    "is used to work",
+    "is use to working",
+    "used to working"
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) is used to working.</strong> Concept: Be used to + gerund is used to means ‘is accustomed to’. Here to is a preposition, so it takes the gerund: working.<br><strong>Option-wise analysis:</strong> (a) ✓is used to working — Correct. (b) is used to work — Incorrect. is used to work confuses it with used to (past habit). (c) is use to working — Incorrect. is use to is wrong. (d) used to working — Incorrect. used to working without is is ungrammatical.<br><strong>Rule, usage &amp; examples:</strong> used to + verb = past habit; be/get used to + -ing = accustomed to."
+  },
+  "48": {
+   "q": "The commanding officer suggested that the young lieutenant ________ the mountain warfare course.",
+   "options": [
+    "will attend",
+    "attending",
+    "attend",
+    "to attend"
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) attend.</strong> Concept: Subjunctive after suggest that After suggest / recommend / insist that, formal English uses the base form: that he attend.<br><strong>Option-wise analysis:</strong> (a) will attend — Incorrect. will attend is wrong after suggest that. (b) attending — Incorrect. attending leaves the clause without a finite verb. (c) ✓attend — Correct. (d) to attend — Incorrect. to attend cannot follow that he.<br><strong>Rule, usage &amp; examples:</strong> It is essential that he be present."
+  },
+  "49": {
+   "q": "Select the sentence that means the same as: ‘He is too proud to apologise.’",
+   "options": [
+    "He is so proud that he will apologise.",
+    "He is so proud that he will not apologise.",
+    "He is very proud to apologise.",
+    "He is such proud that he will not apologise."
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) He is so proud that he will not apologise.</strong> Concept: Transformation: too … to → so … that … not too proud to apologise = so proud that he will not apologise.<br><strong>Option-wise analysis:</strong> (a) He is so proud that he will apologise. — Incorrect. so proud that he will apologise reverses the meaning. (b) ✓He is so proud that he will not apologise. — Correct. (c) He is very proud to apologise. — Incorrect. very proud to apologise changes the meaning. (d) He is such proud that he will not apologise. — Incorrect. such proud that needs a noun.<br><strong>Rule, usage &amp; examples:</strong> too … to carries a negative result."
+  },
+  "50": {
+   "q": "Select the sentence that means the same as: ‘Very few cities in India are as large as Pune.’",
+   "options": [
+    "Pune is not as large as most other cities in India.",
+    "Pune is the largest city in India.",
+    "Pune is larger than all other cities in India.",
+    "Pune is larger than most other cities in India."
+   ],
+   "ans": 3,
+   "section": 2,
+   "exp": "<strong>Answer: (d) Pune is larger than most other cities in India.</strong> Concept: Degrees of comparison: very few … as … as Very few cities are as large as Pune means Pune is larger than most cities, not all. The comparative larger than most other cities keeps that meaning.<br><strong>Option-wise analysis:</strong> (a) Pune is not as large as most other cities in India. — Incorrect. not as large as reverses it. (b) Pune is the largest city in India. — Incorrect. the largest claims more than the original. (c) Pune is larger than all other cities in India. — Incorrect. larger than all other also claims too much. (d) ✓Pune is larger than most other cities in India. — Correct.<br><strong>Rule, usage &amp; examples:</strong> Very few … as … as X = X is … -er than most other … = X is one of the … -est. SECTION C · SENTENCE IMPROVEMENT AND COMPLETION"
+  },
+  "51": {
+   "q": "<u>I and my friend</u> were selected for the boxing team.",
+   "options": [
+    "My friend and I",
+    "Me and my friend",
+    "My friend and me",
+    "No improvement"
+   ],
+   "ans": 0,
+   "section": 3,
+   "exp": "<strong>Answer: (a) My friend and I.</strong> Concept: Order of pronouns: second, third, first Courtesy puts the first person last: My friend and I. I is correct as subject.<br><strong>Option-wise analysis:</strong> (a) ✓My friend and I — Correct. (b) Me and my friend — Incorrect. Me and my friend uses the object form. (c) My friend and me — Incorrect. My friend and me uses the object form. (d) No improvement — Incorrect. The underlined part contains an error, so it needs improvement.<br><strong>Rule, usage &amp; examples:</strong> Order: 2-3-1 (you, he and I) for good things; 1-2-3 when admitting fault."
+  },
+  "52": {
+   "q": "The reason why the convoy was late <u>is</u> because the bridge had collapsed.",
+   "options": [
+    "is due to",
+    "is that",
+    "is why",
+    "No improvement"
+   ],
+   "ans": 1,
+   "section": 3,
+   "exp": "<strong>Answer: (b) is that.</strong> Concept: The reason … is that, not because The reason already means ‘why’, so it is completed by that, not because.<br><strong>Option-wise analysis:</strong> (a) is due to — Incorrect. is due to needs a noun, not a clause. (b) ✓is that — Correct. (c) is why — Incorrect. is why repeats the idea of reason. (d) No improvement — Incorrect. The underlined part contains an error, so it needs improvement.<br><strong>Rule, usage &amp; examples:</strong> The reason (why) he failed is that …"
+  },
+  "53": {
+   "q": "After three days without food, the lost climber was <u>too weak that</u> he could not stand.",
+   "options": [
+    "very weak that",
+    "too weak to that",
+    "so weak that",
+    "No improvement"
+   ],
+   "ans": 2,
+   "section": 3,
+   "exp": "<strong>Answer: (c) so weak that.</strong> Concept: So … that, not too … that A result clause with that needs so: so weak that he could not stand.<br><strong>Option-wise analysis:</strong> (a) very weak that — Incorrect. very weak that is wrong. (b) too weak to that — Incorrect. too weak to needs an infinitive, not a that-clause. (c) ✓so weak that — Correct. (d) No improvement — Incorrect. The underlined part contains an error, so it needs improvement.<br><strong>Rule, usage &amp; examples:</strong> too … to + verb; so … that + clause."
+  },
+  "54": {
+   "q": "On reaching the camp, <u>the rain began to</u> fall heavily.",
+   "options": [
+    "the rain was falling heavily",
+    "we found that it had begun to rain heavily",
+    "it began to rain heavily",
+    "No improvement"
+   ],
+   "ans": 1,
+   "section": 3,
+   "exp": "<strong>Answer: (b) we found that it had begun to rain heavily.</strong> Concept: Dangling participle On reaching the camp must refer to the subject of the main clause. The rain did not reach the camp; we did.<br><strong>Option-wise analysis:</strong> (a) the rain was falling heavily — Incorrect. The rain still seems to reach the camp. (b) ✓we found that it had begun to rain heavily — Correct. (c) it began to rain heavily — Incorrect. it began still has no person to reach the camp. (d) No improvement — Incorrect. The underlined part contains an error, so it needs improvement.<br><strong>Rule, usage &amp; examples:</strong> An opening participle phrase attaches to the subject that follows it."
+  },
+  "55": {
+   "q": "The young sentry was <u>afraid from</u> the strange sounds in the jungle.",
+   "options": [
+    "afraid with",
+    "afraid by",
+    "afraid of",
+    "No improvement"
+   ],
+   "ans": 2,
+   "section": 3,
+   "exp": "<strong>Answer: (c) afraid of.</strong> Concept: Afraid of Afraid takes of.<br><strong>Option-wise analysis:</strong> (a) afraid with — Incorrect. afraid with is wrong. (b) afraid by — Incorrect. afraid by is wrong. (c) ✓afraid of — Correct. (d) No improvement — Incorrect. The underlined part contains an error, so it needs improvement.<br><strong>Rule, usage &amp; examples:</strong> afraid of, frightened of, scared of."
+  },
+  "56": {
+   "q": "<u>Had I known</u> about the ambush, I would have warned the convoy.",
+   "options": [
+    "If I knew",
+    "Had I knew",
+    "If I would have known",
+    "No improvement"
+   ],
+   "ans": 3,
+   "section": 3,
+   "exp": "<strong>Answer: (d) No improvement.</strong> Concept: Inverted third conditional (no improvement) Had I known is the inverted form of If I had known, correctly paired with would have warned. The sentence is correct.<br><strong>Option-wise analysis:</strong> (a) If I knew — Incorrect. If I knew is the wrong tense for the past. (b) Had I knew — Incorrect. Had I knew uses the wrong verb form. (c) If I would have known — Incorrect. would have is not used in the if-clause. (d) ✓No improvement — Correct. The sentence needs no improvement.<br><strong>Rule, usage &amp; examples:</strong> If I had known = Had I known."
+  },
+  "57": {
+   "q": "The old woman gave the jawan <u>a ten rupees note</u> as a blessing.",
+   "options": [
+    "a ten-rupee note",
+    "a ten-rupees note",
+    "a ten rupee’s note",
+    "No improvement"
+   ],
+   "ans": 0,
+   "section": 3,
+   "exp": "<strong>Answer: (a) a ten-rupee note.</strong> Concept: Compound adjective with a number: no plural When a number and noun form an adjective before a noun, the noun stays singular and takes a hyphen: a ten-rupee note.<br><strong>Option-wise analysis:</strong> (a) ✓a ten-rupee note — Correct. (b) a ten-rupees note — Incorrect. ten-rupees note keeps the plural. (c) a ten rupee’s note — Incorrect. ten rupee’s note uses a wrong possessive. (d) No improvement — Incorrect. The underlined part contains an error, so it needs improvement.<br><strong>Rule, usage &amp; examples:</strong> a five-year plan, a two-hour march, a ten-rupee note."
+  },
+  "58": {
+   "q": "The plan seemed ________ on paper, but in practice it proved ________.",
+   "options": [
+    "weak … successful",
+    "sound … effective",
+    "weak … useless",
+    "sound … unworkable"
+   ],
+   "ans": 3,
+   "section": 3,
+   "exp": "<strong>Answer: (d) sound … unworkable.</strong> Concept: Double blank: contrast between paper and practice seemed … on paper, but in practice needs a contrast: sound … unworkable.<br><strong>Option-wise analysis:</strong> (a) weak … successful — Incorrect. weak … successful reverses the contrast the sentence sets up with seemed. (b) sound … effective — Incorrect. sound … effective gives no contrast. (c) weak … useless — Incorrect. weak … useless gives no contrast. (d) ✓sound … unworkable — Correct.<br><strong>Rule, usage &amp; examples:</strong> seemed usually prepares for a reversal."
+  },
+  "59": {
+   "q": "The wounded soldier bore the pain of the long journey with great ________, never once complaining.",
+   "options": [
+    "stupor",
+    "stubbornness",
+    "stamina",
+    "stoicism"
+   ],
+   "ans": 3,
+   "section": 3,
+   "exp": "<strong>Answer: (d) stoicism.</strong> Concept: Vocabulary from context: stoicism Bearing pain without complaint is stoicism.<br><strong>Option-wise analysis:</strong> (a) stupor — Incorrect. Stupor is a dazed state. (b) stubbornness — Incorrect. Stubbornness is refusal to change one’s mind. (c) stamina — Incorrect. Stamina is physical endurance, not the silent bearing of pain. (d) ✓stoicism — Correct.<br><strong>Rule, usage &amp; examples:</strong> Adjective: stoic, stoical."
+  },
+  "60": {
+   "q": "He ________ at the depot for an hour when the bus finally arrived.",
+   "options": [
+    "has been waiting",
+    "was waiting",
+    "had been waiting",
+    "waited"
+   ],
+   "ans": 2,
+   "section": 3,
+   "exp": "<strong>Answer: (c) had been waiting.</strong> Concept: Past perfect continuous for an hour when the bus finally arrived: an action continuing up to a past point needs the past perfect continuous.<br><strong>Option-wise analysis:</strong> (a) has been waiting — Incorrect. has been waiting is present. (b) was waiting — Incorrect. was waiting cannot take for an hour up to a past point. (c) ✓had been waiting — Correct. (d) waited — Incorrect. waited does not show duration up to the arrival.<br><strong>Rule, usage &amp; examples:</strong> had been + -ing: duration up to a past time."
+  }
+ },
+ "maths": [
+  {
+   "id": "1",
+   "q": "At a point \\(A\\), the angle of elevation of a tower is such that its tangent is \\(\\frac{5}{12}\\). On walking 120 m nearer the tower, the tangent of the angle of elevation is \\(\\frac{3}{4}\\). The height of the tower is",
+   "options": [
+    "225 m",
+    "200 m",
+    "230 m",
+    "None of the above"
+   ],
+   "ans": "3",
+   "key": "d"
+  },
+  {
+   "id": "2",
+   "q": "An observer on the top of a cliff 200 m above the sea level observes the angles of depression of two ships on opposite sides of the cliff to be \\(45^\\circ\\) and \\(30^\\circ\\). If the line joining the ships passes through the base of the cliff, the distance between the ships is",
+   "options": [
+    "\\(100(\\sqrt{3}+1)\\) m",
+    "\\(200(\\sqrt{3}+1)\\) m",
+    "\\(150(\\sqrt{3}+1)\\) m",
+    "None of the above"
+   ],
+   "ans": "1",
+   "key": "b"
+  },
+  {
+   "id": "3",
+   "q": "The angle of elevation of the top of an incomplete vertical pillar at a horizontal distance of 100 m from its base is \\(45^\\circ\\). If the angle of elevation of the top of the complete pillar at the same point is to be \\(60^\\circ\\), then the height of the incomplete pillar is to be increased by",
+   "options": [
+    "\\(50\\sqrt{2}\\) m",
+    "100 m",
+    "\\(100(\\sqrt{3}-1)\\) m",
+    "\\(100(\\sqrt{3}+1)\\) m"
+   ],
+   "ans": "2",
+   "key": "c"
+  },
+  {
+   "id": "4",
+   "q": "A tree is broken by wind. Its upper part touches the ground at a point 10 m from the foot of the tree and makes an angle of \\(45^\\circ\\) with the ground. The entire length of the tree is",
+   "options": [
+    "15 m",
+    "20 m",
+    "\\(10(1+\\sqrt{2})\\) m",
+    "\\(10\\left(1+\\frac{\\sqrt{3}}{2}\\right)\\) m"
+   ],
+   "ans": "2",
+   "key": "c"
+  },
+  {
+   "id": "5",
+   "q": "The angle of elevation of the top of a tower from the top and bottom of a building of height \\(a\\) are \\(30^\\circ\\) and \\(45^\\circ\\) respectively. If the tower and the building stand at the same level, the height of the tower is",
+   "options": [
+    "\\(\\frac{a(3+\\sqrt{3})}{2}\\)",
+    "\\(a(3+\\sqrt{3})\\)",
+    "\\(a\\sqrt{3}\\)",
+    "\\(a(\\sqrt{3}-1)\\)"
+   ],
+   "ans": "0",
+   "key": "a"
+  },
+  {
+   "id": "6",
+   "q": "From the top of a light house 60 m high with its base at sea level, the angle of depression of a boat is \\(15^\\circ\\). The distance of the boat from the light house is",
+   "options": [
+    "\\(30\\left(\\frac{\\sqrt{3}+1}{\\sqrt{3}-1}\\right)\\) m",
+    "\\(30\\left(\\frac{\\sqrt{3}-1}{\\sqrt{3}+1}\\right)\\) m",
+    "\\(60\\left(\\frac{\\sqrt{3}+1}{\\sqrt{3}-1}\\right)\\) m",
+    "\\(60\\left(\\frac{\\sqrt{3}-1}{\\sqrt{3}+1}\\right)\\) m"
+   ],
+   "ans": "2",
+   "key": "c"
+  },
+  {
+   "id": "7",
+   "q": "A tower subtends an angle of \\(30^\\circ\\) at a point at distance \\(d\\) from the foot of the tower, on the same level. At a second point, \\(h\\) vertically above the first, the angle of depression of the foot of the tower is \\(60^\\circ\\). The height of the tower is",
+   "options": [
+    "\\(\\frac{h}{3}\\)",
+    "\\(\\frac{h}{3d}\\)",
+    "\\(3h\\)",
+    "\\(\\frac{3h}{d}\\)"
+   ],
+   "ans": "0",
+   "key": "a"
+  },
+  {
+   "id": "8",
+   "q": "The horizontal distance between two towers is 60 m. The angle of elevation of the top of the taller tower as seen from the top of the shorter one is \\(30^\\circ\\). If the height of the taller tower is 150 m, the height of the shorter one is",
+   "options": [
+    "\\((150-20\\sqrt{3})\\) m",
+    "200 m",
+    "216 m",
+    "None of these"
+   ],
+   "ans": "0",
+   "key": "a"
+  },
+  {
+   "id": "9",
+   "q": "An aeroplane flying at a height of 300 m above the ground passes vertically above another plane at an instant when the angles of elevation of the two planes from the same point on the ground are \\(60^\\circ\\) and \\(45^\\circ\\) respectively. Then the height of the lower plane from the ground (in metre) is",
+   "options": [
+    "\\(100\\sqrt{3}\\)",
+    "\\(\\frac{100}{\\sqrt{3}}\\)",
+    "50",
+    "\\(150(\\sqrt{3}+1)\\)"
+   ],
+   "ans": "0",
+   "key": "a"
+  },
+  {
+   "id": "10",
+   "q": "A person walking along a straight road observes that at two points 1000 m apart, the angles of elevation of a vertical tower in front of him are \\(\\frac{\\pi}{6}\\) and \\(\\frac{5\\pi}{12}\\). The height of the tower is",
+   "options": [
+    "\\(250(\\sqrt{3}+1)\\) m",
+    "\\(250(\\sqrt{3}-1)\\) m",
+    "\\(250(\\sqrt{2}+1)\\) m",
+    "\\(250(\\sqrt{2}-1)\\) m"
+   ],
+   "ans": "0",
+   "key": "a"
+  },
+  {
+   "id": "11",
+   "q": "A chimney 20 m high, standing vertically on the top of a building, subtends an angle \\(\\tan^{-1}\\left(\\frac{1}{6}\\right)\\) at a point at a distance of 70 m from the foot of the building. The height of the building is",
+   "options": [
+    "25 m",
+    "90 m",
+    "50 m",
+    "30 m"
+   ],
+   "ans": "2",
+   "key": "c"
+  },
+  {
+   "id": "12",
+   "q": "A tower of height \\(b\\) subtends an angle at a point \\(O\\) on the level of the foot of the tower and at a distance \\(a\\) from the foot of the tower. If a pole mounted on the tower also subtends an equal angle at \\(O\\), then the height of the pole is",
+   "options": [
+    "\\(b\\left(\\frac{a^2-b^2}{a^2+b^2}\\right)\\)",
+    "\\(b\\left(\\frac{a^2+b^2}{a^2-b^2}\\right)\\)",
+    "\\(a\\left(\\frac{a^2-b^2}{a^2+b^2}\\right)\\)",
+    "\\(a\\left(\\frac{a^2+b^2}{a^2-b^2}\\right)\\)"
+   ],
+   "ans": "1",
+   "key": "b"
+  },
+  {
+   "id": "13",
+   "q": "\\(AB\\) is a vertical pole and \\(C\\) is its middle point. The end \\(A\\) is on the level ground and \\(P\\) is any point on the level ground other than \\(A\\). The portion \\(CB\\) subtends an angle \\(\\beta\\) at \\(P\\). If \\(AP:AB=2:1\\), then \\(\\beta\\) is equal to",
+   "options": [
+    "\\(\\tan^{-1}\\frac{4}{9}\\)",
+    "\\(\\tan^{-1}\\frac{1}{9}\\)",
+    "\\(\\tan^{-1}\\frac{5}{9}\\)",
+    "\\(\\tan^{-1}\\frac{2}{9}\\)"
+   ],
+   "ans": "3",
+   "key": "d"
+  },
+  {
+   "id": "14",
+   "q": "Each side of an equilateral triangle subtends an angle of \\(\\frac{\\pi}{3}\\) at the top of a tower of height \\(h\\) located at the centre of the triangle. If \\(a\\) is the length of the side of the triangle, then",
+   "options": [
+    "\\(3a^2=h^2\\)",
+    "\\(2a^2=3h^2\\)",
+    "\\(2a^2=h^2\\)",
+    "None of these"
+   ],
+   "ans": "1",
+   "key": "b"
+  },
+  {
+   "id": "15",
+   "q": "A house of height 100 m subtends a right angle at the window of an opposite house. If the height of the window is 64 m, then the distance between the two houses is",
+   "options": [
+    "48 m",
+    "36 m",
+    "54 m",
+    "72 m"
+   ],
+   "ans": "0",
+   "key": "a"
+  },
+  {
+   "id": "16",
+   "q": "The angle of elevation of a cloud from a point \\(h\\) m above a lake is \\(\\theta_1\\) and the angle of depression of its reflection is \\(\\theta_2\\). Then the height of the cloud above the lake is",
+   "options": [
+    "\\(h\\frac{\\tan(\\theta_1+\\theta_2)}{\\tan(\\theta_2-\\theta_1)}\\)",
+    "\\(h\\frac{\\cos(\\theta_1+\\theta_2)}{\\cos(\\theta_1-\\theta_2)}\\)",
+    "\\(h\\frac{\\sin(\\theta_1+\\theta_2)}{\\sin(\\theta_2-\\theta_1)}\\)",
+    "\\(h\\frac{\\cot(\\theta_1+\\theta_2)}{\\cot(\\theta_1-\\theta_2)}\\)"
+   ],
+   "ans": "2",
+   "key": "c"
+  },
+  {
+   "id": "17",
+   "q": "The angle of elevation of a tower from a point \\(A\\) due South of it is \\(x\\) and from a point \\(B\\) due East of \\(A\\) is \\(y\\). If \\(AB=l\\), then the height \\(h\\) of the tower is",
+   "options": [
+    "\\(\\frac{l}{\\sqrt{\\cot^2y-\\cot^2x}}\\)",
+    "\\(\\frac{l}{\\sqrt{\\tan^2y-\\tan^2x}}\\)",
+    "\\(\\frac{2l}{\\sqrt{\\cot^2y-\\cot^2x}}\\)",
+    "None of these"
+   ],
+   "ans": "0",
+   "key": "a"
+  },
+  {
+   "id": "18",
+   "q": "A pole stands vertically at the centre of a square. When \\(\\alpha\\) is the elevation of the Sun, its shadow just reaches the side of the square and is at distances \\(x\\) and \\(y\\) from the ends of that side. The height of the pole is",
+   "options": [
+    "\\(\\sqrt{\\frac{x^2+y^2}{2}}\\tan\\alpha\\)",
+    "\\(\\sqrt{\\frac{x^2+y^2}{2}}\\cot\\alpha\\)",
+    "\\(\\sqrt{\\frac{x^2-y^2}{2}}\\tan\\alpha\\)",
+    "None of these"
+   ],
+   "ans": "0",
+   "key": "a"
+  },
+  {
+   "id": "19",
+   "q": "A flagstaff standing vertically at the vertex \\(A\\) of an isosceles \\(\\triangle ABC\\) (\\(AB=AC\\)) subtends an angle \\(\\frac{\\pi}{3}\\) at the mid-point of the base \\(BC\\) and an angle \\(\\frac{\\pi}{6}\\) at the vertex \\(B\\). If \\(BC=a\\), then the height of the flagstaff is",
+   "options": [
+    "\\(\\frac{a}{2}\\sqrt{\\frac{3}{2}}\\)",
+    "\\(\\frac{a}{3}\\sqrt{\\frac{3}{2}}\\)",
+    "\\(a\\sqrt{\\frac{3}{2}}\\)",
+    "\\(\\frac{a}{4}\\sqrt{\\frac{3}{2}}\\)"
+   ],
+   "ans": "3",
+   "key": "d"
+  },
+  {
+   "id": "20",
+   "q": "The angles of elevation of the top of a vertical tower \\(PQ\\) (\\(Q\\) being its foot) from two points \\(A\\) and \\(B\\) on the horizontal ground are \\(\\theta_A\\) and \\(\\theta_B\\). If \\(Q\\), \\(A\\), \\(B\\) are collinear, \\(QA=4\\) m, \\(QB=9\\) m and \\(\\theta_A\\), \\(\\theta_B\\) are complementary angles, then the height of the tower is",
+   "options": [
+    "3 m",
+    "6 m",
+    "4 m",
+    "16 m"
+   ],
+   "ans": "1",
+   "key": "b"
+  }
+ ],
+ "english_structure": [
+  {
+   "type": "section",
+   "before": 1,
+   "title": "SECTION A: VOCABULARY AND WORD USAGE (ITEMS 1–25)"
+  },
+  {
+   "type": "directions",
+   "before": 1,
+   "items": "Items 1–5",
+   "text": "Each of the following items contains a sentence with a word underlined. Select the option that is nearest in meaning to the underlined word as used in the sentence."
+  },
+  {
+   "type": "directions",
+   "before": 6,
+   "items": "Items 6–9",
+   "text": "Each of the following items contains a sentence with a word underlined. Select the option that is most nearly opposite in meaning to the underlined word as used in the sentence."
+  },
+  {
+   "type": "directions",
+   "before": 10,
+   "items": "Items 10–13",
+   "text": "Select the word that can best replace the given expression."
+  },
+  {
+   "type": "directions",
+   "before": 14,
+   "items": "Items 14–16",
+   "text": "Each of the following items contains a pair of words related in a certain way. Select the option that completes the second pair in the same way."
+  },
+  {
+   "type": "directions",
+   "before": 17,
+   "items": "Items 17–20",
+   "text": "Each of the following sentences has a blank. Select the word that fits the blank most appropriately."
+  },
+  {
+   "type": "directions",
+   "before": 21,
+   "items": "Items 21–23",
+   "text": "Read each item carefully and answer as directed."
+  },
+  {
+   "type": "directions",
+   "before": 24,
+   "items": "Items 24–25",
+   "text": "Each of the following sentences contains an expression of foreign origin, underlined. Select the option that gives its meaning as used in the sentence."
+  },
+  {
+   "type": "section",
+   "before": 26,
+   "title": "SECTION B: GRAMMAR AND ERROR DETECTION (ITEMS 26–50)"
+  },
+  {
+   "type": "directions",
+   "before": 26,
+   "items": "Items 26–40",
+   "text": "Each item in this group has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part. If there is no error, your response should be (d)."
+  },
+  {
+   "type": "directions",
+   "before": 41,
+   "items": "Items 41–44",
+   "text": "Consider the sentences given in each item and answer as directed."
+  },
+  {
+   "type": "directions",
+   "before": 45,
+   "items": "Items 45–50",
+   "text": "Select the option that answers each item correctly."
+  },
+  {
+   "type": "section",
+   "before": 51,
+   "title": "SECTION C: SENTENCE IMPROVEMENT AND COMPLETION (ITEMS 51–60)"
+  },
+  {
+   "type": "directions",
+   "before": 51,
+   "items": "Items 51–57",
+   "text": "Each of the following sentences has a part underlined. Below each sentence are three possible substitutes for the underlined part. If one of them is better than the underlined part, mark it as your response. If none of the substitutes improves the sentence, your response should be (d)."
+  },
+  {
+   "type": "directions",
+   "before": 58,
+   "items": "Items 58–60",
+   "text": "Each of the following sentences has one or more blanks. Select the option that completes the sentence most appropriately."
+  }
+ ],
+ "section_titles": {
+  "1": "SECTION A: VOCABULARY AND WORD USAGE",
+  "2": "SECTION B: GRAMMAR AND ERROR DETECTION",
+  "3": "SECTION C: SENTENCE IMPROVEMENT AND COMPLETION"
+ },
+ "booklet_phrase": "the first 60 items (Questions 1–60) across Sections A to C",
+ "subtitle_prefix": "NDA Examination"
+}
