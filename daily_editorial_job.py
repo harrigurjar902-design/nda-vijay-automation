@@ -38,6 +38,11 @@ def _paren(s, start):
     return None, None
 
 def wrap_words(data):
+    def _nt(s):
+        s = re.sub(r"[^a-z0-9&' ]", " ", (s or "").lower())
+        s = re.sub(r"\s+", " ", s).strip()
+        return s[4:] if s.startswith("the ") else s
+    title_norm = _nt(data.get("title", ""))
     paras = data["paras"]
     # page-break par toote paragraphs jodo (continuation Devanagari/lowercase se shuru hota hai)
     merged = []
@@ -47,9 +52,14 @@ def wrap_words(data):
         else:
             merged.append(p)
     paras = merged
+    if title_norm:
+        paras = [p for p in paras if _nt(p) != title_norm]
     kept = []
     for v in data["vocab"]:
         w = v["word"]
+        if title_norm and _nt(w) == title_norm:
+            print(f"  title wali entry skip (vocab nahi hai): {w}")
+            continue
         pat = re.compile(r"\b" + r"\s+".join(re.escape(p) for p in w.split()) + r"\b", re.I)
         entry = None
         for i, p in enumerate(paras):
