@@ -93,7 +93,7 @@ def already_posted(marker: str) -> bool:
     api_hash = os.environ.get("TG_API_HASH", "").strip()
     chan = "NDA_VijayAbhiyan"  # hardcoded username: numeric CHANNEL_ID resolve fail hota hai (dedupe bypass bug)
     if not (sess and api_id and api_hash):
-        return False
+        return True  # fail-closed: bina check post nahi (double-post rokna priority)
     try:
         import asyncio
         from telethon import TelegramClient
@@ -104,7 +104,7 @@ def already_posted(marker: str) -> bool:
             await client.connect()
             try:
                 if not await client.is_user_authorized():
-                    return False
+                    return True  # fail-closed
                 entity = await client.get_input_entity(chan)
                 found = False
                 async for m in client.iter_messages(entity, limit=40):
@@ -116,8 +116,8 @@ def already_posted(marker: str) -> bool:
                 await client.disconnect()
         return bool(asyncio.run(_check()))
     except Exception as e:
-        print(f"WARN: dedupe check fail ({e}), bina check aage badhta hoon", flush=True)
-        return False
+        print(f"WARN: dedupe check fail ({e}) — double-post rokne ke liye SKIP karta hoon", flush=True)
+        return True
 
 
 def main():
