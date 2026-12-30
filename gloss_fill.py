@@ -43,11 +43,33 @@ def hindi_gloss(text):
         print(f"  [HI fail] {text[:30]}: {e}")
     return ""
 
+def needs_repair(v):
+    """Juda hua (spaceless) ya bigda Hindi -> English gloss se dobara translate karna hai."""
+    h = (v.get("hindi") or "").strip()
+    e = (v.get("english") or "").strip()
+    if not h or h == "TODO":
+        return False
+    if not re.search(r"[\u0900-\u097F]", h):
+        return True
+    if re.search(r"I{3,}|\u25a0", h):
+        return True
+    compact = h.replace(" ", "")
+    if len(compact) >= 12 and " " not in h and not any(c in h for c in "/-,"):
+        if len(e.split()) >= 3:
+            return True
+    return False
+
+
 if __name__ == "__main__":
     path = sys.argv[1] if len(sys.argv) > 1 else "editorial_data.json"
     data = json.load(open(path, encoding="utf-8"))
     for v in data["vocab"]:
         w = v["word"]
+        if needs_repair(v):
+            nh = hindi_gloss(v.get("english", ""))
+            if nh and re.search(r"[\u0900-\u097F]", nh):
+                print(f"{w}: HI-REPAIR '{v.get('hindi','')[:40]}' -> '{nh[:60]}'")
+                v["hindi"] = nh
         if not v.get("english"):
             v["english"] = english_gloss(w) or f"Meaning of '{w}' (manual check needed)"
             print(f"{w}: EN -> {v['english'][:70]}")
