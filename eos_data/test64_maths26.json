@@ -1,0 +1,1088 @@
+{
+ "english_test": 64,
+ "maths_test": 26,
+ "maths_day": 26,
+ "maths_chapter": "Three Dimensional Geometry (Part 1)",
+ "maths_chapter_short": "Three Dimensional Geometry (Part 1)",
+ "range_label": "Questions 61–120",
+ "sections_covered": "Sections C (61–65), D (66–80), E (81–95), F (96–105), G (106–115), H (116–120)",
+ "sections_phrase": "Sections C to H",
+ "english": {
+  "61": {
+   "q": "The cadet was ashamed ___ his conduct, sorry ___ the trouble he had caused and determined ___ reform.",
+   "options": [
+    "of … of … to",
+    "for … for … to",
+    "of … for … to",
+    "of … for … for"
+   ],
+   "ans": 2,
+   "section": 1,
+   "exp": "<strong>Answer: (c) of … for … to.</strong> Concept: Multiple blanks: ashamed of, sorry for, determined to ashamed of, sorry for, determined to + verb.<br><strong>Option-wise analysis:</strong> (a) of … of … to — Incorrect. sorry of is wrong. (b) for … for … to — Incorrect. ashamed for is wrong. (c) ✓of … for … to — Correct. (d) of … for … for — Incorrect. determined for is wrong.<br><strong>Rule, usage &amp; examples:</strong> sorry for (something done); sorry about (a situation)."
+  },
+  "62": {
+   "q": "He is the only one of the cadets ________ passed every test this term.",
+   "options": [
+    "who have",
+    "who has",
+    "which has",
+    "whom has"
+   ],
+   "ans": 1,
+   "section": 1,
+   "exp": "<strong>Answer: (b) who has.</strong> Concept: The only one of … who + singular verb After the only one of the cadets, the relative clause refers to one, so the verb is singular: who has.<br><strong>Option-wise analysis:</strong> (a) who have — Incorrect. who have wrongly agrees with cadets. (b) ✓who has — Correct. (c) which has — Incorrect. which is for things. (d) whom has — Incorrect. whom cannot be a subject.<br><strong>Rule, usage &amp; examples:</strong> Compare: one of the cadets who have (plural) versus the only one … who has (singular)."
+  },
+  "63": {
+   "q": "“You ________ been killed! Why did you jump from the moving truck?”",
+   "options": [
+    "would have",
+    "should have",
+    "must have",
+    "might have"
+   ],
+   "ans": 3,
+   "section": 1,
+   "exp": "<strong>Answer: (d) might have.</strong> Concept: Might have: a danger that did not happen The speaker means it was possible he would be killed, though he was not: might have been killed.<br><strong>Option-wise analysis:</strong> (a) would have — Incorrect. would have been killed needs a condition. (b) should have — Incorrect. should have been killed means it was right that he died. (c) must have — Incorrect. must have been killed is a deduction that he died. (d) ✓might have — Correct.<br><strong>Rule, usage &amp; examples:</strong> might / could have + past participle = past possibility that did not happen."
+  },
+  "64": {
+   "q": "The enemy had more men; ________, we held the better positions, ________ we held our ground.",
+   "options": [
+    "however … so",
+    "moreover … so",
+    "however … although",
+    "therefore … because"
+   ],
+   "ans": 0,
+   "section": 1,
+   "exp": "<strong>Answer: (a) however … so.</strong> Concept: Double blank: contrast, then result More men for the enemy is set against better positions for us: however. Holding our ground is the result: so.<br><strong>Option-wise analysis:</strong> (a) ✓however … so — Correct. (b) moreover … so — Incorrect. moreover adds to the enemy’s advantage instead of contrasting. (c) however … although — Incorrect. although makes holding ground a concession. (d) therefore … because — Incorrect. therefore … because reverses both links.<br><strong>Rule, usage &amp; examples:</strong> Read each blank against the clause on both sides of it."
+  },
+  "65": {
+   "q": "The cadet was ________ in drill, ________ in his studies and ________ in games, so he was made cadet captain.",
+   "options": [
+    "smart … sound … lazy",
+    "sloppy … sound … keen",
+    "smart … weak … keen",
+    "smart … sound … keen"
+   ],
+   "ans": 3,
+   "section": 1,
+   "exp": "<strong>Answer: (d) smart … sound … keen.</strong> Concept: Triple blank: all positive before a positive result Being made cadet captain needs all three blanks to be favourable.<br><strong>Option-wise analysis:</strong> (a) smart … sound … lazy — Incorrect. lazy in games would not win the post. (b) sloppy … sound … keen — Incorrect. sloppy drill would not win the post. (c) smart … weak … keen — Incorrect. weak studies would not win the post. (d) ✓smart … sound … keen — Correct.<br><strong>Rule, usage &amp; examples:</strong> The result clause sets the direction of every blank. SECTION D · CORRELATIVE CONSTRUCTIONS AND SENTENCE RELATIONSHIPS"
+  },
+  "66": {
+   "q": "Select the correct version.",
+   "options": [
+    "It was not the cold but also the hunger that broke the garrison.",
+    "It was not the cold but the hunger that broke the garrison.",
+    "It was not the cold but because they were hungry that broke the garrison.",
+    "It was not the cold nor the hunger that broke the garrison."
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) It was not the cold but the hunger that broke the garrison.</strong> Concept: Not … but (correction) not X but Y corrects a belief. The two parts must be parallel: not the cold but the hunger.<br><strong>Option-wise analysis:</strong> (a) It was not the cold but also the hunger that broke the garrison. — Incorrect. not … but also mixes two forms. (b) ✓It was not the cold but the hunger that broke the garrison. — Correct. (c) It was not the cold but because they were hungry that broke the garrison. — Incorrect. The halves are not parallel. (d) It was not the cold nor the hunger that broke the garrison. — Incorrect. not … nor is the wrong pair.<br><strong>Rule, usage &amp; examples:</strong> It was not he but his brother who came."
+  },
+  "67": {
+   "q": "Select the correct version.",
+   "options": [
+    "The women pilots proved every bit as brave than the men.",
+    "The women pilots proved every bit so brave as the men.",
+    "The women pilots proved every bit as brave as the men.",
+    "The women pilots proved every bits as brave as the men."
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) The women pilots proved every bit as brave as the men.</strong> Concept: Every bit as … as Every bit as brave as means ‘just as brave as’.<br><strong>Option-wise analysis:</strong> (a) The women pilots proved every bit as brave than the men. — Incorrect. every bit as brave than mixes forms. (b) The women pilots proved every bit so brave as the men. — Incorrect. every bit so brave as is wrong. (c) ✓The women pilots proved every bit as brave as the men. — Correct. (d) The women pilots proved every bits as brave as the men. — Incorrect. every bits is wrong.<br><strong>Rule, usage &amp; examples:</strong> She is every bit as capable as her brother."
+  },
+  "68": {
+   "q": "Select the correct version.",
+   "options": [
+    "Given of the radio was dead, the patrol did well to return.",
+    "Given as the radio was dead, the patrol did well to return.",
+    "Giving that the radio was dead, the patrol did well to return.",
+    "Given that the radio was dead, the patrol did well to return."
+   ],
+   "ans": 3,
+   "section": 2,
+   "exp": "<strong>Answer: (d) Given that the radio was dead, the patrol did well to return.</strong> Concept: Given that Given that means ‘considering that’ and introduces a full clause.<br><strong>Option-wise analysis:</strong> (a) Given of the radio was dead, the patrol did well to return. — Incorrect. Given of is wrong. (b) Given as the radio was dead, the patrol did well to return. — Incorrect. Given as is wrong. (c) Giving that the radio was dead, the patrol did well to return. — Incorrect. Giving that is wrong. (d) ✓Given that the radio was dead, the patrol did well to return. — Correct.<br><strong>Rule, usage &amp; examples:</strong> Given that he is new, he did well."
+  },
+  "69": {
+   "q": "Select the correct version.",
+   "options": [
+    "Only if the weather clears the helicopter will fly.",
+    "Only if the weather clears will the helicopter fly.",
+    "Only if will clear the weather the helicopter flies.",
+    "Only if the weather clears, then the helicopter will fly."
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) Only if the weather clears will the helicopter fly.</strong> Concept: Only if + inversion in the main clause Fronted Only if causes inversion in the main clause: will the helicopter fly.<br><strong>Option-wise analysis:</strong> (a) Only if the weather clears the helicopter will fly. — Incorrect. the helicopter will fly lacks inversion. (b) ✓Only if the weather clears will the helicopter fly. — Correct. (c) Only if will clear the weather the helicopter flies. — Incorrect. will clear the weather inverts the wrong clause. (d) Only if the weather clears, then the helicopter will fly. — Incorrect. Only if … then adds a needless word and lacks inversion.<br><strong>Rule, usage &amp; examples:</strong> Only if / Only when / Only after + clause + inverted main clause."
+  },
+  "70": {
+   "q": "Select the correct version.",
+   "options": [
+    "With his injured knee, he could not walk, much less run.",
+    "With his injured knee, he could not walk, much more run.",
+    "With his injured knee, he could not run, much less walk.",
+    "With his injured knee, he could not walk, much less to run."
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) With his injured knee, he could not walk, much less run.</strong> Concept: Much less after a negative much less (= and certainly not) follows a negative statement and introduces the stronger case.<br><strong>Option-wise analysis:</strong> (a) ✓With his injured knee, he could not walk, much less run. — Correct. (b) With his injured knee, he could not walk, much more run. — Incorrect. much more follows a positive statement. (c) With his injured knee, he could not run, much less walk. — Incorrect. The order of strength is reversed. (d) With his injured knee, he could not walk, much less to run. — Incorrect. much less to run breaks the parallel.<br><strong>Rule, usage &amp; examples:</strong> He can’t afford a bicycle, much less a car."
+  },
+  "71": {
+   "q": "Select the correct version.",
+   "options": [
+    "But for the surgeon was skilful, the jawan would have lost his leg.",
+    "But for the surgeon’s skill, the jawan will lose his leg.",
+    "But for the surgeon’s skill, the jawan would have lost his leg.",
+    "But if for the surgeon’s skill, the jawan would have lost his leg."
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) But for the surgeon’s skill, the jawan would have lost his leg.</strong> Concept: But for + noun (= if it had not been for) But for + noun means ‘if it had not been for’. A past result takes would have.<br><strong>Option-wise analysis:</strong> (a) But for the surgeon was skilful, the jawan would have lost his leg. — Incorrect. But for the doctor was skilful puts a clause after but for. (b) But for the surgeon’s skill, the jawan will lose his leg. — Incorrect. But for … will die mismatches the tenses. (c) ✓But for the surgeon’s skill, the jawan would have lost his leg. — Correct. (d) But if for the surgeon’s skill, the jawan would have lost his leg. — Incorrect. But if for is garbled.<br><strong>Rule, usage &amp; examples:</strong> But for your help, I would have failed."
+  },
+  "72": {
+   "q": "Select the correct version.",
+   "options": [
+    "The relief party moved quietly in order not to alert the enemy.",
+    "The relief party moved quietly in order to not alert the enemy.",
+    "The relief party moved quietly not in order to alert the enemy.",
+    "The relief party moved quietly in order that not alert the enemy."
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) The relief party moved quietly in order not to alert the enemy.</strong> Concept: In order not to The negative purpose infinitive is in order not to (or so as not to).<br><strong>Option-wise analysis:</strong> (a) ✓The relief party moved quietly in order not to alert the enemy. — Correct. (b) The relief party moved quietly in order to not alert the enemy. — Incorrect. in order to not splits the infinitive. (c) The relief party moved quietly not in order to alert the enemy. — Incorrect. not in order to changes the meaning. (d) The relief party moved quietly in order that not alert the enemy. — Incorrect. in order that not is garbled.<br><strong>Rule, usage &amp; examples:</strong> He crept in so as not to wake anyone."
+  },
+  "73": {
+   "q": "Select the correct version.",
+   "options": [
+    "It is the officers whom are responsible for the men’s welfare.",
+    "It is the officers who is responsible for the men’s welfare.",
+    "It is the officers which are responsible for the men’s welfare.",
+    "It is the officers who are responsible for the men’s welfare."
+   ],
+   "ans": 3,
+   "section": 2,
+   "exp": "<strong>Answer: (d) It is the officers who are responsible for the men’s welfare.</strong> Concept: Cleft It is … who: agreement with the focus In It is the officers who …, the verb in the who-clause agrees with officers: are.<br><strong>Option-wise analysis:</strong> (a) It is the officers whom are responsible for the men’s welfare. — Incorrect. whom are uses the object form. (b) It is the officers who is responsible for the men’s welfare. — Incorrect. who is wrongly agrees with It. (c) It is the officers which are responsible for the men’s welfare. — Incorrect. which are uses which for people. (d) ✓It is the officers who are responsible for the men’s welfare. — Correct.<br><strong>Rule, usage &amp; examples:</strong> It is you who are wrong."
+  },
+  "74": {
+   "q": "Select the correct version.",
+   "options": [
+    "In the event that the radio will fail, fire a red flare.",
+    "In the event that the radio fails, fire a red flare.",
+    "In the event of the radio fails, fire a red flare.",
+    "At the event that the radio fails, fire a red flare."
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) In the event that the radio fails, fire a red flare.</strong> Concept: In the event that + present In the event that means ‘if’ and takes the present for a future possibility.<br><strong>Option-wise analysis:</strong> (a) In the event that the radio will fail, fire a red flare. — Incorrect. will fail in the condition is wrong. (b) ✓In the event that the radio fails, fire a red flare. — Correct. (c) In the event of the radio fails, fire a red flare. — Incorrect. In the event of needs a noun, not a clause. (d) At the event that the radio fails, fire a red flare. — Incorrect. At the event that is wrong.<br><strong>Rule, usage &amp; examples:</strong> in the event of fire (noun); in the event that a fire breaks out (clause)."
+  },
+  "75": {
+   "q": "Select the correct version.",
+   "options": [
+    "The old cook was so brave as any soldier in the army.",
+    "The old cook was as brave than any soldier in the army.",
+    "The old cook was as brave as any soldier in the army.",
+    "The old cook was as braver as any soldier in the army."
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) The old cook was as brave as any soldier in the army.</strong> Concept: As … as any as brave as any soldier in the army means at least as brave as every other.<br><strong>Option-wise analysis:</strong> (a) The old cook was so brave as any soldier in the army. — Incorrect. so brave as any is used only after a negative. (b) The old cook was as brave than any soldier in the army. — Incorrect. as brave than any mixes forms. (c) ✓The old cook was as brave as any soldier in the army. — Correct. (d) The old cook was as braver as any soldier in the army. — Incorrect. as braver as is wrong.<br><strong>Rule, usage &amp; examples:</strong> He is as good as any player in the team."
+  },
+  "76": {
+   "q": "The task given to the engineers was not an easy one. ________, it was the hardest the unit had ever faced.",
+   "options": [
+    "In fact",
+    "However",
+    "Otherwise",
+    "As a result"
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) In fact.</strong> Concept: Logical connective: in fact (going further) The second sentence does not just agree that the task was hard; it says it was the hardest ever. In fact introduces a stronger statement.<br><strong>Option-wise analysis:</strong> (a) ✓In fact — Correct. (b) However — Incorrect. However would contradict the first sentence. (c) Otherwise — Incorrect. Otherwise would give an alternative. (d) As a result — Incorrect. As a result would make it a consequence.<br><strong>Rule, usage &amp; examples:</strong> in fact strengthens or corrects what was just said."
+  },
+  "77": {
+   "q": "S1 : The hill fort has never been captured by any army. S2 : Its museum displays the flag that British troops raised over the fort after taking it in 1858.",
+   "options": [
+    "S2 contradicts S1, since it shows that the fort was destroyed.",
+    "S2 contradicts S1, since it shows that British troops captured the fort.",
+    "S2 qualifies S1, since only the British took it.",
+    "S2 confirms S1, since the flag is kept in the museum."
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) S2 contradicts S1, since it shows that British troops captured the fort.</strong> Concept: Contradiction (a record that rules out S1) S1 says the fort has never been captured. S2 says the museum displays the flag the British raised over it in 1858. If S2 is true, S1 is false.<br><strong>Option-wise analysis:</strong> (a) S2 contradicts S1, since it shows that the fort was destroyed. — Incorrect. The relationship is right but the reason is wrong: S2 does not say the fort was destroyed. (b) ✓S2 contradicts S1, since it shows that British troops captured the fort. — Correct. The relationship and the reason are both right. (c) S2 qualifies S1, since only the British took it. — Incorrect. S2 does more than limit S1. (d) S2 confirms S1, since the flag is kept in the museum. — Incorrect. A captured flag cannot support a claim that the fort was never taken.<br><strong>Rule, usage &amp; examples:</strong> A recorded capture contradicts a claim of ‘never captured’."
+  },
+  "78": {
+   "q": "S1 : In the mountains, troops often move before dawn, when the snow is frozen hard and avalanches are less likely. S2 : In the desert, troops move at night for a different reason: to escape the killing heat of the day.",
+   "options": [
+    "S2 contrasts with S1, since it gives a different reason for moving at night in a different setting.",
+    "S2 contrasts with S1, since it shows that hill troops move by day.",
+    "S2 contradicts S1, since troops cannot move at night in both places.",
+    "S2 qualifies S1, since only desert troops move at night."
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) S2 contrasts with S1, since it gives a different reason for moving at night in a different setting.</strong> Concept: Contrast (two ways of meeting the same danger) S1 gives the reason hill troops move before dawn. S2 gives a different reason for desert troops moving at night. Both can be true; S2 sets a different case beside S1.<br><strong>Option-wise analysis:</strong> (a) ✓S2 contrasts with S1, since it gives a different reason for moving at night in a different setting. — Correct.. The relationship and the reason are both right. (b) S2 contrasts with S1, since it shows that hill troops move by day. — Incorrect. The relationship is right but the reason is wrong: S2 does not say hill troops move by day. (c) S2 contradicts S1, since troops cannot move at night in both places. — Incorrect. S2 does not deny S1. (d) S2 qualifies S1, since only desert troops move at night. — Incorrect. S2 adds no condition to S1.<br><strong>Rule, usage &amp; examples:</strong> Two different subjects compared side by side: contrast, even if they share a feature."
+  },
+  "79": {
+   "q": "S1 : The new rifle is highly accurate at long range. S2 : In trials, it placed every round within a ten- centimetre circle at six hundred metres.",
+   "options": [
+    "S2 contradicts S1, since ten centimetres is not perfect accuracy.",
+    "S2 qualifies S1, since it was accurate only in trials.",
+    "S2 confirms S1, since a tight group at six hundred metres shows long-range accuracy.",
+    "S2 confirms S1, since it shows that the rifle is light to carry."
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) S2 confirms S1, since a tight group at six hundred metres shows long-range accuracy.</strong> Concept: Confirmation (a test result that supports S1) S1 says the new rifle is accurate at long range. S2 says that in trials it put every round within a small circle at 600 metres. S2 supports S1.<br><strong>Option-wise analysis:</strong> (a) S2 contradicts S1, since ten centimetres is not perfect accuracy. — Incorrect. S2 does not deny S1. (b) S2 qualifies S1, since it was accurate only in trials. — Incorrect. S2 adds no limit. (c) ✓S2 confirms S1, since a tight group at six hundred metres shows long-range accuracy. — Correct.. The relationship and the reason are both right. (d) S2 confirms S1, since it shows that the rifle is light to carry. — Incorrect. The relationship is right but the reason is wrong: S2 says nothing about the rifle being light.<br><strong>Rule, usage &amp; examples:</strong> A specific test result that matches a general claim confirms it."
+  },
+  "80": {
+   "q": "S1 : The army jeep can cross the river at the ford. S2 : It can do so, however, only when the water is below knee height.",
+   "options": [
+    "S2 contradicts S1, since the river is sometimes too deep.",
+    "S2 confirms S1, since the jeep sometimes crosses.",
+    "S2 qualifies S1, since it limits crossings to daylight hours.",
+    "S2 qualifies S1, since it makes the crossing depend on the depth of the water."
+   ],
+   "ans": 3,
+   "section": 2,
+   "exp": "<strong>Answer: (d) S2 qualifies S1, since it makes the crossing depend on the depth of the water.</strong> Concept: Qualification (a condition) S1 says the jeep can cross the river. S2 says this is possible only when the water is below knee height. S2 accepts S1 but adds a condition.<br><strong>Option-wise analysis:</strong> (a) S2 contradicts S1, since the river is sometimes too deep. — Incorrect. S2 does not deny that the jeep can cross. (b) S2 confirms S1, since the jeep sometimes crosses. — Incorrect. A condition does not simply support S1. (c) S2 qualifies S1, since it limits crossings to daylight hours. — Incorrect. The relationship is right but the reason is wrong: S2 does not limit crossings to daylight. (d) ✓S2 qualifies S1, since it makes the crossing depend on the depth of the water. — Correct. The relationship and the reason are both right.<br><strong>Rule, usage &amp; examples:</strong> only when marks a condition. SECTION E · ORDERING OF WORDS AND SENTENCES"
+  },
+  "81": {
+   "q": "Never before ________ in the mountains. P : faced Q : had R : the regiment S : such a determined enemy The correct sequence should be",
+   "options": [
+    "Q P R S",
+    "R Q P S",
+    "Q R P S",
+    "Q R S P"
+   ],
+   "ans": 2,
+   "section": 3,
+   "exp": "<strong>Answer: (c) Q R P S.</strong> Concept: Inversion after Never before Never before had the regiment faced such a determined enemy. had comes before the subject.<br><strong>Option-wise analysis:</strong> (a) Q P R S — Incorrect. had faced the regiment makes the regiment the object. (b) R Q P S — Incorrect. the regiment had lacks inversion. (c) ✓Q R P S — Correct. (d) Q R S P — Incorrect. such a determined enemy cannot come before the verb.<br><strong>Rule, usage &amp; examples:</strong> Never before / Never once + auxiliary + subject."
+  },
+  "82": {
+   "q": "Hardly ________ to help the wounded. P : fallen silent Q : rushed forward R : had the guns S : when the medics The correct sequence should be",
+   "options": [
+    "R P Q S",
+    "P R S Q",
+    "R S P Q",
+    "R P S Q"
+   ],
+   "ans": 3,
+   "section": 3,
+   "exp": "<strong>Answer: (d) R P S Q.</strong> Concept: Hardly had … when Hardly had the guns fallen silent when the medics rushed forward.<br><strong>Option-wise analysis:</strong> (a) R P Q S — Incorrect. rushed forward has no subject before it. (b) P R S Q — Incorrect. fallen silent had the guns puts the participle first. (c) R S P Q — Incorrect. when the medics cannot come before the first clause is complete. (d) ✓R P S Q — Correct.<br><strong>Rule, usage &amp; examples:</strong> Hardly + had + subject + past participle + when …"
+  },
+  "83": {
+   "q": "Such was ________ . P : that windows Q : the force of the blast R : shattered S : a kilometre away The correct sequence should be",
+   "options": [
+    "P Q R S",
+    "Q P R S",
+    "Q R P S",
+    "Q P S R"
+   ],
+   "ans": 1,
+   "section": 3,
+   "exp": "<strong>Answer: (b) Q P R S.</strong> Concept: Such was … that Such was the force of the blast that windows shattered a kilometre away.<br><strong>Option-wise analysis:</strong> (a) P Q R S — Incorrect. that windows cannot come before the subject the force of the blast. (b) ✓Q P R S — Correct. (c) Q R P S — Incorrect. shattered needs windows before it. (d) Q P S R — Incorrect. a kilometre away cannot come before the verb.<br><strong>Rule, usage &amp; examples:</strong> Such + be + subject + that …"
+  },
+  "84": {
+   "q": "Nowhere ________ , where the air itself is an enemy. P : is Q : in the world R : than on the glacier S : the fighting harder The correct sequence should be",
+   "options": [
+    "Q P R S",
+    "Q S P R",
+    "Q P S R",
+    "P Q S R"
+   ],
+   "ans": 2,
+   "section": 3,
+   "exp": "<strong>Answer: (c) Q P S R.</strong> Concept: Inversion after Nowhere Nowhere in the world is the fighting harder than on the glacier.<br><strong>Option-wise analysis:</strong> (a) Q P R S — Incorrect. than on the glacier must come after harder. (b) Q S P R — Incorrect. the fighting harder is lacks inversion. (c) ✓Q P S R — Correct. (d) P Q S R — Incorrect. is must follow in the world.<br><strong>Rule, usage &amp; examples:</strong> Nowhere + auxiliary + subject."
+  },
+  "85": {
+   "q": "What ________ of arms and explosives. P : was Q : in the cave R : the patrol found S : a hidden store The correct sequence should be",
+   "options": [
+    "R Q S P",
+    "Q R P S",
+    "R P Q S",
+    "R Q P S"
+   ],
+   "ans": 3,
+   "section": 3,
+   "exp": "<strong>Answer: (d) R Q P S.</strong> Concept: Pseudo-cleft: What … was What the patrol found in the cave was a hidden store of arms. The what-clause is complete before was.<br><strong>Option-wise analysis:</strong> (a) R Q S P — Incorrect. a hidden store needs was before it. (b) Q R P S — Incorrect. in the cave the patrol found breaks the clause. (c) R P Q S — Incorrect. was cannot come before the clause is complete. (d) ✓R Q P S — Correct.<br><strong>Rule, usage &amp; examples:</strong> What + subject + verb … + be + noun."
+  },
+  "86": {
+   "q": "P : He was the first Indian to hold the post, succeeding General Sir Francis Butcher. Q : In 1986, long after his retirement, he was made a field marshal. R : The day is therefore celebrated every year as Army Day. S : He and Sam Manekshaw remain the only two officers of the Indian Army to have held that rank. T : On 15 January 1949, General K. M. Cariappa took over as Commander-in-Chief of the Indian Army. The correct sequence should be",
+   "options": [
+    "T P R Q S",
+    "P T R Q S",
+    "T R P Q S",
+    "T P Q S R"
+   ],
+   "ans": 0,
+   "section": 3,
+   "exp": "<strong>Answer: (a) T P R Q S.</strong> Concept: Biographical narrative: appointment → significance → commemoration → later honour → rarity T gives the appointment. P (He was the first Indian) follows. R (The day is therefore) needs both. Q (In 1986, long after) moves on in time. S (that rank) refers to Q’s field marshal.<br><strong>Option-wise analysis:</strong> (a) ✓T P R Q S — Correct. (b) P T R Q S — Incorrect. P’s He needs T first. (c) T R P Q S — Incorrect. R’s therefore needs P’s reason. (d) T P Q S R — Incorrect. S’s that rank needs Q first.<br><strong>Rule, usage &amp; examples:</strong> Army Day is observed on 15 January."
+  },
+  "87": {
+   "q": "P : The battles of the past, they argue, were fought with weapons that no longer exist. Q : Fear, fatigue, surprise and plans going wrong are as real today as they were at Panipat. R : Many young officers think that reading military history is a waste of time. S : An officer who studies how others faced them is better prepared to face them himself. T : Yet the nature of war has changed far less than its weapons. The correct sequence should be",
+   "options": [
+    "P R T Q S",
+    "R P T Q S",
+    "R T P Q S",
+    "R P Q T S"
+   ],
+   "ans": 1,
+   "section": 3,
+   "exp": "<strong>Answer: (b) R P T Q S.</strong> Concept: Argument: claim → its reason → turn → evidence → conclusion R gives the claim. P (they argue) gives its reason. T (Yet) turns. Q lists what has not changed. S (them) refers to Q’s list.<br><strong>Option-wise analysis:</strong> (a) P R T Q S — Incorrect. P’s they needs R’s officers. (b) ✓R P T Q S — Correct. (c) R T P Q S — Incorrect. T’s Yet must answer P. (d) R P Q T S — Incorrect. S’s them needs Q’s list.<br><strong>Rule, usage &amp; examples:</strong> Pronouns (they, them) fix the order."
+  },
+  "88": {
+   "q": "S1 : On a voyage to Europe in 1921, C. V. Raman wondered why the sea looked so deeply blue. S6 : Raman won the Nobel Prize in 1930, and 28 February is celebrated in India as National Science Day. P : He suspected that the colour came not only from the sky but from the water itself. Q : Back in Calcutta, he and his students began to study how liquids scatter light. R : In February 1928, they found that a small part of the scattered light changed its colour. S : This change, now called the Raman effect, revealed the structure of the molecules that caused it. The correct sequence should be",
+   "options": [
+    "Q P R S",
+    "P Q R S",
+    "P R Q S",
+    "P Q S R"
+   ],
+   "ans": 1,
+   "section": 3,
+   "exp": "<strong>Answer: (b) P Q R S.</strong> Concept: Discovery narrative: idea → research → finding → significance P is Raman’s idea. Q (Back in Calcutta) is the research. R (In February 1928) is the finding. S (This change) names it.<br><strong>Option-wise analysis:</strong> (a) Q P R S — Incorrect. Q’s research must follow P’s idea. (b) ✓P Q R S — Correct. (c) P R Q S — Incorrect. R’s finding must follow Q’s research. (d) P Q S R — Incorrect. S’s This change needs R.<br><strong>Rule, usage &amp; examples:</strong> The Raman effect was announced on 28 February 1928."
+  },
+  "89": {
+   "q": "S1 : To a civilian, marching in step may look like mere show. S6 : A unit that can move as one body on the parade ground is more likely to hold together under fire. P : In fact, it once served a practical purpose. Q : Men moving in step could keep a close formation without tripping over one another. R : Today, of course, armies no longer fight in close ranks. S : Yet the drill survives because it teaches men to act as one. The correct sequence should be",
+   "options": [
+    "P Q S R",
+    "Q P R S",
+    "P R Q S",
+    "P Q R S"
+   ],
+   "ans": 3,
+   "section": 3,
+   "exp": "<strong>Answer: (d) P Q R S.</strong> Concept: Argument: past purpose → how → change → survival P (In fact) answers S1. Q explains the purpose. R (Today, of course) notes the change. S (Yet … survives) answers R.<br><strong>Option-wise analysis:</strong> (a) P Q S R — Incorrect. S’s Yet answers R. (b) Q P R S — Incorrect. Q’s explanation needs P’s claim. (c) P R Q S — Incorrect. R’s change must follow the past purpose (Q). (d) ✓P Q R S — Correct.<br><strong>Rule, usage &amp; examples:</strong> Yet answers the sentence just before it."
+  },
+  "90": {
+   "q": "S1 : The body’s immune system learns to fight germs it has met before. S6 : The disease is then defeated before it can take hold. P : A vaccine makes use of this ability. Q : It contains a weakened or harmless form of a germ, or a part of one. R : The immune system responds by producing antibodies and memory cells. S : If the real germ attacks later, these cells recognise it at once. The correct sequence should be",
+   "options": [
+    "P R Q S",
+    "Q P R S",
+    "P Q R S",
+    "P Q S R"
+   ],
+   "ans": 2,
+   "section": 3,
+   "exp": "<strong>Answer: (c) P Q R S.</strong> Concept: Process: principle → content → response → protection P (this ability) refers to S1. Q (It contains) describes the vaccine. R is the body’s response. S (these cells) refers to R.<br><strong>Option-wise analysis:</strong> (a) P R Q S — Incorrect. R’s response needs Q’s contents. (b) Q P R S — Incorrect. Q’s It needs P’s vaccine. (c) ✓P Q R S — Correct. (d) P Q S R — Incorrect. S’s these cells needs R.<br><strong>Rule, usage &amp; examples:</strong> Vaccines train the immune system using a harmless form of the germ."
+  },
+  "91": {
+   "q": "S1 : In August 1942, the All India Congress Committee met in Bombay. S6 : Though the movement was crushed within months, it showed the British that their rule could not last. P : It passed a resolution demanding that the British quit India at once. Q : That night, Gandhi gave the call ‘Do or Die’. R : Early next morning, he and almost all the Congress leaders were arrested. S : Leaderless, people rose in protest across the country. The correct sequence should be",
+   "options": [
+    "P Q R S",
+    "Q P R S",
+    "P R Q S",
+    "P Q S R"
+   ],
+   "ans": 0,
+   "section": 3,
+   "exp": "<strong>Answer: (a) P Q R S.</strong> Concept: Historical narrative: resolution → call → arrests → uprising P is the resolution. Q (that night) is the speech. R (Early next morning) is the arrests. S (Leaderless) needs R.<br><strong>Option-wise analysis:</strong> (a) ✓P Q R S — Correct. (b) Q P R S — Incorrect. Q’s speech follows the resolution. (c) P R Q S — Incorrect. R’s next morning must follow Q’s that night. (d) P Q S R — Incorrect. S’s Leaderless needs R’s arrests.<br><strong>Rule, usage &amp; examples:</strong> The Quit India resolution was passed on 8 August 1942."
+  },
+  "92": {
+   "q": "P : In September 2017, the Indian Navy’s sailing vessel INSV Tarini set out from Goa. Q : On board was a crew of six women officers, led by Lieutenant Commander Vartika Joshi. R : Their aim was to sail around the world using only the wind. S : During the voyage, they faced fierce storms in the Southern Ocean and called at five foreign ports. T : They returned to Goa in May 2018, after about eight months at sea. U : It was the first voyage around the globe by an all-women Indian crew. The correct sequence should be",
+   "options": [
+    "Q P R S T U",
+    "P R Q S T U",
+    "P Q R T S U",
+    "P Q R S T U"
+   ],
+   "ans": 3,
+   "section": 3,
+   "exp": "<strong>Answer: (d) P Q R S T U.</strong> Concept: Six-sentence sequence: departure → crew → aim → voyage → return → significance P (set out) → Q (On board) → R (Their aim) → S (During the voyage) → T (return) → U (It was the first).<br><strong>Option-wise analysis:</strong> (a) Q P R S T U — Incorrect. Q’s On board needs P’s vessel. (b) P R Q S T U — Incorrect. R’s Their needs Q’s crew. (c) P Q R T S U — Incorrect. The return (T) cannot come before the voyage (S). (d) ✓P Q R S T U — Correct.<br><strong>Rule, usage &amp; examples:</strong> Navika Sagar Parikrama, September 2017 to May 2018."
+  },
+  "93": {
+   "q": "The four sentences below form a paragraph when properly arranged. Which of them should open the paragraph?",
+   "options": [
+    "Its posts lie at heights of up to about six thousand metres.",
+    "The Siachen Glacier is one of the highest battlefields in the world.",
+    "There, the cold has claimed more lives than enemy fire.",
+    "Soldiers posted there must therefore be specially trained."
+   ],
+   "ans": 1,
+   "section": 3,
+   "exp": "<strong>Answer: (b) The Siachen Glacier is one of the highest battlefields in the world.</strong> Concept: Opening sentence identification Only the first sentence names the subject. The others refer back: Its posts, There, there.<br><strong>Option-wise analysis:</strong> (a) Its posts lie at heights of up to about six thousand metres. — Incorrect. Its needs an antecedent. (b) ✓The Siachen Glacier is one of the highest battlefields in the world. — Correct. (c) There, the cold has claimed more lives than enemy fire. — Incorrect. There refers back. (d) Soldiers posted there must therefore be specially trained. — Incorrect. there and therefore refer back.<br><strong>Rule, usage &amp; examples:</strong> Order: place → height → danger → consequence."
+  },
+  "94": {
+   "q": "Read the paragraph and select the most suitable concluding sentence. In the desert, fine sand finds its way into every moving part of a rifle. A single grain in the wrong place can cause a jam. In a fire-fight, a jammed rifle can cost a soldier his life.",
+   "options": [
+    "Sand therefore does no harm to modern rifles.",
+    "Rifles should therefore not be carried in the desert.",
+    "Weapons must therefore be cleaned several times a day in desert conditions.",
+    "The desert is a difficult place."
+   ],
+   "ans": 2,
+   "section": 3,
+   "exp": "<strong>Answer: (c) Weapons must therefore be cleaned several times a day in desert conditions.</strong> Concept: Concluding sentence identification The paragraph says sand jams rifles and that a jam can be fatal. The lesson is to clean weapons often.<br><strong>Option-wise analysis:</strong> (a) Sand therefore does no harm to modern rifles. — Incorrect. It contradicts the paragraph. (b) Rifles should therefore not be carried in the desert. — Incorrect. Abandoning rifles does not follow. (c) ✓Weapons must therefore be cleaned several times a day in desert conditions. — Correct. (d) The desert is a difficult place. — Incorrect. It is a vague truism.<br><strong>Rule, usage &amp; examples:</strong> The conclusion should be the practical lesson."
+  },
+  "95": {
+   "q": "Select the sentence that best fills the blank. The earth’s axis is tilted at about 23.5 degrees. ________ When the Northern Hemisphere leans towards the sun, it has summer; six months later, it leans away and has winter.",
+   "options": [
+    "As the earth travels round the sun, the tilt points each hemisphere towards the sun for part of the year and away from it for the rest.",
+    "The earth is actually closest to the sun in early January.",
+    "The tilt of the axis changes every day.",
+    "Days are longer in summer than in winter."
+   ],
+   "ans": 0,
+   "section": 3,
+   "exp": "<strong>Answer: (a) As the earth travels round the sun, the tilt points each hemisphere towards the sun for part of the year and away from it for the rest.</strong> Concept: Connecting (missing) sentence The first sentence gives the tilt; the last speaks of a hemisphere leaning towards or away from the sun. The missing sentence must link the tilt to the yearly orbit.<br><strong>Option-wise analysis:</strong> (a) ✓As the earth travels round the sun, the tilt points each hemisphere towards the sun for part of the year and away from it for the rest. — Correct.. (b) The earth is actually closest to the sun in early January. — Incorrect. This is the trap: true, but it suggests distance causes seasons, which the passage does not argue. (c) The tilt of the axis changes every day. — Incorrect. It contradicts the passage. (d) Days are longer in summer than in winter. — Incorrect. Day length is a result, not the link.<br><strong>Rule, usage &amp; examples:</strong> The missing sentence connects the cause to the effect described next. SECTION F · CLAUSES AND ADVANCED GRAMMAR"
+  },
+  "96": {
+   "q": "Although it was outnumbered ten to one, <u>the garrison held out</u> for a week.",
+   "options": [
+    "Noun clause",
+    "Adjective (relative) clause",
+    "Adverb clause",
+    "Principal (main) clause"
+   ],
+   "ans": 3,
+   "section": 4,
+   "exp": "<strong>Answer: (d) Principal (main) clause.</strong> Concept: Principal clause after a concession clause the garrison held out stands alone; the opening Although … clause depends on it.<br><strong>Option-wise analysis:</strong> (a) Noun clause — Incorrect. (b) Adjective (relative) clause — Incorrect. (c) Adverb clause — Incorrect. That describes the opening clause. (d) ✓Principal (main) clause — Correct. It is the principal clause.<br><strong>Rule, usage &amp; examples:</strong> The principal clause has no subordinating word."
+  },
+  "97": {
+   "q": "The scouts reported <u>that the enemy was retreating.</u>",
+   "options": [
+    "Noun clause",
+    "Adjective (relative) clause",
+    "Adverb clause",
+    "Principal (main) clause"
+   ],
+   "ans": 0,
+   "section": 4,
+   "exp": "<strong>Answer: (a) Noun clause.</strong> Concept: Noun clause as object that the enemy was retreating is what the scouts reported: the object of reported, a noun clause.<br><strong>Option-wise analysis:</strong> (a) ✓Noun clause — Correct. It is a noun clause. (b) Adjective (relative) clause — Incorrect. (c) Adverb clause — Incorrect. (d) Principal (main) clause — Incorrect.<br><strong>Rule, usage &amp; examples:</strong> Ask ‘reported what?’ — the answer is a noun clause."
+  },
+  "98": {
+   "q": "The engineers built a bridge <u>so that the tanks could cross.</u>",
+   "options": [
+    "Noun clause",
+    "Adjective (relative) clause",
+    "Adverb clause",
+    "Principal (main) clause"
+   ],
+   "ans": 2,
+   "section": 4,
+   "exp": "<strong>Answer: (c) Adverb clause.</strong> Concept: Adverb clause of purpose so that the tanks could cross gives the purpose of building the bridge: an adverb clause.<br><strong>Option-wise analysis:</strong> (a) Noun clause — Incorrect. (b) Adjective (relative) clause — Incorrect. (c) ✓Adverb clause — Correct. It is an adverb clause of purpose. (d) Principal (main) clause — Incorrect.<br><strong>Rule, usage &amp; examples:</strong> so that, in order that, lest introduce purpose clauses."
+  },
+  "99": {
+   "q": "This is the valley <u>where the battle was fought.</u>",
+   "options": [
+    "Noun clause",
+    "Adjective (relative) clause",
+    "Adverb clause",
+    "Principal (main) clause"
+   ],
+   "ans": 1,
+   "section": 4,
+   "exp": "<strong>Answer: (b) Adjective (relative) clause.</strong> Concept: Adjective clause with where after a place noun where the battle was fought describes the valley: an adjective clause.<br><strong>Option-wise analysis:</strong> (a) Noun clause — Incorrect. (b) ✓Adjective (relative) clause — Correct. It is an adjective (relative) clause. (c) Adverb clause — Incorrect. It does not modify the verb. (d) Principal (main) clause — Incorrect.<br><strong>Rule, usage &amp; examples:</strong> where after a place noun = in which."
+  },
+  "100": {
+   "q": "The trouble is <u>that we have no maps of the area.</u>",
+   "options": [
+    "Noun clause",
+    "Adjective (relative) clause",
+    "Adverb clause",
+    "Principal (main) clause"
+   ],
+   "ans": 0,
+   "section": 4,
+   "exp": "<strong>Answer: (a) Noun clause.</strong> Concept: Noun clause as complement after be that we have no maps completes The trouble is: it is a subject complement, a noun clause.<br><strong>Option-wise analysis:</strong> (a) ✓Noun clause — Correct. It is a noun clause. (b) Adjective (relative) clause — Incorrect. It does not describe trouble as a relative clause would. (c) Adverb clause — Incorrect. This is the trap: it does not give a reason or result; it says what the trouble is. (d) Principal (main) clause — Incorrect.<br><strong>Rule, usage &amp; examples:</strong> The fact / problem / trouble is that …: noun clause as complement."
+  },
+  "101": {
+   "q": "In which sentence does the ‘when’-clause work as an adjective clause?",
+   "options": [
+    "I do not know when he will arrive.",
+    "I still remember the day when we first met.",
+    "Call me when you reach the post.",
+    "When will the convoy leave?"
+   ],
+   "ans": 1,
+   "section": 4,
+   "exp": "<strong>Answer: (b) I still remember the day when we first met.</strong> Concept: Identifying an adjective clause introduced by when In the first sentence, when we first met describes the day: an adjective clause. In the others, the when-clause is a noun clause, an adverb clause or a question.<br><strong>Option-wise analysis:</strong> (a) I do not know when he will arrive. — Incorrect. Here it is the object of know (noun clause). (b) ✓I still remember the day when we first met. — Correct. (c) Call me when you reach the post. — Incorrect. Here it tells when to call (adverb clause). (d) When will the convoy leave? — Incorrect. This is a direct question.<br><strong>Rule, usage &amp; examples:</strong> when after a time noun → adjective clause."
+  },
+  "102": {
+   "q": "Select the compound sentence that keeps the meaning of: ‘Being ill, he stayed in camp.’",
+   "options": [
+    "He was ill, but he stayed in camp.",
+    "Because he was ill, he stayed in camp.",
+    "He was ill, so he stayed in camp.",
+    "Owing to his illness, he stayed in camp."
+   ],
+   "ans": 2,
+   "section": 4,
+   "exp": "<strong>Answer: (c) He was ill, so he stayed in camp.</strong> Concept: Simple to compound Being ill, he stayed in camp → He was ill, so he stayed in camp: two main clauses joined by so.<br><strong>Option-wise analysis:</strong> (a) He was ill, but he stayed in camp. — Incorrect. but adds a contrast that is not there. (b) Because he was ill, he stayed in camp. — Incorrect. It is complex, not compound. (c) ✓He was ill, so he stayed in camp. — Correct. (d) Owing to his illness, he stayed in camp. — Incorrect. It is still simple.<br><strong>Rule, usage &amp; examples:</strong> Compound = two main clauses + coordinating conjunction."
+  },
+  "103": {
+   "q": "‘Had he not been wearing a helmet, he would have died.’ This means",
+   "options": [
+    "He was wearing a helmet, and he survived.",
+    "He was not wearing a helmet, and he died.",
+    "He was wearing a helmet, but he died.",
+    "He will wear a helmet in future."
+   ],
+   "ans": 0,
+   "section": 4,
+   "exp": "<strong>Answer: (a) He was wearing a helmet, and he survived.</strong> Concept: Interpreting a negative third conditional Had he not been wearing a helmet, he would have died means he was wearing one, and so he lived.<br><strong>Option-wise analysis:</strong> (a) ✓He was wearing a helmet, and he survived. — Correct. (b) He was not wearing a helmet, and he died. — Incorrect. It reverses the facts. (c) He was wearing a helmet, but he died. — Incorrect. He did not die. (d) He will wear a helmet in future. — Incorrect. It is not about the future.<br><strong>Rule, usage &amp; examples:</strong> Negative condition in the past = the opposite happened."
+  },
+  "104": {
+   "q": "Select the simple sentence that keeps the meaning of: ‘He confessed that he was guilty.’",
+   "options": [
+    "He was guilty, and he confessed it.",
+    "He confessed that his guilt was clear.",
+    "He was guilty of confessing.",
+    "He confessed his guilt."
+   ],
+   "ans": 3,
+   "section": 4,
+   "exp": "<strong>Answer: (d) He confessed his guilt.</strong> Concept: Complex to simple: clause → noun phrase He confessed that he was guilty → He confessed his guilt.<br><strong>Option-wise analysis:</strong> (a) He was guilty, and he confessed it. — Incorrect. It is compound. (b) He confessed that his guilt was clear. — Incorrect. It is still complex. (c) He was guilty of confessing. — Incorrect. It changes the meaning. (d) ✓He confessed his guilt. — Correct.<br><strong>Rule, usage &amp; examples:</strong> Replace the noun clause with a noun."
+  },
+  "105": {
+   "q": "Which of the following is a compound sentence?",
+   "options": [
+    "The patrol that searched the village found nothing.",
+    "The patrol returned because it was getting dark.",
+    "Searching the village, the patrol found nothing.",
+    "The patrol searched the village, but it found nothing."
+   ],
+   "ans": 3,
+   "section": 4,
+   "exp": "<strong>Answer: (d) The patrol searched the village, but it found nothing.</strong> Concept: Identifying a compound sentence The first sentence joins two main clauses with but: compound.<br><strong>Option-wise analysis:</strong> (a) The patrol that searched the village found nothing. — Incorrect. It is complex (a relative clause). (b) The patrol returned because it was getting dark. — Incorrect. It is complex (a because-clause). (c) Searching the village, the patrol found nothing. — Incorrect. It is simple. (d) ✓The patrol searched the village, but it found nothing. — Correct.<br><strong>Rule, usage &amp; examples:</strong> Compound = two or more main clauses. SECTION G · IDIOMS, PHRASES AND PHRASAL VERBS"
+  },
+  "106": {
+   "q": "One after another, the enemy’s plans <u>bit the dust.</u>",
+   "options": [
+    "succeeded",
+    "were eaten",
+    "failed",
+    "were cleaned up"
+   ],
+   "ans": 2,
+   "section": 5,
+   "exp": "<strong>Answer: (c) failed.</strong> Concept: Idiom: to bite the dust To bite the dust is to fail, be defeated or die.<br><strong>Option-wise analysis:</strong> (a) succeeded — Incorrect. It is the opposite. (b) were eaten — Incorrect. It is not about eating. (c) ✓failed — Correct. (d) were cleaned up — Incorrect. It is not about cleaning.<br><strong>Rule, usage &amp; examples:</strong> Another enemy tank bit the dust."
+  },
+  "107": {
+   "q": "After the controversy, the officer decided to <u>keep a low profile.</u>",
+   "options": [
+    "stay crouched",
+    "avoid attention",
+    "seek publicity",
+    "speak softly"
+   ],
+   "ans": 1,
+   "section": 5,
+   "exp": "<strong>Answer: (b) avoid attention.</strong> Concept: Idiom: to keep a low profile To keep a low profile is to avoid attention.<br><strong>Option-wise analysis:</strong> (a) stay crouched — Incorrect. It is not about height. (b) ✓avoid attention — Correct. (c) seek publicity — Incorrect. It is the opposite. (d) speak softly — Incorrect. It is not about modesty in speech.<br><strong>Rule, usage &amp; examples:</strong> After the scandal, he kept a low profile."
+  },
+  "108": {
+   "q": "Through the fog, the sentry could just <u>make out</u> the shape of a man.",
+   "options": [
+    "see with difficulty",
+    "invent",
+    "run away with",
+    "head towards"
+   ],
+   "ans": 0,
+   "section": 5,
+   "exp": "<strong>Answer: (a) see with difficulty.</strong> Concept: Phrasal verb: make out (= see with difficulty) To make out something is to see, hear or understand it with difficulty.<br><strong>Option-wise analysis:</strong> (a) ✓see with difficulty — Correct. (b) invent — Incorrect. That is make up. (c) run away with — Incorrect. That is make off. (d) head towards — Incorrect. That is make for.<br><strong>Rule, usage &amp; examples:</strong> make out (discern), make off (run away), make for (head towards)."
+  },
+  "109": {
+   "q": "The rations arrived late, and, to <u>add insult to injury,</u> they were spoilt.",
+   "options": [
+    "treat a wound",
+    "make matters worse",
+    "make up for it",
+    "apologise"
+   ],
+   "ans": 1,
+   "section": 5,
+   "exp": "<strong>Answer: (b) make matters worse.</strong> Concept: Idiom: to add insult to injury To add insult to injury is to make a bad situation worse.<br><strong>Option-wise analysis:</strong> (a) treat a wound — Incorrect. It is not about first aid. (b) ✓make matters worse — Correct. (c) make up for it — Incorrect. It is the opposite. (d) apologise — Incorrect. It is not about apology.<br><strong>Rule, usage &amp; examples:</strong> To add insult to injury, the bus then broke down."
+  },
+  "110": {
+   "q": "The attack was called off <u>at the eleventh hour.</u>",
+   "options": [
+    "at the last moment",
+    "at eleven o’clock",
+    "well in advance",
+    "late at night"
+   ],
+   "ans": 0,
+   "section": 5,
+   "exp": "<strong>Answer: (a) at the last moment.</strong> Concept: Idiom: at the eleventh hour At the eleventh hour means at the last possible moment.<br><strong>Option-wise analysis:</strong> (a) ✓at the last moment — Correct. (b) at eleven o’clock — Incorrect. It is not about the clock. (c) well in advance — Incorrect. It is the opposite. (d) late at night — Incorrect. It is not about night.<br><strong>Rule, usage &amp; examples:</strong> The order was cancelled at the eleventh hour."
+  },
+  "111": {
+   "q": "The young lieutenant <u>takes after</u> his grandfather, who also served in the regiment.",
+   "options": [
+    "replaces",
+    "looks after",
+    "chases",
+    "resembles"
+   ],
+   "ans": 3,
+   "section": 5,
+   "exp": "<strong>Answer: (d) resembles.</strong> Concept: Phrasal verb: take after To take after a parent is to resemble them.<br><strong>Option-wise analysis:</strong> (a) replaces — Incorrect. That is take over. (b) looks after — Incorrect. That is look after. (c) chases — Incorrect. That is run after. (d) ✓resembles — Correct.<br><strong>Rule, usage &amp; examples:</strong> take after (resemble), take over (assume control), take up (begin)."
+  },
+  "112": {
+   "q": "The two course-mates have been <u>as thick as thieves</u> since their first term.",
+   "options": [
+    "bitter rivals",
+    "partners in crime",
+    "very close friends",
+    "rather dull"
+   ],
+   "ans": 2,
+   "section": 5,
+   "exp": "<strong>Answer: (c) very close friends.</strong> Concept: Idiom: as thick as thieves As thick as thieves means very close friends who share secrets.<br><strong>Option-wise analysis:</strong> (a) bitter rivals — Incorrect. It is the opposite. (b) partners in crime — Incorrect. It is not about crime. (c) ✓very close friends — Correct. (d) rather dull — Incorrect. It is not about intelligence.<br><strong>Rule, usage &amp; examples:</strong> The two cadets are as thick as thieves."
+  },
+  "113": {
+   "q": "The inquiry promised that those responsible for the loss would be <u>brought to book.</u>",
+   "options": [
+    "set free",
+    "taken to a library",
+    "made to answer for it",
+    "entered in a register"
+   ],
+   "ans": 2,
+   "section": 5,
+   "exp": "<strong>Answer: (c) made to answer for it.</strong> Concept: Idiom: to bring to book To bring someone to book is to make them answer for their wrongdoing.<br><strong>Option-wise analysis:</strong> (a) set free — Incorrect. It is the opposite. (b) taken to a library — Incorrect. It is not about libraries. (c) ✓made to answer for it — Correct. (d) entered in a register — Incorrect. It is not about record- keeping.<br><strong>Rule, usage &amp; examples:</strong> The guilty officers were brought to book."
+  },
+  "114": {
+   "q": "With the last patrol back, the colonel <u>wound up</u> the exercise.",
+   "options": [
+    "set like a clock",
+    "brought to an end",
+    "started",
+    "made stormy"
+   ],
+   "ans": 1,
+   "section": 5,
+   "exp": "<strong>Answer: (b) brought to an end.</strong> Concept: Phrasal verb: wind up To wind up is to bring to an end, or close down.<br><strong>Option-wise analysis:</strong> (a) set like a clock — Incorrect. That is wind a clock. (b) ✓brought to an end — Correct. (c) started — Incorrect. It is the opposite. (d) made stormy — Incorrect. It is not about weather.<br><strong>Rule, usage &amp; examples:</strong> The company was wound up. Informal: wind someone up = annoy."
+  },
+  "115": {
+   "q": "The army <u>moved heaven and earth</u> to rescue the trapped villagers.",
+   "options": [
+    "prayed for help",
+    "caused an earthquake",
+    "did very little",
+    "did everything possible"
+   ],
+   "ans": 3,
+   "section": 5,
+   "exp": "<strong>Answer: (d) did everything possible.</strong> Concept: Idiom: to move heaven and earth To move heaven and earth is to do everything possible.<br><strong>Option-wise analysis:</strong> (a) prayed for help — Incorrect. It is not about prayer. (b) caused an earthquake — Incorrect. It is not literal. (c) did very little — Incorrect. It is the opposite. (d) ✓did everything possible — Correct.<br><strong>Rule, usage &amp; examples:</strong> She moved heaven and earth to find her son. SECTION H · CONTEXTUAL USAGE"
+  },
+  "116": {
+   "q": "It was with some ________ that the young pilot took off on his first solo night flight.",
+   "options": [
+    "trepidation",
+    "trepidity",
+    "intrepidity",
+    "jubilation"
+   ],
+   "ans": 0,
+   "section": 6,
+   "exp": "<strong>Answer: (a) trepidation.</strong> Concept: Contextual vocabulary: trepidation Trepidation is fear or anxiety about something that may happen.<br><strong>Option-wise analysis:</strong> (a) ✓trepidation — Correct. (b) trepidity — Incorrect. Trepidity is not a standard word. (c) intrepidity — Incorrect. Intrepidity is fearlessness, the opposite. (d) jubilation — Incorrect. Jubilation is great joy.<br><strong>Rule, usage &amp; examples:</strong> Do not confuse trepidation (fear) with intrepid (fearless)."
+  },
+  "117": {
+   "q": "Handing back the report, the major said, “Quite good, for a first attempt.” He means that the report",
+   "options": [
+    "is excellent in every way",
+    "is not really good by normal standards",
+    "is an insult to the unit",
+    "needs no changes at all"
+   ],
+   "ans": 1,
+   "section": 6,
+   "exp": "<strong>Answer: (b) is not really good by normal standards.</strong> Concept: Interpreting a backhanded compliment ‘Your report is good, for a first attempt’ seems to praise but implies that it is not really good by normal standards.<br><strong>Option-wise analysis:</strong> (a) is excellent in every way — Incorrect. That ignores for a first attempt. (b) ✓is not really good by normal standards — Correct. (c) is an insult to the unit — Incorrect. Nothing is openly hostile. (d) needs no changes at all — Incorrect. It does not mean the report was perfect.<br><strong>Rule, usage &amp; examples:</strong> A backhanded compliment hides criticism inside praise."
+  },
+  "118": {
+   "q": "Which is the most appropriate way to begin a speech welcoming a chief guest to a passing-out parade?",
+   "options": [
+    "The guest has arrived. Let us begin.",
+    "Hi everyone, the general is here.",
+    "It is my great privilege to welcome our chief guest, General Rao, to this passing-out parade.",
+    "Welcome is given to the person who came."
+   ],
+   "ans": 2,
+   "section": 6,
+   "exp": "<strong>Answer: (c) It is my great privilege to welcome our chief guest, General Rao, to this passing-out parade.</strong> Concept: Appropriate expression: welcome address A welcome address should be formal and warm, greeting the guest by name and role.<br><strong>Option-wise analysis:</strong> (a) The guest has arrived. Let us begin. — Incorrect. It is cold and curt. (b) Hi everyone, the general is here. — Incorrect. It is too casual. (c) ✓It is my great privilege to welcome our chief guest, General Rao, to this passing-out parade. — Correct.. (d) Welcome is given to the person who came. — Incorrect. It is clumsy and impersonal.<br><strong>Rule, usage &amp; examples:</strong> It is my privilege to welcome …"
+  },
+  "119": {
+   "q": "The havildar completed the thirty-kilometre march despite ________.",
+   "options": [
+    "the order to march",
+    "being in excellent health",
+    "he had a high fever",
+    "a high fever"
+   ],
+   "ans": 3,
+   "section": 6,
+   "exp": "<strong>Answer: (d) a high fever.</strong> Concept: Logical completion with despite Despite + noun introduces something that would normally prevent the main clause. A fever would normally stop a man from marching.<br><strong>Option-wise analysis:</strong> (a) the order to march — Incorrect. It is not a concession. (b) being in excellent health — Incorrect. Good health is not a reason to expect him not to march. (c) he had a high fever — Incorrect. despite cannot take a full clause. (d) ✓a high fever — Correct.<br><strong>Rule, usage &amp; examples:</strong> despite / in spite of + noun or gerund."
+  },
+  "120": {
+   "q": "At the war memorial, the general began, “We stand here today to honour those who gave their tomorrow for our today.” His tone is",
+   "options": [
+    "solemn",
+    "humorous",
+    "angry",
+    "casual — E N D O F Q U E S T I O N S — S P A C E F O R R O U G H W O R K S P A C E F O R R O U G H W O R K P A R T 2 A N S W E R K E Y Neutron Series · CDS English · Full-Length Mock Test 51 · Booklet Series A 1. (d) 2. (c) 3. (b) 4. (a) 5. (c) 6. (b) 7. (d) 8. (a) 9. (d) 10. (c) 11. (b) 12. (b) 13. (d) 14. (c) 15. (a) 16. (c) 17. (a) 18. (d) 19. (b) 20. (b) 21. (a) 22. (c) 23. (d) 24. (a) 25. (d) 26. (c) 27. (a) 28. (d) 29. (b) 30. (a) 31. (c) 32. (b) 33. (d) 34. (c) 35. (a) 36. (b) 37. (d) 38. (c) 39. (a) 40. (b) 41. (b) 42. (c) 43. (a) 44. (d) 45. (b) 46. (c) 47. (c) 48. (d) 49. (a) 50. (b) 51. (a) 52. (b) 53. (c) 54. (c) 55. (b) 56. (d) 57. (a) 58. (d) 59. (d) 60. (a) 61. (c) 62. (b) 63. (d) 64. (a) 65. (d) 66. (b) 67. (c) 68. (d) 69. (b) 70. (a) 71. (c) 72. (a) 73. (d) 74. (b) 75. (c) 76. (a) 77. (b) 78. (a) 79. (c) 80. (d) 81. (c) 82. (d) 83. (b) 84. (c) 85. (d) 86. (a) 87. (b) 88. (b) 89. (d) 90. (c) 91. (a) 92. (d) 93. (b) 94. (c) 95. (a) 96. (d) 97. (a) 98. (c) 99. (b) 100. (a) 101. (b) 102. (c) 103. (a) 104. (d) 105. (d) 106. (c) 107. (b) 108. (a) 109. (b) 110. (a) 111. (d) 112. (c) 113. (c) 114. (b) 115. (d) 116. (a) 117. (b) 118. (c) 119. (d) 120. (a) PAPER PROFILE Section Items No. Moderate Difficult Very Difficult A. Vocabulary and Word Usage 1–25 25 6 11 8 B. Grammar and Error Detection 26–50 25 6 10 9 C. Sentence Improvement and Completion 51–65 15 4 5 6 D. Correlative Constructions and Sentence Relationships 66–80 15 2 6 7 E. Ordering of Words and Sentences 81–95 15 1 4 10 F. Clauses and Advanced Grammar 96–105 10 2 6 2 G. Idioms, Phrases and Phrasal Verbs 106–115 10 2 4 4 H. Contextual Usage 116–120 5 1 2 2 Total 120 24 48 48 Difficulty: 24 moderate (20%), 48 difficult (40%), 48 very difficult (40%). Answer distribution: (a) 30, (b) 30, (c) 30, (d) 30; no option letter is correct more than twice in succession. P A R T 3 D E T A I L E D E X P L A N A T I O N S For every item: the answer, the concept tested, the reasoning, an analysis of all four options, and the rule with usage notes and examples."
+   ],
+   "ans": 0,
+   "section": 6,
+   "exp": "<strong>Answer: (a) solemn.</strong> Concept: Tone: solemnity ‘We stand here today to honour those who gave their tomorrow for our today’ is grave and dignified: a solemn tone.<br><strong>Option-wise analysis:</strong> (a) ✓solemn — Correct. (b) humorous — Incorrect. Nothing is humorous. (c) angry — Incorrect. It is not angry. (d) casual — Incorrect. It is not casual.<br><strong>Rule, usage &amp; examples:</strong> Memorial speeches usually have a solemn tone."
+  }
+ },
+ "maths": [
+  {
+   "id": "1",
+   "q": "If the direction cosines of a straight line are \\(\\langle k,k,k\\rangle\\), then",
+   "options": [
+    "\\(k>0\\)",
+    "\\(0<k<1\\)",
+    "\\(k=1\\)",
+    "\\(k=\\frac{1}{\\sqrt{3}}\\) or \\(-\\frac{1}{\\sqrt{3}}\\)"
+   ],
+   "ans": "3",
+   "key": "d"
+  },
+  {
+   "id": "2",
+   "q": "The line \\(x=1\\), \\(y=2\\) is",
+   "options": [
+    "parallel to \\(x\\)-axis",
+    "parallel to \\(y\\)-axis",
+    "parallel to \\(z\\)-axis",
+    "lies in a plane parallel to \\(xy\\)-plane"
+   ],
+   "ans": "2",
+   "key": "c"
+  },
+  {
+   "id": "3",
+   "q": "The equation \\((x-1)(x-2)=0\\) in three dimensional space represents a/an",
+   "options": [
+    "pair of straight lines",
+    "sphere",
+    "pair of parallel planes",
+    "empty set"
+   ],
+   "ans": "2",
+   "key": "c"
+  },
+  {
+   "id": "4",
+   "q": "A point \\((x,y,z)\\) moves parallel to the \\(x\\)-axis. Which of the three variables \\(x\\), \\(y\\), \\(z\\) remain fixed?",
+   "options": [
+    "\\(x\\)",
+    "\\(x\\) and \\(y\\)",
+    "\\(y\\) and \\(z\\)",
+    "\\(z\\) and \\(x\\)"
+   ],
+   "ans": "2",
+   "key": "c"
+  },
+  {
+   "id": "5",
+   "q": "The ratio in which the line joining \\((2,4,5)\\) and \\((3,5,-4)\\) is divided by the \\(yz\\)-plane is",
+   "options": [
+    "2:3",
+    "3:2",
+    "\\(-2:3\\)",
+    "4:-3"
+   ],
+   "ans": "2",
+   "key": "c"
+  },
+  {
+   "id": "6",
+   "q": "The area of the triangle whose vertices are \\((1,2,3)\\), \\((2,5,-1)\\) and \\((-1,1,2)\\) is",
+   "options": [
+    "150 sq units",
+    "145 sq units",
+    "\\(\\frac{\\sqrt{155}}{2}\\) sq units",
+    "\\(\\frac{155}{2}\\) sq units"
+   ],
+   "ans": "2",
+   "key": "c"
+  },
+  {
+   "id": "7",
+   "q": "A line making angles \\(45^\\circ\\) and \\(60^\\circ\\) with the positive directions of \\(x\\)- and \\(y\\)-axes makes with the positive direction of \\(z\\)-axis an angle of",
+   "options": [
+    "\\(60^\\circ\\)",
+    "\\(120^\\circ\\)",
+    "\\(60^\\circ\\) or \\(120^\\circ\\)",
+    "None of these"
+   ],
+   "ans": "2",
+   "key": "c"
+  },
+  {
+   "id": "8",
+   "q": "The angle between a line with direction ratios 2:2:1 and a line joining \\((3,1,4)\\) to \\((7,2,12)\\) is",
+   "options": [
+    "\\(\\cos^{-1}\\left(\\frac{2}{3}\\right)\\)",
+    "\\(\\cos^{-1}\\left(\\frac{3}{2}\\right)\\)",
+    "\\(\\tan^{-1}\\left(-\\frac{2}{3}\\right)\\)",
+    "None of these"
+   ],
+   "ans": "0",
+   "key": "a"
+  },
+  {
+   "id": "9",
+   "q": "Lines \\(OA\\) and \\(OB\\) are drawn from \\(O\\) with direction cosines proportional to \\(\\langle1,-2,-1\\rangle\\) and \\(\\langle3,-2,3\\rangle\\) respectively. The direction ratios of the normal to the plane \\(AOB\\) are",
+   "options": [
+    "\\(\\langle4,3,2\\rangle\\)",
+    "\\(\\langle4,-3,-2\\rangle\\)",
+    "\\(\\langle-4,3,-2\\rangle\\)",
+    "\\(\\langle4,3,-2\\rangle\\)"
+   ],
+   "ans": "3",
+   "key": "d"
+  },
+  {
+   "id": "10",
+   "q": "In three dimensional space, the equation \\(3x-4y=0\\) represents",
+   "options": [
+    "a plane containing \\(z\\)-axis",
+    "a plane containing \\(x\\)-axis",
+    "a plane containing \\(y\\)-axis",
+    "None of the above"
+   ],
+   "ans": "0",
+   "key": "a"
+  },
+  {
+   "id": "11",
+   "q": "The equation \\(xy=0\\) in three dimensional space represents",
+   "options": [
+    "a pair of straight lines",
+    "a plane",
+    "a pair of planes at right angles",
+    "a pair of parallel planes"
+   ],
+   "ans": "2",
+   "key": "c"
+  },
+  {
+   "id": "12",
+   "q": "The equation of the line through \\((1,2,3)\\) and parallel to the plane \\(2x+3y+z+5=0\\) is",
+   "options": [
+    "\\(\\frac{x-1}{-1}=\\frac{y-2}{1}=\\frac{z-3}{-1}\\)",
+    "\\(\\frac{x-1}{2}=\\frac{y-2}{3}=\\frac{z-3}{1}\\)",
+    "\\(\\frac{x-1}{3}=\\frac{y-2}{2}=\\frac{z-3}{1}\\)",
+    "\\(\\frac{x-1}{1}=\\frac{y-2}{2}=\\frac{z-3}{1}\\)"
+   ],
+   "ans": "0",
+   "key": "a"
+  },
+  {
+   "id": "13",
+   "q": "If \\(P(\\vec{p})\\), \\(Q(\\vec{q})\\), \\(R(\\vec{r})\\) and \\(S(\\vec{s})\\) are four points such that \\(3\\vec{p}+8\\vec{q}=6\\vec{r}+5\\vec{s}\\), then the lines \\(PQ\\) and \\(RS\\) are",
+   "options": [
+    "skew",
+    "intersecting",
+    "parallel",
+    "None of these"
+   ],
+   "ans": "1",
+   "key": "b"
+  },
+  {
+   "id": "14",
+   "q": "If the projections of a line segment on the axes are \\(\\sqrt{2}\\), \\(3\\sqrt{2}\\), 4 respectively, then the length of the segment is",
+   "options": [
+    "36",
+    "6",
+    "\\(-6\\)",
+    "None of these"
+   ],
+   "ans": "1",
+   "key": "b"
+  },
+  {
+   "id": "15",
+   "q": "The line \\(\\frac{x-x_1}{0}=\\frac{y-y_1}{1}=\\frac{z-z_1}{2}\\) is",
+   "options": [
+    "at right angles to \\(x\\)-axis",
+    "at right angles to \\(yz\\)-plane",
+    "parallel to \\(y\\)-axis",
+    "None of the above"
+   ],
+   "ans": "0",
+   "key": "a"
+  },
+  {
+   "id": "16",
+   "q": "The lines \\(\\frac{x-1}{2}=\\frac{y-2}{3}=\\frac{z-3}{4}\\) and \\(\\frac{x-1}{3}=\\frac{y-2}{4}=\\frac{z-3}{5}\\) are",
+   "options": [
+    "skew",
+    "parallel",
+    "intersecting",
+    "None of these"
+   ],
+   "ans": "2",
+   "key": "c"
+  },
+  {
+   "id": "17",
+   "q": "The lines \\(\\frac{x}{1}=\\frac{y}{2}=\\frac{z}{3}\\) and \\(\\frac{x-1}{-2}=\\frac{y-2}{-4}=\\frac{z-3}{-6}\\) are",
+   "options": [
+    "intersecting",
+    "skew",
+    "parallel",
+    "coincident"
+   ],
+   "ans": "3",
+   "key": "d"
+  },
+  {
+   "id": "18",
+   "q": "The direction ratios of the line which is perpendicular to the lines \\(\\frac{x-7}{2}=\\frac{y+17}{-3}=\\frac{z-6}{1}\\) and \\(\\frac{x+5}{1}=\\frac{y+3}{2}=\\frac{z-4}{-2}\\) are",
+   "options": [
+    "\\(\\langle4,5,7\\rangle\\)",
+    "\\(\\langle4,-5,7\\rangle\\)",
+    "\\(\\langle4,-5,-7\\rangle\\)",
+    "\\(\\langle-4,5,7\\rangle\\)"
+   ],
+   "ans": "0",
+   "key": "a"
+  },
+  {
+   "id": "19",
+   "q": "If the direction cosines \\(l,m,n\\) of two lines are connected by the relations \\(l+m+n=0\\) and \\(lm=0\\), then the angle between them is",
+   "options": [
+    "\\(\\frac{\\pi}{3}\\)",
+    "\\(\\frac{\\pi}{4}\\)",
+    "\\(\\frac{\\pi}{2}\\)",
+    "0"
+   ],
+   "ans": "0",
+   "key": "a"
+  },
+  {
+   "id": "20",
+   "q": "If a plane meets the coordinate axes at \\(A\\), \\(B\\) and \\(C\\) such that the centroid of the triangle is \\((3,3,3)\\), then the equation of the plane is",
+   "options": [
+    "\\(x+y+z=3\\)",
+    "\\(x+y+z=9\\)",
+    "\\(3x+3y+3z=1\\)",
+    "\\(9x+9y+9z=1\\)"
+   ],
+   "ans": "1",
+   "key": "b"
+  }
+ ],
+ "english_structure": [
+  {
+   "type": "section",
+   "before": 61,
+   "title": "SECTION C: SENTENCE IMPROVEMENT AND COMPLETION (ITEMS 51–65)"
+  },
+  {
+   "type": "section",
+   "before": 66,
+   "title": "SECTION D: CORRELATIVE CONSTRUCTIONS AND SENTENCE RELATIONSHIPS (ITEMS 66–80)"
+  },
+  {
+   "type": "directions",
+   "before": 66,
+   "items": "Items 66–75",
+   "text": "Each of the following items gives four versions of a sentence. Select the version that is grammatically correct and expresses the intended meaning most precisely."
+  },
+  {
+   "type": "directions",
+   "before": 76,
+   "items": "Item 76",
+   "text": "Select the connective that best expresses the relationship between the two sentences."
+  },
+  {
+   "type": "directions",
+   "before": 77,
+   "items": "Items 77–80",
+   "text": "Each of the following items consists of two sentences, S1 and S2. Select the option that correctly states how S2 is related to S1 and gives the correct reason for that relationship."
+  },
+  {
+   "type": "section",
+   "before": 81,
+   "title": "SECTION E: ORDERING OF WORDS AND SENTENCES (ITEMS 81–95)"
+  },
+  {
+   "type": "directions",
+   "before": 81,
+   "items": "Items 81–85",
+   "text": "Each of the following items has a sentence with its middle part split into four segments labelled P, Q, R and S. Select the sequence that makes a grammatically correct and meaningful sentence."
+  },
+  {
+   "type": "directions",
+   "before": 86,
+   "items": "Items 86–87",
+   "text": "Each of the following items consists of five sentences, labelled P, Q, R, S and T, that make up a paragraph when properly arranged. Select the correct sequence."
+  },
+  {
+   "type": "directions",
+   "before": 88,
+   "items": "Items 88–91",
+   "text": "In each of the following items, the first sentence (S1) and the final sentence (S6) of a passage are given. The middle four sentences have been jumbled and labelled P, Q, R and S. Find out the proper order of the four sentences."
+  },
+  {
+   "type": "directions",
+   "before": 92,
+   "items": "Item 92",
+   "text": "The following six sentences, labelled P, Q, R, S, T and U, make up a paragraph when properly arranged. Select the correct sequence."
+  },
+  {
+   "type": "directions",
+   "before": 93,
+   "items": "Items 93–95",
+   "text": "Read each item carefully and answer as directed."
+  },
+  {
+   "type": "section",
+   "before": 96,
+   "title": "SECTION F: CLAUSES AND ADVANCED GRAMMAR (ITEMS 96–105)"
+  },
+  {
+   "type": "directions",
+   "before": 96,
+   "items": "Items 96–100",
+   "text": "In each of the following sentences, a clause is underlined. Identify the kind of clause it is."
+  },
+  {
+   "type": "directions",
+   "before": 101,
+   "items": "Items 101–105",
+   "text": "Read each item carefully and answer as directed."
+  },
+  {
+   "type": "section",
+   "before": 106,
+   "title": "SECTION G: IDIOMS, PHRASES AND PHRASAL VERBS (ITEMS 106–115)"
+  },
+  {
+   "type": "directions",
+   "before": 106,
+   "items": "Items 106–115",
+   "text": "Each of the following items contains an idiom, a phrase or a phrasal verb, used alone or in a sentence. Select the option that gives its most appropriate meaning or completes the sentence most appropriately."
+  },
+  {
+   "type": "section",
+   "before": 116,
+   "title": "SECTION H: CONTEXTUAL USAGE (ITEMS 116–120)"
+  },
+  {
+   "type": "directions",
+   "before": 116,
+   "items": "Items 116–120",
+   "text": "Read each item carefully and answer as directed."
+  }
+ ],
+ "section_titles": {
+  "1": "SECTION C: SENTENCE IMPROVEMENT AND COMPLETION",
+  "2": "SECTION D: CORRELATIVE CONSTRUCTIONS AND SENTENCE RELATIONSHIPS",
+  "3": "SECTION E: ORDERING OF WORDS AND SENTENCES",
+  "4": "SECTION F: CLAUSES AND ADVANCED GRAMMAR",
+  "5": "SECTION G: IDIOMS, PHRASES AND PHRASAL VERBS",
+  "6": "SECTION H: CONTEXTUAL USAGE"
+ },
+ "booklet_phrase": "the last 60 items (Questions 61–120) across Sections C to H",
+ "subtitle_prefix": "NDA Examination"
+}
