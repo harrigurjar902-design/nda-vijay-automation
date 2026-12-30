@@ -106,8 +106,8 @@ def already_posted_today(title):
             return found
         return asyncio.run(_check())
     except Exception as e:
-        print(f"  dedupe check fail ({type(e).__name__}), phir bhi post kar raha hoon")
-        return False
+        print(f"  dedupe check fail ({type(e).__name__}) — double-post rokne ke liye is candidate ko SKIP karta hoon")
+        return True
 
 if __name__ == "__main__":
     # 10:00 baje job shuru hota hai; nayi editorial Barracks Buddy par aate hi pakad lega.
