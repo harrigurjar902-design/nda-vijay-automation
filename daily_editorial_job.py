@@ -181,6 +181,7 @@ if __name__ == "__main__":
         for _k in ("out_editorial", "out_vocab"):
             _doc = _fitz.open(os.path.join(BASE, data[_k]))
             _full += "".join(_pg.get_text() for _pg in _doc)
+        _full = re.sub(r"\s+", " ", _full)
         _bad = []
         if "\u25a0" in _full or re.search(r"I{4,}", _full):
             _bad.append("black-box Hindi")
