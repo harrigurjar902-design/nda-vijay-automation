@@ -19,6 +19,13 @@ STOP = set("""the of and a an to in is was were are be been being has have had w
 def clean_word(w):
     return w.strip(" \t\r\n.,;:!?\"'()[]{}<>*-—–‘’“”").lower()
 
+def norm_title(s):
+    """Title compare ke liye normal form (leading 'the' hata kar)."""
+    s = re.sub(r"[^a-z0-9&' ]", " ", (s or "").lower())
+    s = re.sub(r"\s+", " ", s).strip()
+    return s[4:] if s.startswith("the ") else s
+
+
 def main():
     if len(sys.argv) < 2:
         sys.exit("Usage: python3 extract_editorial.py <source.pdf> [out.json]")
@@ -55,7 +62,10 @@ def main():
                 parts = [p for p in phrase.split() if p]
                 if not parts or all(p in STOP for p in parts):
                     return
-                if any(j in phrase for j in ("nda", "vijay", "abhiyan", "telegram", "barracks", "buddy")):
+                if any(p in ("nda", "vijay", "abhiyan", "telegram", "barracks", "buddy") for p in parts):
+                    return
+                if title_guess and norm_title(phrase) == norm_title(title_guess):
+                    return
                     return
                 if len(parts) == 1 and len(parts[0]) < 2:
                     return
@@ -69,6 +79,8 @@ def main():
 
             para = " ".join(x.strip() for x in lines_txt).strip()
             para = re.sub(r"\s+", " ", para)
+            if title_guess and norm_title(para) == norm_title(title_guess):
+                continue
             if len(para) < 40 or JUNK_RE.search(para):
                 continue
             if re.fullmatch(r"[\d\s/\-·•]+", para):
@@ -80,7 +92,10 @@ def main():
         if p not in seen:
             seen.add(p); uparas.append(p)
 
-    candidates = [w for w, _ in bold_counter.most_common(60)]
+    if title_guess:
+        uparas = [p for p in uparas if norm_title(p) != norm_title(title_guess)]
+    candidates = [w for w, _ in bold_counter.most_common(60)
+                  if not (title_guess and norm_title(w) == norm_title(title_guess))]
     data = {
         "title": title_guess or "TODO: editorial title yahan likho",
         "date_str": "TODO: e.g. 29 December 2026",
