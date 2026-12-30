@@ -20,7 +20,7 @@ Env: TG_SESSION, TG_API_ID, TG_API_HASH (channel check ke liye),
      GH_TOKEN (workflow dispatch ke liye; Actions me github.token),
      WATCHDOG_DRY_RUN=1 ho to sirf plan print karega, dispatch nahi karega.
 """
-import datetime, os, sys, urllib.request, urllib.error
+import datetime, json, os, sys, urllib.request, urllib.error
 
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 REPO = "harrigurjar902-design/nda-vijay-automation"
@@ -121,10 +121,71 @@ def dispatch(wf):
         return r.status
 
 
+
+def buffer_status(base=None):
+    """(current_eng, last_ready, ahead) — eos_data/current.json + aage ke test files dekh kar."""
+    if base is None:
+        base = os.path.dirname(os.path.abspath(__file__))
+    with open(os.path.join(base, "eos_data", "current.json"), encoding="utf-8") as f:
+        cur = json.load(f)
+    eng = int(cur["english_test"])
+    last = eng
+    for n in range(eng + 1, eng + 32):
+        day = n - 38  # anchor: Test-49 <-> Day-11
+        p1 = os.path.join(base, "eos_data", f"test{n}_maths{day}.json")
+        p2 = os.path.join(base, "docs", f"ndavijayabhiyan-eos-test-{n}{day}", "index.html")
+        if os.path.exists(p1) or os.path.exists(p2):
+            last = n
+        else:
+            break
+    return eng, last, last - eng
+
+
+def send_reminder(text):
+    token = os.environ.get("BOT_TOKEN", "").strip()
+    if not token:
+        print("BOT_TOKEN nahi hai — reminder skip.", flush=True)
+        return
+    for chat in ("@NDA_VijayAbhiyandiscussion", "@NDA_VijayAbhiyan"):
+        try:
+            body = json.dumps({"chat_id": chat, "text": text}).encode()
+            req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=body,
+                                         headers={"Content-Type": "application/json"}, method="POST")
+            with urllib.request.urlopen(req, timeout=30) as r:
+                print(f"Buffer reminder bhej diya ({chat}, HTTP {r.status}).", flush=True)
+            return
+        except Exception as e:
+            print(f"Reminder {chat} par fail: {type(e).__name__}", flush=True)
+
+
+def buffer_reminder(now_ist, dry):
+    """Buffer < 7 din reh jaye to roz subah 9 baje ek reminder (admin ko tests banane ki yaad)."""
+    eng, last, ahead = buffer_status()
+    print(f"Buffer: live Test-{eng}, aage {ahead} tests ready (till Test-{last}).", flush=True)
+    if ahead >= 7:
+        return
+    if not (now_ist.hour == 9 and now_ist.minute < 30):
+        print("Buffer kam hai lekin reminder window (roz 09:00 IST) abhi nahi hai — skip.", flush=True)
+        return
+    text = (f"🔔 ADMIN REMINDER — EOS Test Buffer\n\n"
+            f"Abhi Test-{eng} live chal raha hai. Aage ready tests: Test-{eng + 1} se Test-{last} "
+            f"({ahead} tests buffer).\n\n"
+            f"Buffer 7 din se kam reh gaya hai. Arena me bol dijiye — \"next tests banao\" — "
+            f"ek hi baar me agle 6–10 tests bana dunga.\n\n— NDA Vijay ABHIYAN watchdog")
+    if dry:
+        print(f"   DRY-RUN: reminder bhejna padta:\n{text}", flush=True)
+        return
+    send_reminder(text)
+
+
 def main():
     now_ist = datetime.datetime.now(IST)
     dry = os.environ.get("WATCHDOG_DRY_RUN", "").strip().lower() in ("1", "true", "yes")
     print(f"Watchdog check @ IST {now_ist:%Y-%m-%d %H:%M} | dry_run={dry}", flush=True)
+    try:
+        buffer_reminder(now_ist, dry)
+    except Exception as e:
+        print(f"Buffer reminder check fail (ignore): {type(e).__name__}: {e}", flush=True)
     checks = due_checks(now_ist)
     if not checks:
         print("Abhi koi slot due nahi hai. Kuch karne ki zaroorat nahi.", flush=True)
