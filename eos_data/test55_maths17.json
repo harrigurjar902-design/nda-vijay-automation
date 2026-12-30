@@ -1,0 +1,1070 @@
+{
+ "english_test": 55,
+ "maths_test": 17,
+ "maths_day": 17,
+ "maths_chapter": "Trigonometric Ratios, Identities and Equations (Part 2)",
+ "maths_chapter_short": "Trigonometric Ratios, Identities and Equations (Part 2)",
+ "range_label": "Questions 1–60",
+ "sections_covered": "Sections A (1–25), B (26–50), C (51–60)",
+ "sections_phrase": "Sections A to C",
+ "english": {
+  "1": {
+   "q": "The <u>capricious</u> mountain weather can turn a clear morning into a blizzard within an hour.",
+   "options": [
+    "dangerous",
+    "capacious",
+    "steady",
+    "unpredictable"
+   ],
+   "ans": 3,
+   "section": 1,
+   "exp": "<strong>Answer: (d) unpredictable.</strong> Concept: Synonym in context: capricious Capricious means given to sudden, unaccountable changes; unpredictable.<br><strong>Option-wise analysis:</strong> (a) dangerous — Incorrect. ‘Dangerous’ may follow from it but is not the meaning. (b) capacious — Incorrect. ‘Capacious’ (roomy) is a look-alike. (c) steady — Incorrect. ‘Steady’ is the opposite. (d) ✓unpredictable — Correct.<br><strong>Rule, usage &amp; examples:</strong> Noun: caprice. Synonyms: fickle, mercurial, erratic."
+  },
+  "2": {
+   "q": "A second radio set at the post would <u>obviate</u> the need to send runners at night.",
+   "options": [
+    "make obvious",
+    "remove",
+    "increase",
+    "postpone"
+   ],
+   "ans": 1,
+   "section": 1,
+   "exp": "<strong>Answer: (b) remove.</strong> Concept: Synonym in context: obviate To obviate a need or difficulty is to remove it or make it unnecessary; preclude.<br><strong>Option-wise analysis:</strong> (a) make obvious — Incorrect. ‘Obvious’ is a look-alike but an adjective. (b) ✓remove — Correct. (c) increase — Incorrect. ‘Increase’ is the opposite effect. (d) postpone — Incorrect. ‘Postpone’ only delays the need.<br><strong>Rule, usage &amp; examples:</strong> The new bridge obviates the long detour."
+  },
+  "3": {
+   "q": "The <u>tenacious</u> defenders held the bridge for two days against repeated attacks.",
+   "options": [
+    "hesitant",
+    "tender",
+    "persistent",
+    "tense"
+   ],
+   "ans": 2,
+   "section": 1,
+   "exp": "<strong>Answer: (c) persistent.</strong> Concept: Synonym in context: tenacious Tenacious means holding firmly; not giving up easily; persistent.<br><strong>Option-wise analysis:</strong> (a) hesitant — Incorrect. ‘Hesitant’ is the opposite. (b) tender — Incorrect. ‘Tender’ is a look-alike. (c) ✓persistent — Correct. (d) tense — Incorrect. ‘Tense’ is a look-alike.<br><strong>Rule, usage &amp; examples:</strong> Noun: tenacity. Synonyms: dogged, resolute, unyielding."
+  },
+  "4": {
+   "q": "The informer was <u>ostracised</u> by the whole village after the trial.",
+   "options": [
+    "punished",
+    "shunned",
+    "praised",
+    "promoted"
+   ],
+   "ans": 1,
+   "section": 1,
+   "exp": "<strong>Answer: (b) shunned.</strong> Concept: Synonym in context: ostracise To ostracise is to exclude someone from a group; to shun.<br><strong>Option-wise analysis:</strong> (a) punished — Incorrect. ‘Punish’ is broader; ostracism is a specific social exclusion. (b) ✓shunned — Correct. (c) praised — Incorrect. ‘Praise’ is the opposite. (d) promoted — Incorrect. ‘Promote’ is unrelated.<br><strong>Rule, usage &amp; examples:</strong> From the Greek practice of voting to banish a citizen by writing his name on a potsherd (ostrakon)."
+  },
+  "5": {
+   "q": "The newspaper published a <u>vitriolic</u> attack on the minister’s handling of the crisis.",
+   "options": [
+    "bitterly hostile",
+    "vital",
+    "mild",
+    "witty"
+   ],
+   "ans": 0,
+   "section": 1,
+   "exp": "<strong>Answer: (a) bitterly hostile.</strong> Concept: Synonym in context: vitriolic Vitriolic means filled with bitter criticism or malice; scathing.<br><strong>Option-wise analysis:</strong> (a) ✓bitterly hostile — Correct. (b) vital — Incorrect. ‘Vital’ is a look-alike. (c) mild — Incorrect. ‘Mild’ is the opposite. (d) witty — Incorrect. ‘Witty’ is not the meaning; vitriol is bitter, not amusing.<br><strong>Rule, usage &amp; examples:</strong> Vitriol is an old name for sulphuric acid, hence ‘corrosive’ language."
+  },
+  "6": {
+   "q": "The <u>meticulous</u> planning of the raid left nothing to chance.",
+   "options": [
+    "methodical",
+    "painstaking",
+    "slipshod",
+    "fastidious"
+   ],
+   "ans": 2,
+   "section": 1,
+   "exp": "<strong>Answer: (c) slipshod.</strong> Concept: Antonym: meticulous Meticulous means showing great attention to detail. Its opposite is slipshod (careless).<br><strong>Option-wise analysis:</strong> (a) methodical — Incorrect. ‘Methodical’ is a near synonym. (b) painstaking — Incorrect. ‘Painstaking’ is a synonym. (c) ✓slipshod — Correct. (d) fastidious — Incorrect. ‘Fastidious’ is a near synonym.<br><strong>Rule, usage &amp; examples:</strong> Synonyms: scrupulous, thorough. Antonyms: sloppy, careless, perfunctory."
+  },
+  "7": {
+   "q": "The new commander took a <u>pragmatic</u> view of what the battalion could achieve before winter.",
+   "options": [
+    "realistic",
+    "practical",
+    "dogmatic",
+    "idealistic"
+   ],
+   "ans": 3,
+   "section": 1,
+   "exp": "<strong>Answer: (d) idealistic.</strong> Concept: Antonym: pragmatic Pragmatic means dealing with things sensibly and realistically. Its opposite is idealistic.<br><strong>Option-wise analysis:</strong> (a) realistic — Incorrect. ‘Realistic’ is a synonym. (b) practical — Incorrect. ‘Practical’ is a synonym. (c) dogmatic — Incorrect. ‘Dogmatic’ is a look-alike, not the opposite. (d) ✓idealistic — Correct.<br><strong>Rule, usage &amp; examples:</strong> Noun: pragmatism. Antonyms: impractical, visionary, theoretical."
+  },
+  "8": {
+   "q": "The <u>affluent</u> suburbs of the city were untouched by the floods.",
+   "options": [
+    "impoverished",
+    "prosperous",
+    "fluent",
+    "influential"
+   ],
+   "ans": 0,
+   "section": 1,
+   "exp": "<strong>Answer: (a) impoverished.</strong> Concept: Antonym: affluent Affluent means wealthy. Its opposite is impoverished.<br><strong>Option-wise analysis:</strong> (a) ✓impoverished — Correct. (b) prosperous — Incorrect. ‘Prosperous’ is a synonym. (c) fluent — Incorrect. ‘Fluent’ is a look-alike. (d) influential — Incorrect. ‘Influential’ is related to power, not opposite to wealth.<br><strong>Rule, usage &amp; examples:</strong> Noun: affluence. Antonyms: poor, needy, destitute."
+  },
+  "9": {
+   "q": "The argument that a bigger army always wins is plainly <u>fallacious.</u>",
+   "options": [
+    "fallible",
+    "misleading",
+    "valid",
+    "fictitious"
+   ],
+   "ans": 2,
+   "section": 1,
+   "exp": "<strong>Answer: (c) valid.</strong> Concept: Antonym: fallacious Fallacious means based on a mistaken belief or faulty reasoning. Its opposite is valid.<br><strong>Option-wise analysis:</strong> (a) fallible — Incorrect. ‘Fallible’ (able to err) is a look-alike. (b) misleading — Incorrect. ‘Misleading’ is a synonym. (c) ✓valid — Correct. (d) fictitious — Incorrect. ‘Fictitious’ (invented) is close in sense.<br><strong>Rule, usage &amp; examples:</strong> Noun: fallacy. Synonyms: erroneous, spurious, unsound."
+  },
+  "10": {
+   "q": "A general pardon granted by a government, especially for political offences",
+   "options": [
+    "amnesia",
+    "amnesty",
+    "truce",
+    "parole"
+   ],
+   "ans": 1,
+   "section": 1,
+   "exp": "<strong>Answer: (b) amnesty.</strong> Concept: One-word substitution: amnesty An amnesty is an official pardon granted to a group of people.<br><strong>Option-wise analysis:</strong> (a) amnesia — Incorrect. Amnesia is loss of memory. (b) ✓amnesty — Correct. (c) truce — Incorrect. A truce is a pause in fighting. (d) parole — Incorrect. Parole is the conditional release of one prisoner.<br><strong>Rule, usage &amp; examples:</strong> Greek amnestia, forgetfulness: the offence is officially ‘forgotten’."
+  },
+  "11": {
+   "q": "Travelling from place to place, especially to work",
+   "options": [
+    "migrant",
+    "itinerary",
+    "sedentary",
+    "itinerant"
+   ],
+   "ans": 3,
+   "section": 1,
+   "exp": "<strong>Answer: (d) itinerant.</strong> Concept: One-word substitution: itinerant Itinerant describes someone who travels from place to place, especially for work.<br><strong>Option-wise analysis:</strong> (a) migrant — Incorrect. A migrant moves to settle elsewhere, not continuously. (b) itinerary — Incorrect. An itinerary is a planned route. (c) sedentary — Incorrect. Sedentary means sitting a lot; the opposite. (d) ✓itinerant — Correct.<br><strong>Rule, usage &amp; examples:</strong> an itinerant trader, an itinerant preacher."
+  },
+  "12": {
+   "q": "The killing of a king",
+   "options": [
+    "genocide",
+    "regicide",
+    "patricide",
+    "homicide"
+   ],
+   "ans": 1,
+   "section": 1,
+   "exp": "<strong>Answer: (b) regicide.</strong> Concept: One-word substitution: regicide Regicide is the killing of a king.<br><strong>Option-wise analysis:</strong> (a) genocide — Incorrect. Genocide is the killing of a whole people. (b) ✓regicide — Correct. (c) patricide — Incorrect. Patricide is the killing of one’s father. (d) homicide — Incorrect. Homicide is the killing of any person.<br><strong>Rule, usage &amp; examples:</strong> Latin rex, regis (king) + -cide (killing)."
+  },
+  "13": {
+   "q": "A lover of books",
+   "options": [
+    "librarian",
+    "bibliographer",
+    "philologist",
+    "bibliophile"
+   ],
+   "ans": 3,
+   "section": 1,
+   "exp": "<strong>Answer: (d) bibliophile.</strong> Concept: One-word substitution: bibliophile A bibliophile loves or collects books.<br><strong>Option-wise analysis:</strong> (a) librarian — Incorrect. A librarian manages a library. (b) bibliographer — Incorrect. A bibliographer lists books on a subject. (c) philologist — Incorrect. A philologist studies languages. (d) ✓bibliophile — Correct.<br><strong>Rule, usage &amp; examples:</strong> Greek biblion (book) + philos (loving)."
+  },
+  "14": {
+   "q": "BRICK : WALL :: LINK : ?",
+   "options": [
+    "iron",
+    "ring",
+    "chain",
+    "anchor"
+   ],
+   "ans": 2,
+   "section": 1,
+   "exp": "<strong>Answer: (c) chain.</strong> Concept: Analogy: unit and the whole it builds Many bricks make a wall; many links make a chain.<br><strong>Option-wise analysis:</strong> (a) iron — Incorrect. Iron is the material. (b) ring — Incorrect. A ring is a single link. (c) ✓chain — Correct. (d) anchor — Incorrect. An anchor may hang on a chain but is not made of links.<br><strong>Rule, usage &amp; examples:</strong> Relation: repeated unit : structure made of it."
+  },
+  "15": {
+   "q": "ARCHITECT : BLUEPRINT :: COMPOSER : ?",
+   "options": [
+    "score",
+    "orchestra",
+    "concert",
+    "melody"
+   ],
+   "ans": 0,
+   "section": 1,
+   "exp": "<strong>Answer: (a) score.</strong> Concept: Analogy: creator and the plan of the work An architect sets out a building in a blueprint; a composer sets out music in a score.<br><strong>Option-wise analysis:</strong> (a) ✓score — Correct. (b) orchestra — Incorrect. An orchestra performs the music. (c) concert — Incorrect. A concert is the performance. (d) melody — Incorrect. A melody is part of the music, not its written plan.<br><strong>Rule, usage &amp; examples:</strong> Relation: creator : written plan of the work."
+  },
+  "16": {
+   "q": "OBSTINATE : PERSUADE :: INSCRUTABLE : ?",
+   "options": [
+    "obey",
+    "understand",
+    "see",
+    "defeat"
+   ],
+   "ans": 1,
+   "section": 1,
+   "exp": "<strong>Answer: (b) understand.</strong> Concept: Analogy: quality and what it makes difficult An obstinate person is hard to persuade; an inscrutable person is hard to understand.<br><strong>Option-wise analysis:</strong> (a) obey — Incorrect. Inscrutability has nothing to do with obeying. (b) ✓understand — Correct. (c) see — Incorrect. Inscrutable people are not hard to see. (d) defeat — Incorrect. Inscrutability is not about being hard to defeat.<br><strong>Rule, usage &amp; examples:</strong> Relation: trait : the action it resists."
+  },
+  "17": {
+   "q": "The bill became law when it received the President’s ________.",
+   "options": [
+    "absent",
+    "ascent",
+    "accent",
+    "assent"
+   ],
+   "ans": 3,
+   "section": 1,
+   "exp": "<strong>Answer: (d) assent.</strong> Concept: Confusables: assent versus ascent Assent is agreement or approval. Ascent is a climb.<br><strong>Option-wise analysis:</strong> (a) absent — Incorrect. Absent means not present. (b) ascent — Incorrect. Ascent means climb. (c) accent — Incorrect. Accent is a way of speaking. (d) ✓assent — Correct.<br><strong>Rule, usage &amp; examples:</strong> The bill received the President’s assent. The ascent of the peak took six hours."
+  },
+  "18": {
+   "q": "Candidates went from door to door to ________ for votes.",
+   "options": [
+    "cancel",
+    "canvas",
+    "canvass",
+    "convey"
+   ],
+   "ans": 2,
+   "section": 1,
+   "exp": "<strong>Answer: (c) canvass.</strong> Concept: Confusables: canvass versus canvas To canvass (double s) is to seek votes or opinions. Canvas is strong cloth.<br><strong>Option-wise analysis:</strong> (a) cancel — Incorrect. Cancel does not fit ‘for votes’. (b) canvas — Incorrect. Canvas is a noun for cloth. (c) ✓canvass — Correct. (d) convey — Incorrect. Convey means carry.<br><strong>Rule, usage &amp; examples:</strong> a canvas tent; canvass the voters."
+  },
+  "19": {
+   "q": "A new vehicle begins to ________ the moment it leaves the showroom.",
+   "options": [
+    "depreciate",
+    "deprecate",
+    "appreciate",
+    "desecrate"
+   ],
+   "ans": 0,
+   "section": 1,
+   "exp": "<strong>Answer: (a) depreciate.</strong> Concept: Confusables: depreciate versus deprecate To depreciate is to fall in value. To deprecate is to express disapproval of.<br><strong>Option-wise analysis:</strong> (a) ✓depreciate — Correct. (b) deprecate — Incorrect. Deprecate means disapprove of; a vehicle cannot disapprove. (c) appreciate — Incorrect. Appreciate means rise in value, the opposite. (d) desecrate — Incorrect. Desecrate means treat a sacred thing with disrespect.<br><strong>Rule, usage &amp; examples:</strong> self-deprecating (modest about oneself); depreciation (loss of value)."
+  },
+  "20": {
+   "q": "Every section ________ the signallers had reached the rendezvous by midnight.",
+   "options": [
+    "accept",
+    "except",
+    "expect",
+    "excerpt"
+   ],
+   "ans": 1,
+   "section": 1,
+   "exp": "<strong>Answer: (b) except.</strong> Concept: Confusables: except versus accept Except means ‘apart from’. Accept means receive or agree to.<br><strong>Option-wise analysis:</strong> (a) accept — Incorrect. Accept is a verb. (b) ✓except — Correct. (c) expect — Incorrect. Expect means anticipate. (d) excerpt — Incorrect. Excerpt is an extract.<br><strong>Rule, usage &amp; examples:</strong> Everyone except me; accept an offer."
+  },
+  "21": {
+   "q": "In which sentence does ‘bear’ mean ‘tolerate’?",
+   "options": [
+    "The old colonel could not bear careless saluting.",
+    "The mules bear the guns up the mountain.",
+    "These apple trees bear fruit only every second year.",
+    "At the fork, bear left towards the river."
+   ],
+   "ans": 0,
+   "section": 1,
+   "exp": "<strong>Answer: (a) The old colonel could not bear careless saluting.</strong> Concept: Multiple meanings: bear = tolerate In the first sentence bear means tolerate or endure.<br><strong>Option-wise analysis:</strong> (a) ✓The old colonel could not bear careless saluting. — Correct. (b) The mules bear the guns up the mountain. — Incorrect. Here it means carry. (c) These apple trees bear fruit only every second year. — Incorrect. Here it means produce (fruit). (d) At the fork, bear left towards the river. — Incorrect. Here it means turn in a direction.<br><strong>Rule, usage &amp; examples:</strong> Other senses: bear in mind, bear witness, bear a resemblance."
+  },
+  "22": {
+   "q": "The word ‘<u>drill</u>’ in ‘Every soldier must know the drill for a gas attack’ means",
+   "options": [
+    "a machine for sowing seed",
+    "a tool for boring holes",
+    "a strong cotton cloth",
+    "a routine procedure"
+   ],
+   "ans": 3,
+   "section": 1,
+   "exp": "<strong>Answer: (d) a routine procedure.</strong> Concept: Multiple meanings: drill (noun) = a practised routine Here drill means a routine procedure practised until it becomes automatic.<br><strong>Option-wise analysis:</strong> (a) a machine for sowing seed — Incorrect. That is drill as a machine for sowing seed. (b) a tool for boring holes — Incorrect. That is drill as a tool for boring holes. (c) a strong cotton cloth — Incorrect. That is drill as strong cotton cloth. (d) ✓a routine procedure — Correct.<br><strong>Rule, usage &amp; examples:</strong> fire drill, parade-ground drill; also verb: drill the recruits."
+  },
+  "23": {
+   "q": "In which sentence is ‘notorious’ used correctly?",
+   "options": [
+    "She was a notorious teacher whose pupils adored her.",
+    "He is a notorious war hero, loved by all.",
+    "The pass is notorious for sudden avalanches.",
+    "Raman was a notorious scientist who won the Nobel Prize."
+   ],
+   "ans": 2,
+   "section": 1,
+   "exp": "<strong>Answer: (c) The pass is notorious for sudden avalanches.</strong> Concept: Precise usage: notorious (famous for something bad) Notorious means well known for something bad. Only the first sentence uses it correctly.<br><strong>Option-wise analysis:</strong> (a) She was a notorious teacher whose pupils adored her. — Incorrect. A kind teacher is celebrated, not notorious. (b) He is a notorious war hero, loved by all. — Incorrect. A war hero is renowned, not notorious. (c) ✓The pass is notorious for sudden avalanches. — Correct. (d) Raman was a notorious scientist who won the Nobel Prize. — Incorrect. A famous scientist is eminent, not notorious.<br><strong>Rule, usage &amp; examples:</strong> notorious (bad fame) versus renowned, celebrated, famous (good fame)."
+  },
+  "24": {
+   "q": "The general seized power in a bloodless coup <u>d’état.</u>",
+   "options": [
+    "sudden seizure of government",
+    "general election",
+    "peace treaty",
+    "popular uprising"
+   ],
+   "ans": 0,
+   "section": 1,
+   "exp": "<strong>Answer: (a) sudden seizure of government.</strong> Concept: Foreign expression: coup d’état (French) A coup d’état is a sudden, often violent seizure of government power.<br><strong>Option-wise analysis:</strong> (a) ✓sudden seizure of government — Correct. (b) general election — Incorrect. It is not an election. (c) peace treaty — Incorrect. It is not a treaty. (d) popular uprising — Incorrect. It is not a revolution of the whole people, though it may be called one.<br><strong>Rule, usage &amp; examples:</strong> Literally ‘blow of the state’. Often shortened to coup."
+  },
+  "25": {
+   "q": "The officers trust their men, and <u>vice versa.</u>",
+   "options": [
+    "in addition",
+    "on the contrary",
+    "the other way round",
+    "by mistake"
+   ],
+   "ans": 2,
+   "section": 1,
+   "exp": "<strong>Answer: (c) the other way round.</strong> Concept: Foreign expression: vice versa (Latin) Vice versa means with the order reversed.<br><strong>Option-wise analysis:</strong> (a) in addition — Incorrect. It does not mean ‘in addition’. (b) on the contrary — Incorrect. It does not mean ‘on the contrary’. (c) ✓the other way round — Correct. (d) by mistake — Incorrect. It does not mean ‘by mistake’.<br><strong>Rule, usage &amp; examples:</strong> The officers trust the men, and vice versa. SECTION B · GRAMMAR AND ERROR DETECTION"
+  },
+  "26": {
+   "q": "<u>During the selection course,</u> (a) <u>candidates are expected</u> (b) <u>to abstain of alcohol.</u> (c) No error (d)",
+   "options": [
+    "During the selection course,",
+    "candidates are expected",
+    "to abstain of alcohol.",
+    "No error"
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) to abstain of alcohol.</strong> Concept: Abstain from Abstain is followed by from: abstain from alcohol.<br><strong>Option-wise analysis:</strong> (a) During the selection course, — Correct. (b) candidates are expected — Correct. (c) ✓to abstain of alcohol. — Contains the error: abstain of alcohol → abstain from alcohol. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> abstain from, refrain from, desist from, prohibit from."
+  },
+  "27": {
+   "q": "<u>The alms was distributed</u> (a) <u>among the poor</u> (b) <u>outside the temple gate.</u> (c) No error (d)",
+   "options": [
+    "The alms was distributed",
+    "among the poor",
+    "outside the temple gate.",
+    "No error"
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) The alms was distributed.</strong> Concept: Alms is plural Alms (charity given to the poor) is plural in form and takes a plural verb: The alms were distributed.<br><strong>Option-wise analysis:</strong> (a) ✓The alms was distributed — Contains the error: The alms was → The alms were. (b) among the poor — Correct. (c) outside the temple gate. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> Plural in form and use: alms, thanks, wages, riches, premises."
+  },
+  "28": {
+   "q": "<u>The new adjutant</u> (a) <u>is not yet conversant to</u> (b) <u>the procedures of the battalion.</u> (c) No error (d)",
+   "options": [
+    "The new adjutant",
+    "is not yet conversant to",
+    "the procedures of the battalion.",
+    "No error"
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) is not yet conversant to.</strong> Concept: Conversant with One is conversant with a subject or procedure.<br><strong>Option-wise analysis:</strong> (a) The new adjutant — Correct. (b) ✓is not yet conversant to — Contains the error: conversant to → conversant with. (c) the procedures of the battalion. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> conversant with, familiar with, acquainted with."
+  },
+  "29": {
+   "q": "<u>The headquarters of the corps</u> (a) <u>is located</u> (b) <u>in a converted palace.</u> (c) No error (d)",
+   "options": [
+    "The headquarters of the corps",
+    "is located",
+    "in a converted palace.",
+    "No error"
+   ],
+   "ans": 3,
+   "section": 2,
+   "exp": "<strong>Answer: (d) No error.</strong> Concept: Headquarters as a single place (no error) Headquarters may take a singular verb when it means one place. The sentence is correct.<br><strong>Option-wise analysis:</strong> (a) The headquarters of the corps — Correct. (b) is located — Correct. (c) in a converted palace. — Correct. (d) ✓No error — Correct answer: there is no error.<br><strong>Rule, usage &amp; examples:</strong> The headquarters is in Delhi (one place) / The headquarters have issued orders (the staff)."
+  },
+  "30": {
+   "q": "<u>Three enemy aircrafts were</u> (a) <u>shot down</u> (b) <u>over the valley that afternoon.</u> (c) No error (d)",
+   "options": [
+    "Three enemy aircrafts were",
+    "shot down",
+    "over the valley that afternoon.",
+    "No error"
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) Three enemy aircrafts were.</strong> Concept: Aircraft has the same form in the plural Aircraft is unchanged in the plural: three enemy aircraft.<br><strong>Option-wise analysis:</strong> (a) ✓Three enemy aircrafts were — Contains the error: aircrafts → aircraft. (b) shot down — Correct. (c) over the valley that afternoon. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> Unchanged plurals: aircraft, deer, sheep, species, series."
+  },
+  "31": {
+   "q": "<u>The old soldier</u> (a) <u>was always</u> (b) <u>proud for his regiment.</u> (c) No error (d)",
+   "options": [
+    "The old soldier",
+    "was always",
+    "proud for his regiment.",
+    "No error"
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) proud for his regiment.</strong> Concept: Proud of One is proud of something, not proud for.<br><strong>Option-wise analysis:</strong> (a) The old soldier — Correct. (b) was always — Correct. (c) ✓proud for his regiment. — Contains the error: proud for → proud of. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> proud of, fond of, ashamed of, aware of, capable of."
+  },
+  "32": {
+   "q": "<u>The rations</u> (a) <u>were sufficient enough</u> (b) <u>for only three more days.</u> (c) No error (d)",
+   "options": [
+    "The rations",
+    "were sufficient enough",
+    "for only three more days.",
+    "No error"
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) were sufficient enough.</strong> Concept: Redundancy: sufficient enough Sufficient already means ‘enough’; use one or the other.<br><strong>Option-wise analysis:</strong> (a) The rations — Correct. (b) ✓were sufficient enough — Contains the error: sufficient enough → sufficient. (c) for only three more days. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> Other redundancies: return back, repeat again, final outcome, each and every."
+  },
+  "33": {
+   "q": "<u>Repeat the order again</u> (a) <u>so that every section commander</u> (b) <u>hears it clearly.</u> (c) No error (d)",
+   "options": [
+    "Repeat the order again",
+    "so that every section commander",
+    "hears it clearly.",
+    "No error"
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) Repeat the order again.</strong> Concept: Redundancy: repeat again Repeat already means ‘say again’; again is superfluous.<br><strong>Option-wise analysis:</strong> (a) ✓Repeat the order again — Contains the error: Repeat the order again → Repeat the order. (b) so that every section commander — Correct. (c) hears it clearly. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> Similar: revert back, ascend up, descend down."
+  },
+  "34": {
+   "q": "<u>Measles is still a dangerous disease</u> (a) <u>among the children</u> (b) <u>of the remote hill villages.</u> (c) No error (d)",
+   "options": [
+    "Measles is still a dangerous disease",
+    "among the children",
+    "of the remote hill villages.",
+    "No error"
+   ],
+   "ans": 3,
+   "section": 2,
+   "exp": "<strong>Answer: (d) No error.</strong> Concept: Measles takes a singular verb (no error) Measles is the name of one disease and takes a singular verb. The sentence is correct.<br><strong>Option-wise analysis:</strong> (a) Measles is still a dangerous disease — Correct. (b) among the children — Correct. (c) of the remote hill villages. — Correct. (d) ✓No error — Correct answer: there is no error.<br><strong>Rule, usage &amp; examples:</strong> Also singular: mumps, rickets, news, physics, billiards."
+  },
+  "35": {
+   "q": "<u>On leave, he had grown</u> (a) <u>so lazy that he was</u> (b) <u>addicted with sleeping till noon.</u> (c) No error (d)",
+   "options": [
+    "On leave, he had grown",
+    "so lazy that he was",
+    "addicted with sleeping till noon.",
+    "No error"
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) addicted with sleeping till noon.</strong> Concept: Addicted to + gerund In addicted to, to is a preposition and takes a noun or gerund: addicted to sleeping late.<br><strong>Option-wise analysis:</strong> (a) On leave, he had grown — Correct. (b) so lazy that he was — Correct. (c) ✓addicted with sleeping till noon. — Contains the error: addicted with sleeping → addicted to sleeping. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> addicted to, accustomed to, devoted to, given to + noun/-ing."
+  },
+  "36": {
+   "q": "<u>Without a map,</u> (a) <u>the patrol cannot be able to find</u> (b) <u>the rendezvous before dawn.</u> (c) No error (d)",
+   "options": [
+    "Without a map,",
+    "the patrol cannot be able to find",
+    "the rendezvous before dawn.",
+    "No error"
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) the patrol cannot be able to find.</strong> Concept: Cannot be able: double modal Can already expresses ability; cannot be able doubles it. Use cannot find or will not be able to find.<br><strong>Option-wise analysis:</strong> (a) Without a map, — Correct. (b) ✓the patrol cannot be able to find — Contains the error: cannot be able to find → cannot find / will not be able to find. (c) the rendezvous before dawn. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> be able to replaces can where can has no form: will be able to, has been able to."
+  },
+  "37": {
+   "q": "<u>Everyone except I</u> (a) <u>had been told</u> (b) <u>about the change of plan.</u> (c) No error (d)",
+   "options": [
+    "Everyone except I",
+    "had been told",
+    "about the change of plan.",
+    "No error"
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) Everyone except I.</strong> Concept: Except + object pronoun Except is a preposition here and takes the object case: except me.<br><strong>Option-wise analysis:</strong> (a) ✓Everyone except I — Contains the error: except I → except me. (b) had been told — Correct. (c) about the change of plan. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> between you and me, except him, but for her."
+  },
+  "38": {
+   "q": "<u>The villagers were asked</u> (a) <u>by the police</u> (b) <u>to desist to blocking the road.</u> (c) No error (d)",
+   "options": [
+    "The villagers were asked",
+    "by the police",
+    "to desist to blocking the road.",
+    "No error"
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) to desist to blocking the road.</strong> Concept: Desist from Desist is followed by from + gerund.<br><strong>Option-wise analysis:</strong> (a) The villagers were asked — Correct. (b) by the police — Correct. (c) ✓to desist to blocking the road. — Contains the error: desist to blocking → desist from blocking. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> desist from, refrain from, abstain from."
+  },
+  "39": {
+   "q": "<u>The only means of escape</u> (a) <u>was</u> (b) <u>a narrow tunnel under the wall.</u> (c) No error (d)",
+   "options": [
+    "The only means of escape",
+    "was",
+    "a narrow tunnel under the wall.",
+    "No error"
+   ],
+   "ans": 3,
+   "section": 2,
+   "exp": "<strong>Answer: (d) No error.</strong> Concept: Means (one method) with a singular verb (no error) Means has the same form in the singular and plural. One method of escape is meant, so was is correct.<br><strong>Option-wise analysis:</strong> (a) The only means of escape — Correct. (b) was — Correct. (c) a narrow tunnel under the wall. — Correct. (d) ✓No error — Correct answer: there is no error.<br><strong>Rule, usage &amp; examples:</strong> The only means of transport was a mule. All possible means have been tried."
+  },
+  "40": {
+   "q": "<u>The unit was ordered</u> (a) <u>to dispose off</u> (b) <u>the unserviceable ammunition.</u> (c) No error (d)",
+   "options": [
+    "The unit was ordered",
+    "to dispose off",
+    "the unserviceable ammunition.",
+    "No error"
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) to dispose off.</strong> Concept: Dispose of The verb is dispose of (get rid of). Off is a common spelling error.<br><strong>Option-wise analysis:</strong> (a) The unit was ordered — Correct. (b) ✓to dispose off — Contains the error: dispose off → dispose of. (c) the unserviceable ammunition. — Correct. (d) No error — Wrong, because one of the underlined parts contains an error.<br><strong>Rule, usage &amp; examples:</strong> dispose of, get rid of, do away with."
+  },
+  "41": {
+   "q": "Consider the following sentences:<br>1. The eagle flew away when the sentry moved.<br>2. The river flew into the sea near the old fort.<br>3. He bade his comrades farewell at the station.<br>4. The sun shone brightly on the parade ground. Which of the sentences given above is/are correct?",
+   "options": [
+    "1, 2, 3 and 4",
+    "1 and 3 only",
+    "3 and 4 only",
+    "1, 3 and 4"
+   ],
+   "ans": 3,
+   "section": 2,
+   "exp": "<strong>Answer: (d) 1, 3 and 4.</strong> Concept: Irregular verbs that are often confused Sentence 1 is correct (fly – flew). Sentence 2 is wrong: rivers flow – flowed. Sentence 3 is correct (bid – bade farewell). Sentence 4 is correct (shine – shone).<br><strong>Option-wise analysis:</strong> (a) 1, 2, 3 and 4 — Incorrect. Sentence 2 is wrong. (b) 1 and 3 only — Incorrect. Sentence 4 is also correct. (c) 3 and 4 only — Incorrect. Sentence 1 is also correct. (d) ✓1, 3 and 4 — Correct. 1, 3 and 4.<br><strong>Rule, usage &amp; examples:</strong> fly – flew – flown; flow – flowed – flowed."
+  },
+  "42": {
+   "q": "Consider the following sentences:<br>1. The first innings was declared closed at lunch.<br>2. The deer were grazing near the stream.<br>3. This species of pheasant is now rare.<br>4. He received a summon from the court. Which of the sentences given above is/are incorrect?",
+   "options": [
+    "3 and 4 only",
+    "4 only",
+    "1 and 4 only",
+    "2 and 4 only"
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) 4 only.</strong> Concept: Nouns with unusual singular and plural forms Sentences 1, 2 and 3 are correct: innings and species are singular here, and deer is plural here. Sentence 4 is wrong: the singular is a summons.<br><strong>Option-wise analysis:</strong> (a) 3 and 4 only — Incorrect. Sentence 3 is correct. (b) ✓4 only — Correct. Only 4. (c) 1 and 4 only — Incorrect. Sentence 1 is correct. (d) 2 and 4 only — Incorrect. Sentence 2 is correct.<br><strong>Rule, usage &amp; examples:</strong> a summons (plural summonses); an innings; one deer, two deer."
+  },
+  "43": {
+   "q": "Consider the following sentences:<br>1. He is capable of leading a company.<br>2. She is ashamed for her conduct.<br>3. We can always rely on him.<br>4. He was deprived from his rights. Which of the sentences given above is/are incorrect?",
+   "options": [
+    "2, 3 and 4",
+    "2 only",
+    "2 and 4 only",
+    "1, 2 and 4"
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) 2 and 4 only.</strong> Concept: Adjective and verb + preposition Sentence 1 is correct (capable of). Sentence 2 is wrong: ashamed of. Sentence 3 is correct (rely on). Sentence 4 is wrong: deprived of.<br><strong>Option-wise analysis:</strong> (a) 2, 3 and 4 — Incorrect. Sentence 3 is correct. (b) 2 only — Incorrect. Sentence 4 is also wrong. (c) ✓2 and 4 only — Correct. 2 and 4 only. (d) 1, 2 and 4 — Incorrect. Sentence 1 is correct.<br><strong>Rule, usage &amp; examples:</strong> capable of, ashamed of, deprived of, rely on, depend on."
+  },
+  "44": {
+   "q": "Consider the following sentences:<br>1. He is an MLA from Sikkim.<br>2. She is a European.<br>3. He gave me an one-rupee coin.<br>4. It was a unique experience. Which of the sentences given above is/are correct?",
+   "options": [
+    "1, 2 and 4",
+    "1 and 4 only",
+    "1 and 2 only",
+    "1, 2, 3 and 4"
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) 1, 2 and 4.</strong> Concept: A or an by sound Sentence 1 is correct (an MLA: ‘em’ sound). Sentence 2 is correct (a European: ‘yoo’ sound). Sentence 3 is wrong: one begins with a ‘w’ sound, so a one-rupee coin. Sentence 4 is correct.<br><strong>Option-wise analysis:</strong> (a) ✓1, 2 and 4 — Correct. 1, 2 and 4. (b) 1 and 4 only — Incorrect. Sentence 4 is also correct. (c) 1 and 2 only — Incorrect. Sentence 2 is also correct. (d) 1, 2, 3 and 4 — Incorrect. Sentence 3 is wrong.<br><strong>Rule, usage &amp; examples:</strong> The article follows the first sound, not the first letter."
+  },
+  "45": {
+   "q": "The sentry said to me, “Where are you going?” Select the correct indirect form.",
+   "options": [
+    "The sentry asked me where was I going.",
+    "The sentry asked me where I was going.",
+    "The sentry asked me where I am going.",
+    "The sentry said me that where I was going."
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) The sentry asked me where I was going.</strong> Concept: Indirect speech: wh-question Where are you going? → asked me where I was going: statement order, backshift, pronoun change, no question mark.<br><strong>Option-wise analysis:</strong> (a) The sentry asked me where was I going. — Incorrect. Question order (was I) is kept. (b) ✓The sentry asked me where I was going. — Correct. (c) The sentry asked me where I am going. — Incorrect. The tense is not backshifted. (d) The sentry said me that where I was going. — Incorrect. said me is wrong, and the question is lost.<br><strong>Rule, usage &amp; examples:</strong> Reported wh-questions keep the wh-word and use statement order."
+  },
+  "46": {
+   "q": "Select the passive form of: ‘They will announce the results tomorrow.’",
+   "options": [
+    "The results will be announcing tomorrow.",
+    "The results will announced tomorrow.",
+    "The results are announced tomorrow.",
+    "The results will be announced tomorrow."
+   ],
+   "ans": 3,
+   "section": 2,
+   "exp": "<strong>Answer: (d) The results will be announced tomorrow.</strong> Concept: Passive of the simple future They will announce the results tomorrow → The results will be announced tomorrow.<br><strong>Option-wise analysis:</strong> (a) The results will be announcing tomorrow. — Incorrect. will be announcing is active. (b) The results will announced tomorrow. — Incorrect. will announced drops be. (c) The results are announced tomorrow. — Incorrect. are announced changes the tense. (d) ✓The results will be announced tomorrow. — Correct.<br><strong>Rule, usage &amp; examples:</strong> will + be + past participle."
+  },
+  "47": {
+   "q": "The colonel said to the cadet, “Bravo! You have done well.” Select the correct indirect form.",
+   "options": [
+    "The colonel said that bravo the cadet had done well.",
+    "The colonel exclaimed with sorrow that the cadet had done well.",
+    "The colonel applauded the cadet, saying that he had done well.",
+    "The colonel applauded the cadet that you have done well."
+   ],
+   "ans": 2,
+   "section": 2,
+   "exp": "<strong>Answer: (c) The colonel applauded the cadet, saying that he had done well.</strong> Concept: Indirect speech: an exclamation of praise Bravo! expresses praise. It is reported with a verb such as applauded, followed by the reason.<br><strong>Option-wise analysis:</strong> (a) The colonel said that bravo the cadet had done well. — Incorrect. said that bravo reports the exclamation word itself, which is wrong. (b) The colonel exclaimed with sorrow that the cadet had done well. — Incorrect. exclaimed with sorrow misreads Bravo. (c) ✓The colonel applauded the cadet, saying that he had done well. — Correct. (d) The colonel applauded the cadet that you have done well. — Incorrect. The tense and pronoun are not changed.<br><strong>Rule, usage &amp; examples:</strong> Alas! → exclaimed with sorrow; Hurrah! → exclaimed with joy; Bravo! → applauded."
+  },
+  "48": {
+   "q": "Combine: ‘The soldier was wounded. He continued to fight.’",
+   "options": [
+    "Though wounded, but the soldier continued to fight.",
+    "Because wounded, the soldier continued to fight.",
+    "Being wounded, the soldier continued to fight.",
+    "Though wounded, the soldier continued to fight."
+   ],
+   "ans": 3,
+   "section": 2,
+   "exp": "<strong>Answer: (d) Though wounded, the soldier continued to fight.</strong> Concept: Synthesis with a concessive participle Though wounded (= though he was wounded) keeps the concession in one simple sentence.<br><strong>Option-wise analysis:</strong> (a) Though wounded, but the soldier continued to fight. — Incorrect. Though … but doubles the conjunction. (b) Because wounded, the soldier continued to fight. — Incorrect. Because turns concession into cause. (c) Being wounded, the soldier continued to fight. — Incorrect. Being wounded suggests the wound was the reason he fought on. (d) ✓Though wounded, the soldier continued to fight. — Correct.<br><strong>Rule, usage &amp; examples:</strong> Though/Although/While + past participle: Though tired, he kept going."
+  },
+  "49": {
+   "q": "Select the passive form of: ‘It is impossible to do this.’",
+   "options": [
+    "This cannot be done.",
+    "This is impossible to be done.",
+    "This cannot do.",
+    "This could not be done."
+   ],
+   "ans": 0,
+   "section": 2,
+   "exp": "<strong>Answer: (a) This cannot be done.</strong> Concept: Passive of an impersonal infinitive sentence It is impossible to do this → This cannot be done: the impossibility becomes cannot, and the infinitive becomes passive.<br><strong>Option-wise analysis:</strong> (a) ✓This cannot be done. — Correct. (b) This is impossible to be done. — Incorrect. is impossible to be done is clumsy and not standard. (c) This cannot do. — Incorrect. cannot do is active with a wrong subject. (d) This could not be done. — Incorrect. could not be done changes the time.<br><strong>Rule, usage &amp; examples:</strong> It is possible to finish it → It can be finished."
+  },
+  "50": {
+   "q": "Select the negative form of: ‘Only the brave deserve the honour.’",
+   "options": [
+    "The brave do not deserve the honour.",
+    "None but the brave deserve the honour.",
+    "None of the brave deserve the honour.",
+    "Not only the brave deserve the honour."
+   ],
+   "ans": 1,
+   "section": 2,
+   "exp": "<strong>Answer: (b) None but the brave deserve the honour.</strong> Concept: Affirmative to negative: Only → None but Only the brave deserve → None but the brave deserve: the meaning is kept, the form becomes negative.<br><strong>Option-wise analysis:</strong> (a) The brave do not deserve the honour. — Incorrect. It reverses the meaning. (b) ✓None but the brave deserve the honour. — Correct. (c) None of the brave deserve the honour. — Incorrect. It changes the meaning. (d) Not only the brave deserve the honour. — Incorrect. Not only introduces an addition.<br><strong>Rule, usage &amp; examples:</strong> Only he can do it → None but he can do it / No one except him can do it. SECTION C · SENTENCE IMPROVEMENT AND COMPLETION"
+  },
+  "51": {
+   "q": "The new nursing officer <u>is having two</u> brothers in the Navy.",
+   "options": [
+    "had two brothers",
+    "is having got two brothers",
+    "has two brothers",
+    "No improvement"
+   ],
+   "ans": 2,
+   "section": 3,
+   "exp": "<strong>Answer: (c) has two brothers.</strong> Concept: Stative have (possession): no continuous Have meaning ‘possess’ is not used in the continuous: She has two brothers.<br><strong>Option-wise analysis:</strong> (a) had two brothers — Incorrect. had changes the time. (b) is having got two brothers — Incorrect. is having got is ungrammatical. (c) ✓has two brothers — Correct. (d) No improvement — Incorrect. The underlined part contains an error, so it needs improvement.<br><strong>Rule, usage &amp; examples:</strong> have (action) may be continuous: We are having lunch."
+  },
+  "52": {
+   "q": "His grandfather <u>was died in the battle</u> of Kohima in 1944.",
+   "options": [
+    "was dead in the battle",
+    "died in the battle",
+    "had been died in the battle",
+    "No improvement"
+   ],
+   "ans": 1,
+   "section": 3,
+   "exp": "<strong>Answer: (b) died in the battle.</strong> Concept: Die is intransitive and has no passive Die cannot be passive: He died, not He was died.<br><strong>Option-wise analysis:</strong> (a) was dead in the battle — Incorrect. was dead in describes a state, not the event. (b) ✓died in the battle — Correct. (c) had been died in the battle — Incorrect. had been died is still passive. (d) No improvement — Incorrect. The underlined part contains an error, so it needs improvement.<br><strong>Rule, usage &amp; examples:</strong> Intransitive verbs (die, happen, occur, arrive) have no passive."
+  },
+  "53": {
+   "q": "The spokesman <u>refrained to comment</u> on the inquiry until it was complete.",
+   "options": [
+    "refrained from commenting",
+    "refrained to commenting",
+    "refrained of commenting",
+    "No improvement"
+   ],
+   "ans": 0,
+   "section": 3,
+   "exp": "<strong>Answer: (a) refrained from commenting.</strong> Concept: Refrain from + gerund Refrain is followed by from + gerund.<br><strong>Option-wise analysis:</strong> (a) ✓refrained from commenting — Correct. (b) refrained to commenting — Incorrect. refrained to commenting mixes forms. (c) refrained of commenting — Incorrect. refrained of commenting is wrong. (d) No improvement — Incorrect. The underlined part contains an error, so it needs improvement.<br><strong>Rule, usage &amp; examples:</strong> refrain from, abstain from, desist from."
+  },
+  "54": {
+   "q": "The adjutant has <u>lot of work</u> before the annual inspection.",
+   "options": [
+    "the lot of work",
+    "lots work",
+    "a lot of work",
+    "No improvement"
+   ],
+   "ans": 2,
+   "section": 3,
+   "exp": "<strong>Answer: (c) a lot of work.</strong> Concept: A lot of The quantifier is a lot of; the article cannot be dropped.<br><strong>Option-wise analysis:</strong> (a) the lot of work — Incorrect. the lot of changes the meaning. (b) lots work — Incorrect. lots work drops of. (c) ✓a lot of work — Correct. (d) No improvement — Incorrect. The underlined part contains an error, so it needs improvement.<br><strong>Rule, usage &amp; examples:</strong> a lot of / lots of + noun."
+  },
+  "55": {
+   "q": "We <u>waited him</u> at the station for over an hour.",
+   "options": [
+    "waited for him",
+    "waited on him",
+    "awaited for him",
+    "No improvement"
+   ],
+   "ans": 0,
+   "section": 3,
+   "exp": "<strong>Answer: (a) waited for him.</strong> Concept: Wait for someone Wait takes for before the person or thing awaited.<br><strong>Option-wise analysis:</strong> (a) ✓waited for him — Correct. (b) waited on him — Incorrect. waited on means served. (c) awaited for him — Incorrect. awaited for is wrong; await takes no preposition. (d) No improvement — Incorrect. The underlined part contains an error, so it needs improvement.<br><strong>Rule, usage &amp; examples:</strong> wait for someone; await someone (formal)."
+  },
+  "56": {
+   "q": "The patrol <u>set out at first light</u> and reached the ridge by noon.",
+   "options": [
+    "set out at first lights",
+    "set out on first light",
+    "set out in first light",
+    "No improvement"
+   ],
+   "ans": 3,
+   "section": 3,
+   "exp": "<strong>Answer: (d) No improvement.</strong> Concept: At first light (no improvement) At first light is the standard expression for dawn. The sentence is correct.<br><strong>Option-wise analysis:</strong> (a) set out at first lights — Incorrect. first lights is wrong. (b) set out on first light — Incorrect. on first light uses the wrong preposition. (c) set out in first light — Incorrect. in first light is not the idiom. (d) ✓No improvement — Correct. The sentence needs no improvement.<br><strong>Rule, usage &amp; examples:</strong> at dawn, at daybreak, at first light, at dusk."
+  },
+  "57": {
+   "q": "After six months on the glacier, every man yearned <u>to home.</u>",
+   "options": [
+    "yearned at home",
+    "yearned for home",
+    "yearned of home",
+    "No improvement"
+   ],
+   "ans": 1,
+   "section": 3,
+   "exp": "<strong>Answer: (b) yearned for home.</strong> Concept: Yearn for Yearn (long for) takes for before a noun.<br><strong>Option-wise analysis:</strong> (a) yearned at home — Incorrect. yearned at is wrong. (b) ✓yearned for home — Correct. (c) yearned of home — Incorrect. yearned of is wrong. (d) No improvement — Incorrect. The underlined part contains an error, so it needs improvement.<br><strong>Rule, usage &amp; examples:</strong> yearn for, long for, pine for; yearn to + verb."
+  },
+  "58": {
+   "q": "The negotiations were ________ for weeks, but a ________ was finally reached.",
+   "options": [
+    "rapid … deadlock",
+    "fruitful … compromise",
+    "deadlocked … stalemate",
+    "deadlocked … compromise"
+   ],
+   "ans": 3,
+   "section": 3,
+   "exp": "<strong>Answer: (d) deadlocked … compromise.</strong> Concept: Double blank: but and resolution but … finally reached needs a state of no progress first (deadlocked) and an agreement at the end (compromise).<br><strong>Option-wise analysis:</strong> (a) rapid … deadlock — Incorrect. rapid … deadlock reverses the sense. (b) fruitful … compromise — Incorrect. fruitful … but gives no contrast. (c) deadlocked … stalemate — Incorrect. A stalemate is not something reached as a solution. (d) ✓deadlocked … compromise — Correct.<br><strong>Rule, usage &amp; examples:</strong> Check what finally reached requires: a settlement."
+  },
+  "59": {
+   "q": "The commander’s ________ decision to withdraw before nightfall saved the brigade from encirclement.",
+   "options": [
+    "proud",
+    "prurient",
+    "prudish",
+    "prudent"
+   ],
+   "ans": 3,
+   "section": 3,
+   "exp": "<strong>Answer: (d) prudent.</strong> Concept: Vocabulary from context: prudent A decision that saved the brigade from encirclement was wise and careful: prudent.<br><strong>Option-wise analysis:</strong> (a) proud — Incorrect. Proud does not describe a wise decision. (b) prurient — Incorrect. Prurient means having an unhealthy interest in sexual matters. (c) prudish — Incorrect. Prudish means easily shocked by sexual matters. (d) ✓prudent — Correct.<br><strong>Rule, usage &amp; examples:</strong> Noun: prudence. Synonyms: judicious, sensible, wise."
+  },
+  "60": {
+   "q": "Neither of us ________ the colonel since the inquiry.",
+   "options": [
+    "have seen",
+    "has seen",
+    "saw",
+    "is seeing"
+   ],
+   "ans": 1,
+   "section": 3,
+   "exp": "<strong>Answer: (b) has seen.</strong> Concept: Neither of + singular verb with the present perfect Neither of us is singular, and since the inquiry needs the present perfect: has seen.<br><strong>Option-wise analysis:</strong> (a) have seen — Incorrect. have seen is plural. (b) ✓has seen — Correct. (c) saw — Incorrect. saw does not fit since. (d) is seeing — Incorrect. is seeing is wrong with since.<br><strong>Rule, usage &amp; examples:</strong> Neither of them has … in formal usage."
+  }
+ },
+ "maths": [
+  {
+   "id": "1",
+   "q": "If \\(\\frac{\\pi}{2}<\\alpha<\\pi\\), \\(\\pi<\\beta<\\frac{3\\pi}{2}\\), \\(\\sin\\alpha=\\frac{15}{17}\\) and \\(\\tan\\beta=\\frac{12}{5}\\), then the value of \\(\\sin(\\beta-\\alpha)\\) is",
+   "options": [
+    "\\(-\\frac{171}{221}\\)",
+    "\\(-\\frac{21}{221}\\)",
+    "\\(\\frac{21}{221}\\)",
+    "\\(\\frac{171}{221}\\)"
+   ],
+   "ans": "3",
+   "key": "d"
+  },
+  {
+   "id": "2",
+   "q": "If \\(\\cos(\\theta-\\alpha)=a\\) and \\(\\sin(\\theta-\\beta)=b\\), then \\(\\cos^2(\\alpha-\\beta)+2ab\\sin(\\alpha-\\beta)\\) is equal to",
+   "options": [
+    "\\(4a^2b^2\\)",
+    "\\(a^2-b^2\\)",
+    "\\(a^2+b^2\\)",
+    "\\(-a^2b^2\\)"
+   ],
+   "ans": "2",
+   "key": "c"
+  },
+  {
+   "id": "3",
+   "q": "The expression \\(\\frac{\\cos6x+6\\cos4x+15\\cos2x+10}{\\cos5x+5\\cos3x+10\\cos x}\\) is equal to",
+   "options": [
+    "\\(\\cos2x\\)",
+    "\\(2\\cos x\\)",
+    "\\(\\cos^2 x\\)",
+    "\\(1+\\cos x\\)"
+   ],
+   "ans": "1",
+   "key": "b"
+  },
+  {
+   "id": "4",
+   "q": "The value of \\(\\cos y\\cos\\left(\\frac{\\pi}{2}-x\\right)-\\cos\\left(\\frac{\\pi}{2}-y\\right)\\cos x+\\sin y\\cos\\left(\\frac{\\pi}{2}-x\\right)+\\cos x\\cos y\\) is zero, if",
+   "options": [
+    "\\(x=0\\)",
+    "\\(y=0\\)",
+    "\\(x=y\\)",
+    "\\(x=n\\pi-\\frac{\\pi}{4}+y\\)"
+   ],
+   "ans": "3",
+   "key": "d"
+  },
+  {
+   "id": "5",
+   "q": "The value of the expression \\(\\frac{\\sin^3 x}{1+\\cos x}+\\frac{\\cos^3 x}{1-\\sin x}\\) is",
+   "options": [
+    "\\(\\sqrt{2}\\cos\\left(\\frac{\\pi}{4}-x\\right)\\)",
+    "\\(\\sqrt{2}\\cos\\left(\\frac{\\pi}{4}+x\\right)\\)",
+    "\\(\\sqrt{2}\\sin\\left(\\frac{\\pi}{4}-x\\right)\\)",
+    "None of these"
+   ],
+   "ans": "0",
+   "key": "a"
+  },
+  {
+   "id": "6",
+   "q": "If \\(\\cos(A-B)=\\frac{3}{5}\\) and \\(\\tan A\\tan B=2\\), then",
+   "options": [
+    "\\(\\cos A\\cos B=\\frac{1}{5}\\)",
+    "\\(\\sin A\\sin B=-\\frac{2}{5}\\)",
+    "\\(\\cos(A+B)=\\frac{1}{5}\\)",
+    "None of these"
+   ],
+   "ans": "0",
+   "key": "a"
+  },
+  {
+   "id": "7",
+   "q": "If \\(\\frac{\\sin x}{\\sin y}=\\frac{1}{2}\\) and \\(\\frac{\\cos x}{\\cos y}=\\frac{3}{2}\\), where \\(x,y\\in\\left(0,\\frac{\\pi}{2}\\right)\\), then the value of \\(\\tan(x+y)\\) is",
+   "options": [
+    "\\(\\sqrt{13}\\)",
+    "\\(\\sqrt{14}\\)",
+    "\\(\\sqrt{17}\\)",
+    "\\(\\sqrt{15}\\)"
+   ],
+   "ans": "3",
+   "key": "d"
+  },
+  {
+   "id": "8",
+   "q": "If in a \\(\\triangle ABC\\) the value of \\(\\angle A\\) is obtained from the equation \\(3\\cos A+2=0\\), then the equation whose roots are \\(\\sin A\\) and \\(\\tan A\\) is",
+   "options": [
+    "\\(6x^2+\\sqrt{5}x-5=0\\)",
+    "\\(6x^2+5x-5=0\\)",
+    "\\(x^2+\\sqrt{5}x-5=0\\)",
+    "None of these"
+   ],
+   "ans": "0",
+   "key": "a"
+  },
+  {
+   "id": "9",
+   "q": "If \\(\\alpha+\\beta=\\frac{\\pi}{2}\\) and \\(\\beta+\\gamma=\\alpha\\), then \\(\\tan\\alpha\\) is equal to",
+   "options": [
+    "\\(2(\\tan\\beta+\\tan\\gamma)\\)",
+    "\\(\\tan\\beta+\\tan\\gamma\\)",
+    "\\(\\tan\\beta+2\\tan\\gamma\\)",
+    "\\(2\\tan\\beta+\\tan\\gamma\\)"
+   ],
+   "ans": "2",
+   "key": "c"
+  },
+  {
+   "id": "10",
+   "q": "If \\(\\sin\\theta=n\\sin(\\theta+2\\alpha)\\), then \\(\\tan(\\theta+\\alpha)\\) is equal to",
+   "options": [
+    "\\(\\frac{2+n}{2-n}\\tan\\alpha\\)",
+    "\\(\\frac{1+n}{1-n}\\tan\\alpha\\)",
+    "\\(\\tan\\alpha\\)",
+    "\\(\\frac{1-n}{1+n}\\tan\\alpha\\)"
+   ],
+   "ans": "1",
+   "key": "b"
+  },
+  {
+   "id": "11",
+   "q": "\\(\\cos\\left(\\frac{\\pi}{4}-x\\right)\\cos\\left(\\frac{\\pi}{4}-y\\right)-\\sin\\left(\\frac{\\pi}{4}-x\\right)\\sin\\left(\\frac{\\pi}{4}-y\\right)\\) is equal to",
+   "options": [
+    "\\(\\sin(x-y)\\)",
+    "\\(\\sin(x+y)\\)",
+    "\\(\\cos(x+y)\\)",
+    "\\(\\cos(x-y)\\)"
+   ],
+   "ans": "1",
+   "key": "b"
+  },
+  {
+   "id": "12",
+   "q": "If \\(\\cos\\theta=\\frac{1}{2}\\left(x+\\frac{1}{x}\\right)\\), then \\(\\frac{1}{2}\\left(x^2+\\frac{1}{x^2}\\right)\\) is equal to",
+   "options": [
+    "\\(\\sin2\\theta\\)",
+    "\\(\\cos2\\theta\\)",
+    "\\(\\tan2\\theta\\)",
+    "None of these"
+   ],
+   "ans": "1",
+   "key": "b"
+  },
+  {
+   "id": "13",
+   "q": "If \\(-\\pi\\leq x\\leq\\pi\\), \\(-\\pi\\leq y\\leq\\pi\\) and \\(\\cos x+\\cos y=2\\), then the value of \\(\\cos(x-y)\\) is",
+   "options": [
+    "-1",
+    "0",
+    "1",
+    "None of these"
+   ],
+   "ans": "2",
+   "key": "c"
+  },
+  {
+   "id": "14",
+   "q": "If \\(\\alpha+\\beta-\\gamma=\\pi\\), then \\(\\sin^2\\alpha+\\sin^2\\beta-\\sin^2\\gamma\\) is equal to",
+   "options": [
+    "\\(2\\sin\\alpha\\sin\\beta\\cos\\gamma\\)",
+    "\\(2\\cos\\alpha\\cos\\beta\\cos\\gamma\\)",
+    "\\(2\\sin\\alpha\\sin\\beta\\sin\\gamma\\)",
+    "None of these"
+   ],
+   "ans": "0",
+   "key": "a"
+  },
+  {
+   "id": "15",
+   "q": "If \\(\\alpha+\\beta+\\gamma=2\\pi\\), then",
+   "options": [
+    "\\(\\tan\\frac{\\alpha}{2}+\\tan\\frac{\\beta}{2}+\\tan\\frac{\\gamma}{2}=\\tan\\frac{\\alpha}{2}\\tan\\frac{\\beta}{2}\\tan\\frac{\\gamma}{2}\\)",
+    "\\(\\tan\\frac{\\alpha}{2}\\tan\\frac{\\beta}{2}+\\tan\\frac{\\beta}{2}\\tan\\frac{\\gamma}{2}+\\tan\\frac{\\gamma}{2}\\tan\\frac{\\alpha}{2}=1\\)",
+    "\\(\\tan\\frac{\\alpha}{2}+\\tan\\frac{\\beta}{2}+\\tan\\frac{\\gamma}{2}=-\\tan\\frac{\\alpha}{2}\\tan\\frac{\\beta}{2}\\tan\\frac{\\gamma}{2}\\)",
+    "None of the above"
+   ],
+   "ans": "0",
+   "key": "a"
+  },
+  {
+   "id": "16",
+   "q": "If \\(\\sin B=\\frac{1}{5}\\sin(2A+B)\\), then \\(\\frac{\\tan(A+B)}{\\tan A}\\) is equal to",
+   "options": [
+    "\\(\\frac{5}{3}\\)",
+    "\\(\\frac{2}{3}\\)",
+    "\\(\\frac{3}{2}\\)",
+    "\\(\\frac{3}{5}\\)"
+   ],
+   "ans": "2",
+   "key": "c"
+  },
+  {
+   "id": "17",
+   "q": "If \\(\\tan\\alpha=\\frac{1}{7}\\) and \\(\\sin\\beta=\\frac{1}{\\sqrt{10}}\\), where \\(0<\\alpha,\\beta<\\frac{\\pi}{2}\\), then \\(2\\beta\\) is equal to",
+   "options": [
+    "\\(\\frac{\\pi}{4}-\\alpha\\)",
+    "\\(\\frac{3\\pi}{4}-\\alpha\\)",
+    "\\(\\frac{\\pi}{8}-\\alpha\\)",
+    "\\(\\frac{3\\pi}{8}-\\frac{\\alpha}{2}\\)"
+   ],
+   "ans": "0",
+   "key": "a"
+  },
+  {
+   "id": "18",
+   "q": "\\(\\frac{3\\cos\\theta+\\cos3\\theta}{3\\sin\\theta-\\sin3\\theta}\\) is equal to",
+   "options": [
+    "\\(1+\\cot^2\\theta\\)",
+    "\\(\\cot^4\\theta\\)",
+    "\\(\\cot^3\\theta\\)",
+    "\\(2\\cot\\theta\\)"
+   ],
+   "ans": "2",
+   "key": "c"
+  },
+  {
+   "id": "19",
+   "q": "If \\(3\\sin\\alpha=5\\sin\\beta\\), then \\(\\frac{\\tan\\frac{\\alpha+\\beta}{2}}{\\tan\\frac{\\alpha-\\beta}{2}}\\) is equal to",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "ans": "3",
+   "key": "d"
+  },
+  {
+   "id": "20",
+   "q": "If \\(\\tan x=\\frac{b}{a}\\), then the value of \\(a\\cos2x+b\\sin2x\\) is",
+   "options": [
+    "\\(a\\)",
+    "\\(a-b\\)",
+    "\\(a+b\\)",
+    "\\(b\\)"
+   ],
+   "ans": "0",
+   "key": "a"
+  }
+ ],
+ "english_structure": [
+  {
+   "type": "section",
+   "before": 1,
+   "title": "SECTION A: VOCABULARY AND WORD USAGE (ITEMS 1–25)"
+  },
+  {
+   "type": "directions",
+   "before": 1,
+   "items": "Items 1–5",
+   "text": "Each of the following items contains a sentence with a word underlined. Select the option that is nearest in meaning to the underlined word as used in the sentence."
+  },
+  {
+   "type": "directions",
+   "before": 6,
+   "items": "Items 6–9",
+   "text": "Each of the following items contains a sentence with a word underlined. Select the option that is most nearly opposite in meaning to the underlined word as used in the sentence."
+  },
+  {
+   "type": "directions",
+   "before": 10,
+   "items": "Items 10–13",
+   "text": "Select the word that can best replace the given expression."
+  },
+  {
+   "type": "directions",
+   "before": 14,
+   "items": "Items 14–16",
+   "text": "Each of the following items contains a pair of words related in a certain way. Select the option that completes the second pair in the same way."
+  },
+  {
+   "type": "directions",
+   "before": 17,
+   "items": "Items 17–20",
+   "text": "Each of the following sentences has a blank. Select the word that fits the blank most appropriately."
+  },
+  {
+   "type": "directions",
+   "before": 21,
+   "items": "Items 21–23",
+   "text": "Read each item carefully and answer as directed."
+  },
+  {
+   "type": "directions",
+   "before": 24,
+   "items": "Items 24–25",
+   "text": "Each of the following sentences contains an expression of foreign origin, underlined. Select the option that gives its meaning as used in the sentence."
+  },
+  {
+   "type": "section",
+   "before": 26,
+   "title": "SECTION B: GRAMMAR AND ERROR DETECTION (ITEMS 26–50)"
+  },
+  {
+   "type": "directions",
+   "before": 26,
+   "items": "Items 26–40",
+   "text": "Each item in this group has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part. If there is no error, your response should be (d)."
+  },
+  {
+   "type": "directions",
+   "before": 41,
+   "items": "Items 41–44",
+   "text": "Consider the sentences given in each item and answer as directed."
+  },
+  {
+   "type": "directions",
+   "before": 45,
+   "items": "Items 45–50",
+   "text": "Select the option that answers each item correctly."
+  },
+  {
+   "type": "section",
+   "before": 51,
+   "title": "SECTION C: SENTENCE IMPROVEMENT AND COMPLETION (ITEMS 51–60)"
+  },
+  {
+   "type": "directions",
+   "before": 51,
+   "items": "Items 51–57",
+   "text": "Each of the following sentences has a part underlined. Below each sentence are three possible substitutes for the underlined part. If one of them is better than the underlined part, mark it as your response. If none of the substitutes improves the sentence, your response should be (d)."
+  },
+  {
+   "type": "directions",
+   "before": 58,
+   "items": "Items 58–60",
+   "text": "Each of the following sentences has one or more blanks. Select the option that completes the sentence most appropriately."
+  }
+ ],
+ "section_titles": {
+  "1": "SECTION A: VOCABULARY AND WORD USAGE",
+  "2": "SECTION B: GRAMMAR AND ERROR DETECTION",
+  "3": "SECTION C: SENTENCE IMPROVEMENT AND COMPLETION"
+ },
+ "booklet_phrase": "the first 60 items (Questions 1–60) across Sections A to C",
+ "subtitle_prefix": "NDA Examination"
+}
