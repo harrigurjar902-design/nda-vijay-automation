@@ -5,8 +5,6 @@ name: EOS Announcement Post (8:45 PM)
 # channel par post karta hai. Link = GitHub Pages (docs/index.html).
 # Test numbers + link: eos_data/current.json
 on:
-  schedule:
-    - cron: "15 15 * * *"
   workflow_dispatch:
     inputs:
       english_test:
