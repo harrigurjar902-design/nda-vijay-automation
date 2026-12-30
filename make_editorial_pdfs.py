@@ -109,11 +109,21 @@ if _ax.json:
     PARAS = _d["paras"]
     print(f"Loaded JSON editorial: {EDITORIAL_TITLE} | {len(VOCAB)} vocab | {len(PARAS)} paras")
 
+_hindi_store = []
+def _stash_hindi(s):
+    _hindi_store.append(s)
+    return f"\x01H{len(_hindi_store)-1}\x01"
+def _stash_stray(p):
+    # Bachi hui (bina wrap) Devanagari ko bhi placeholder me daalo - warna Times font me black-box banega
+    return re.sub(r"[\u0900-\u097F][\u0900-\u097F \-/]*[\u0900-\u097F]", lambda m: _stash_hindi(m.group(0)), p)
+def _restore_hindi(t):
+    return re.sub(r"\x01H(\d+)\x01", lambda m: f'<font face="Hindi" size="9.5">{_hindi_store[int(m.group(1))]}</font>', t)
+
 def gloss(word):
     e,h = VMAP[word]
     h_min = h.replace("&","and")
     e_min = e.replace("&","and")
-    return f"<b>{word}</b> (<font size=\"9\">{e_min}; </font><font name=\"Hindi\" size=\"9.5\">{h_min}</font>)"
+    return f'<b>{word}</b> (<font size="9">{e_min}; </font>' + _stash_hindi(h_min) + ')'
 
 joined = " ".join(PARAS)
 for w,_,_ in VOCAB:
@@ -124,10 +134,11 @@ for p in PARAS:
         pass
 PARAS_HTML = []
 for p in PARAS:
-    t=p
+    t = _stash_stray(p)
     for w in VMAP:
         t=t.replace("{"+w+"}", gloss(w))
     PARAS_HTML.append(t)
+PARAS_HTML = [_restore_hindi(t) for t in PARAS_HTML]
 total_words = sum(len(re.sub(r"<[^>]+>","",p).split()) for p in PARAS_HTML)
 print(f"Editorial paragraphs: {len(PARAS_HTML)}, words incl glosses approx: {total_words}")
 
@@ -206,7 +217,7 @@ def build_vocab():
     c.setTitle("Editorial Vocabulary — Strategic Autonomy in a Fractured World Order — NDA Vijay Abhiyan")
     c.setAuthor("NDA Vijay Abhiyan")
     margin=42
-    pages = [VOCAB[i:i+10] for i in range(0,40,10)]
+    pages = [VOCAB[i:i+10] for i in range(0, len(VOCAB), 10)]
     for pno, chunk in enumerate(pages, start=1):
         # top green strip
         c.setFillColor(HexColor("#064e3b")); c.rect(0,Ht-16,Wd,16,stroke=0,fill=1)
@@ -269,7 +280,7 @@ def build_vocab():
         # footer note + page
         c.setFont("Helvetica",7.5); c.setFillColor(HexColor("#6b7280"))
         c.drawString(margin, 34, "Vocabulary definitions from the supplied editorial; learning layout by NDA Vijay Abhiyan.")
-        c.drawRightString(Wd-margin, 34, f"{pno} / 4")
+        c.drawRightString(Wd-margin, 34, f"{pno} / {len(pages)}")
         c.showPage()
     c.save()
     print(f"Vocab PDF -> {OUT_VOCAB}")
