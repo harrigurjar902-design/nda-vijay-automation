@@ -739,7 +739,7 @@
     "\\(k=1\\)",
     "\\(k=\\frac{1}{\\sqrt{3}}\\) or \\(-\\frac{1}{\\sqrt{3}}\\)"
    ],
-   "ans": "3",
+   "ans": 3,
    "key": "d"
   },
   {
@@ -751,7 +751,7 @@
     "parallel to \\(z\\)-axis",
     "lies in a plane parallel to \\(xy\\)-plane"
    ],
-   "ans": "2",
+   "ans": 2,
    "key": "c"
   },
   {
@@ -763,7 +763,7 @@
     "pair of parallel planes",
     "empty set"
    ],
-   "ans": "2",
+   "ans": 2,
    "key": "c"
   },
   {
@@ -775,7 +775,7 @@
     "\\(y\\) and \\(z\\)",
     "\\(z\\) and \\(x\\)"
    ],
-   "ans": "2",
+   "ans": 2,
    "key": "c"
   },
   {
@@ -787,7 +787,7 @@
     "\\(-2:3\\)",
     "4:-3"
    ],
-   "ans": "2",
+   "ans": 2,
    "key": "c"
   },
   {
@@ -799,7 +799,7 @@
     "\\(\\frac{\\sqrt{155}}{2}\\) sq units",
     "\\(\\frac{155}{2}\\) sq units"
    ],
-   "ans": "2",
+   "ans": 2,
    "key": "c"
   },
   {
@@ -811,7 +811,7 @@
     "\\(60^\\circ\\) or \\(120^\\circ\\)",
     "None of these"
    ],
-   "ans": "2",
+   "ans": 2,
    "key": "c"
   },
   {
@@ -823,7 +823,7 @@
     "\\(\\tan^{-1}\\left(-\\frac{2}{3}\\right)\\)",
     "None of these"
    ],
-   "ans": "0",
+   "ans": 0,
    "key": "a"
   },
   {
@@ -835,7 +835,7 @@
     "\\(\\langle-4,3,-2\\rangle\\)",
     "\\(\\langle4,3,-2\\rangle\\)"
    ],
-   "ans": "3",
+   "ans": 3,
    "key": "d"
   },
   {
@@ -847,7 +847,7 @@
     "a plane containing \\(y\\)-axis",
     "None of the above"
    ],
-   "ans": "0",
+   "ans": 0,
    "key": "a"
   },
   {
@@ -859,7 +859,7 @@
     "a pair of planes at right angles",
     "a pair of parallel planes"
    ],
-   "ans": "2",
+   "ans": 2,
    "key": "c"
   },
   {
@@ -871,7 +871,7 @@
     "\\(\\frac{x-1}{3}=\\frac{y-2}{2}=\\frac{z-3}{1}\\)",
     "\\(\\frac{x-1}{1}=\\frac{y-2}{2}=\\frac{z-3}{1}\\)"
    ],
-   "ans": "0",
+   "ans": 0,
    "key": "a"
   },
   {
@@ -883,7 +883,7 @@
     "parallel",
     "None of these"
    ],
-   "ans": "1",
+   "ans": 1,
    "key": "b"
   },
   {
@@ -895,7 +895,7 @@
     "\\(-6\\)",
     "None of these"
    ],
-   "ans": "1",
+   "ans": 1,
    "key": "b"
   },
   {
@@ -907,7 +907,7 @@
     "parallel to \\(y\\)-axis",
     "None of the above"
    ],
-   "ans": "0",
+   "ans": 0,
    "key": "a"
   },
   {
@@ -919,7 +919,7 @@
     "intersecting",
     "None of these"
    ],
-   "ans": "2",
+   "ans": 2,
    "key": "c"
   },
   {
@@ -931,7 +931,7 @@
     "parallel",
     "coincident"
    ],
-   "ans": "3",
+   "ans": 3,
    "key": "d"
   },
   {
@@ -943,7 +943,7 @@
     "\\(\\langle4,-5,-7\\rangle\\)",
     "\\(\\langle-4,5,7\\rangle\\)"
    ],
-   "ans": "0",
+   "ans": 0,
    "key": "a"
   },
   {
@@ -955,7 +955,7 @@
     "\\(\\frac{\\pi}{2}\\)",
     "0"
    ],
-   "ans": "0",
+   "ans": 0,
    "key": "a"
   },
   {
@@ -967,7 +967,7 @@
     "\\(3x+3y+3z=1\\)",
     "\\(9x+9y+9z=1\\)"
    ],
-   "ans": "1",
+   "ans": 1,
    "key": "b"
   }
  ],
