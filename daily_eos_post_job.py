@@ -165,6 +165,28 @@ def main():
         return 3
     print("LINK CHECK PASS: test link 200 OK hai.", flush=True)
 
+    # Scoring gate: current test ke ans int hone chahiye, warna galat-scoring wala test post nahi hoga
+    try:
+        _data_file = current.get("data_file", "")
+        _dp = SCRIPT_DIR / "eos_data" / _data_file if _data_file else None
+        if _dp and _dp.exists():
+            _d = json.loads(_dp.read_text(encoding="utf-8"))
+            _bad = 0
+            for _it in _d.get("maths", []):
+                if not isinstance(_it.get("ans"), int) or isinstance(_it.get("ans"), bool):
+                    _bad += 1
+            _eng = _d.get("english", {})
+            for _it in (_eng.values() if isinstance(_eng, dict) else _eng):
+                if not isinstance(_it.get("ans"), int) or isinstance(_it.get("ans"), bool):
+                    _bad += 1
+            if _bad:
+                print(f"ERROR: scoring data me {_bad} galat-type ans hain - post NAHI karunga (pehle check_eos_scoring.py chalao).", flush=True)
+                return 4
+            print("SCORING CHECK PASS: saare ans int hain.", flush=True)
+    except Exception as _e:
+        print(f"ERROR: scoring check fail ({type(_e).__name__}: {_e}) - post NAHI karunga.", flush=True)
+        return 4
+
     if args.dry_run:
         print("DRY-RUN: Telegram par kuch post nahi kiya gaya.", flush=True)
         return 0
