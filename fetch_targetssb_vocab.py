@@ -14,7 +14,7 @@ Site ka data encrypted API se aata hai, isliye ye script real browser (Playwrigh
 se page kholkar, date navigation se pichla din select karke text padhta hai.
 Pehli baar: pip install playwright && playwright install chromium
 """
-import argparse, csv, os, re, sys
+import argparse, csv, os, re, sys, time
 from datetime import date, timedelta, datetime
 
 def displayed_date(txt):
@@ -54,14 +54,43 @@ def parse_words(txt):
     return rows
 
 def fetch_page_text():
+    """Page load with retries. networkidle par site atak sakti hai (1 Jan 2027 timeout bug),
+    isliye domcontentloaded + content-wait + 3 attempts."""
     from playwright.sync_api import sync_playwright
-    pw = sync_playwright().start()
-    b = pw.chromium.launch(headless=True)
-    pg = b.new_page(viewport={"width":1280,"height":1000},
-                    user_agent="Mozilla/5.0 Chrome/126 Safari/537.36")
-    pg.goto("https://targetssb.in/vocab", wait_until="networkidle", timeout=40000)
-    pg.wait_for_timeout(3000)
-    return pg, b, pw
+    last_err = None
+    for attempt in range(1, 4):
+        pw = None; b = None
+        try:
+            pw = sync_playwright().start()
+            b = pw.chromium.launch(headless=True)
+            pg = b.new_page(viewport={"width":1280,"height":1000},
+                            user_agent="Mozilla/5.0 Chrome/126 Safari/537.36")
+            try:
+                pg.goto("https://targetssb.in/vocab", wait_until="domcontentloaded", timeout=60000)
+            except Exception:
+                pass  # aadha load page par bhi content-wait try hoga
+            try:
+                pg.wait_for_function("() => document.body && (document.body.innerText.includes('Daily vocab') || document.body.innerText.includes('Meaning:'))", timeout=30000)
+            except Exception:
+                pg.wait_for_timeout(5000)
+            txt = pg.inner_text("body")
+            if "Meaning:" not in txt and "Daily vocab" not in txt:
+                raise RuntimeError("page load hua lekin vocab content nahi mila")
+            print(f"Page load OK (attempt {attempt})")
+            return pg, b, pw
+        except Exception as e:
+            last_err = e
+            print(f"Attempt {attempt} fail: {type(e).__name__}: {e}")
+            try:
+                if b: b.close()
+            except Exception:
+                pass
+            try:
+                if pw: pw.stop()
+            except Exception:
+                pass
+            time.sleep(5 * attempt)
+    raise last_err
 
 def click_prev_day(pg):
     # Date text ke parent row ka pehla child = prev arrow (svg 32x32)
