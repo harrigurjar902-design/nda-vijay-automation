@@ -20,7 +20,7 @@ CAPTION_HTML = (
 def send_video(path, caption):
     boundary = "----NDA" + uuid.uuid4().hex
     fields = {"chat_id": CHAT, "caption": caption, "parse_mode": "HTML",
-              "supports_streaming": "true", "duration": "134"}
+              "supports_streaming": "true", "duration": "134", "width": "1080", "height": "1920"}
     parts = []
     for k, v in fields.items():
         parts.append(f"--{boundary}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode())
@@ -43,6 +43,15 @@ def main():
         print("VIDEO NOT FOUND", VIDEO, flush=True)
         sys.exit(1)
     print("video size MB:", round(VIDEO.stat().st_size / 1e6, 2), flush=True)
+    # pehle 320x320 metadata wali copy delete karo (wrong aspect fix)
+    try:
+        req = urllib.request.Request(f"https://api.telegram.org/bot{TOKEN}/deleteMessage",
+            data=json.dumps({"chat_id": CHAT, "message_id": 1415}).encode(),
+            headers={"Content-Type": "application/json"}, method="POST")
+        with urllib.request.urlopen(req, timeout=60) as r:
+            print("DELETE 1415:", json.loads(r.read().decode()).get("result"), flush=True)
+    except Exception as e:
+        print("DELETE 1415 failed:", type(e).__name__, str(e)[:150], flush=True)
     resp = send_video(VIDEO, CAPTION_HTML)
     print("TELEGRAM RESP ok=", resp.get("ok"), flush=True)
     if resp.get("ok"):
