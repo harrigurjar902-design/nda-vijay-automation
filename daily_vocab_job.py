@@ -80,7 +80,15 @@ if __name__ == "__main__":
         print(f"SKIP: aaj ki vocab post pehle se channel par hai ({_marker})", flush=True)
         sys.exit(0)
 
-    run("fetch_targetssb_vocab.py", "--source-date", yesterday.isoformat(), "--out", csv_path)
+    try:
+        run("fetch_targetssb_vocab.py", "--source-date", yesterday.isoformat(), "--out", csv_path)
+    except SystemExit:
+        _ymarker = f"Daily Vocabulary — {ordinal(yesterday)}"
+        if already_posted(_ymarker):
+            print("Site abhi pichli date par atki hai aur wo vocab kal already post ho chuki hai - duplicate nahi bhejunga. Baad wali retry run me phir try hoga.", flush=True)
+            sys.exit(1)
+        print("Site lagging hai - latest available vocab fallback use karta hoon (jo kal post nahi hua).", flush=True)
+        run("fetch_targetssb_vocab.py", "--source-date", yesterday.isoformat(), "--out", csv_path, "--allow-earlier")
     run("make_A4_vocab_poster.py", "--csv", csv_path,
         "--poster-date", ordinal(today_d), "--out-prefix", out_prefix)
     run("telegram_bot_post.py", "--poster", out_prefix + ".png",
