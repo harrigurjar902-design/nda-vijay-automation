@@ -111,6 +111,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--source-date", default="", help="YYYY-MM-DD (default: kal = today-1)")
     ap.add_argument("--out", default="", help="CSV output path")
+    ap.add_argument("--allow-earlier", action="store_true", help="target date site par na ho to displayed latest (1 din peeche tak) fallback use karo")
     args = ap.parse_args()
 
     today = date.today()
@@ -122,6 +123,20 @@ if __name__ == "__main__":
         txt = pg.inner_text("body")
         disp = displayed_date(txt)
         print(f"Site par latest date: {disp} | chahiye (source): {target}")
+        if disp and disp < target and not args.allow_earlier:
+            waited = 0
+            while disp < target and waited < 900:
+                print(f"Site {disp} par atka hai, {target} chahiye - 2 min baad phir check...")
+                time.sleep(120); waited += 120
+                try:
+                    pg.reload(wait_until="domcontentloaded", timeout=60000)
+                    pg.wait_for_function("() => document.body && (document.body.innerText.includes('Daily vocab') || document.body.innerText.includes('Meaning:'))", timeout=30000)
+                except Exception:
+                    pass
+                txt = pg.inner_text("body")
+                nd = displayed_date(txt)
+                if nd: disp = nd
+                print(f"  retry -> displayed: {disp}")
         clicks = 0
         while disp and disp > target and clicks < 4:
             click_prev_day(pg)
@@ -130,8 +145,12 @@ if __name__ == "__main__":
             clicks += 1
             print(f"  prev click {clicks} -> displayed: {disp}")
         if disp != target:
-            print(f"❌ Source date {target} nahi mili (displayed: {disp}). Site par vocab late ho sakti hai — kal tak wait karo ya --source-date purani date do.")
-            sys.exit(1)
+            if args.allow_earlier and disp and disp < target and (target - disp).days == 1:
+                print(f"⚠️ Source date {target} site par abhi nahi hai - latest available {disp} fallback use kar raha hoon.")
+                target = disp
+            else:
+                print(f"❌ Source date {target} nahi mili (displayed: {disp}). Site par vocab late ho sakti hai — kal tak wait karo ya --source-date purani date do.")
+                sys.exit(1)
         rows = parse_words(txt)
         if len(rows) != 10:
             print(f"⚠️ Words count {len(rows)} mila (expected 10) — page text save kar raha hoon check ke liye")
