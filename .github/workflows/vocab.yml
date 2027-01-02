@@ -3,6 +3,10 @@ name: Daily Vocabulary
 # IST 07:00 = UTC 01:30
 on:
   workflow_dispatch: {}
+  schedule:
+    # Retry slots (IST 10:00 / 14:00): site late update ho to dedupe-safe dobara try
+    - cron: "30 4 * * *"
+    - cron: "30 8 * * *"
 
 jobs:
   vocab:
