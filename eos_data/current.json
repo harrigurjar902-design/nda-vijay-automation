@@ -1,10 +1,10 @@
 {
- "english_test": 52,
- "maths_test": 14,
- "maths_day": 14,
- "maths_chapter": "Determinants (Part 1)",
- "data_file": "test52_maths14.json",
- "test_link": "https://harrigurjar902-design.github.io/nda-vijay-automation/ndavijayabhiyan-eos-test-5214/",
+ "english_test": 53,
+ "maths_test": 15,
+ "maths_day": 15,
+ "maths_chapter": "Determinants (Part 2)",
+ "data_file": "test53_maths15.json",
+ "test_link": "https://harrigurjar902-design.github.io/nda-vijay-automation/ndavijayabhiyan-eos-test-5315/",
  "poster_file": "eos_poster.jpg",
- "test_slug": "ndavijayabhiyan-eos-test-5214"
+ "test_slug": "ndavijayabhiyan-eos-test-5315"
 }
